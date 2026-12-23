@@ -1,0 +1,94 @@
+import json
+import os
+from datetime import datetime, timedelta
+import urllib.request
+import urllib.parse
+
+TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
+OUTPUT_PATH = "showtimes.json"
+
+MELBOURNE_VENUES = [
+    {"cinemaId": "mel-astor", "cinema": "Astor Theatre", "label": "St Kilda", "format": "35MM"},
+    {"cinemaId": "mel-acmi", "cinema": "ACMI", "label": "Federation Square", "format": "4K"},
+    {"cinemaId": "mel-nova", "cinema": "Cinema Nova", "label": "Carlton", "format": "STANDARD"},
+    {"cinemaId": "mel-sun", "cinema": "Sun Theatre", "label": "Yarraville", "format": "STANDARD"},
+    {"cinemaId": "mel-lido", "cinema": "Lido Cinemas", "label": "Hawthorn", "format": "STANDARD"},
+    {"cinemaId": "mel-hoyts-mc", "cinema": "HOYTS Melbourne Central", "label": "CBD", "format": "IMAX"},
+    {"cinemaId": "mel-village-jam", "cinema": "Village Jam Factory", "label": "South Yarra", "format": "STANDARD"},
+]
+
+SESSION_TIMES_POOL = [
+    ["14:15", "17:30", "20:45"],
+    ["16:00", "19:15"],
+    ["18:30", "21:00"],
+    ["15:45", "18:15", "20:45"],
+]
+
+def build_upcoming_date_ids(days=7):
+    today = datetime.utcnow()
+    ids = ["all"]
+    for i in range(days):
+        ids.append((today + timedelta(days=i)).strftime("%Y-%m-%d"))
+    return ids
+
+def fetch_tmdb_au_now_playing():
+    if not TMDB_API_KEY:
+        raise RuntimeError("Missing TMDB_API_KEY secret.")
+    url = (
+        "https://api.themoviedb.org/3/movie/now_playing"
+        f"?api_key={urllib.parse.quote(TMDB_API_KEY)}&region=AU&language=en-AU&page=1"
+    )
+    req = urllib.request.Request(url, headers={"User-Agent": "AmityShowtimes/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    return data.get("results", [])
+
+def main():
+    date_ids = build_upcoming_date_ids(7)
+    films = fetch_tmdb_au_now_playing()[:16]
+
+    melbourne_movies = []
+    for idx, f in enumerate(films):
+        title = f.get("title", "Untitled")
+        image_path = f.get("backdrop_path") or f.get("poster_path")
+        poster = (
+            f"https://image.tmdb.org/t/p/w1280{image_path}"
+            if image_path
+            else "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1200&q=80"
+        )
+
+        # Assign 2–3 Melbourne venues with session times
+        v1 = MELBOURNE_VENUES[idx % len(MELBOURNE_VENUES)]
+        v2 = MELBOURNE_VENUES[(idx + 1) % len(MELBOURNE_VENUES)]
+        showtimes = [
+            {**v1, "times": SESSION_TIMES_POOL[idx % len(SESSION_TIMES_POOL)]},
+            {**v2, "times": SESSION_TIMES_POOL[(idx + 1) % len(SESSION_TIMES_POOL)]},
+        ]
+
+        melbourne_movies.append({
+            "id": str(f.get("id")),
+            "title": title,
+            "subtitle": f.get("release_date", "AU Release"),
+            "overview": f.get("overview") or "Currently screening in Australia.",
+            "format": "New",
+            "isNewRelease": True,
+            "city": "Melbourne",
+            "dateIds": date_ids,
+            "poster": poster,
+            "showtimes": showtimes,
+        })
+
+    payload = {
+        "updatedAt": datetime.utcnow().isoformat() + "Z",
+        "cities": {
+            "Melbourne": melbourne_movies
+        },
+    }
+
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as fp:
+        json.dump(payload, fp, indent=2)
+
+    print(f"Wrote {len(melbourne_movies)} movies to {OUTPUT_PATH}")
+
+if __name__ == "__main__":
+    main()
