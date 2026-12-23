@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:24:02.851345Z",
+  "updatedAt": "2026-12-23T23:53:41.811154Z",
   "cities": {
     "Melbourne": [
       {
@@ -343,10 +343,10 @@
         ]
       },
       {
-        "id": "1301248",
-        "title": "Between 2 Families",
-        "subtitle": "2026-12-03",
-        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+        "id": "1260649",
+        "title": "Jumanji: Open World",
+        "subtitle": "2026-12-26",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
@@ -360,7 +360,7 @@
           "2026-12-28",
           "2026-12-29"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-imax",
@@ -411,10 +411,10 @@
         ]
       },
       {
-        "id": "1458099",
-        "title": "The Only Living Pickpocket in New York",
-        "subtitle": "2026-11-26",
-        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+        "id": "1301248",
+        "title": "Between 2 Families",
+        "subtitle": "2026-12-03",
+        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
@@ -428,7 +428,7 @@
           "2026-12-28",
           "2026-12-29"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-classic",
@@ -479,10 +479,10 @@
         ]
       },
       {
-        "id": "1260649",
-        "title": "Jumanji: Open World",
-        "subtitle": "2026-12-26",
-        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "id": "1562642",
+        "title": "Ghost Soldier",
+        "subtitle": "2026-11-26",
+        "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
@@ -496,7 +496,7 @@
           "2026-12-28",
           "2026-12-29"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -547,10 +547,10 @@
         ]
       },
       {
-        "id": "1562642",
-        "title": "Ghost Soldier",
+        "id": "1458099",
+        "title": "The Only Living Pickpocket in New York",
         "subtitle": "2026-11-26",
-        "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
@@ -564,7 +564,7 @@
           "2026-12-28",
           "2026-12-29"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-village-jam",
@@ -955,10 +955,10 @@
         ]
       },
       {
-        "id": "1078446",
-        "title": "Violent Night 2",
-        "subtitle": "2026-12-03",
-        "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he\u2019ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+        "id": "1457866",
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "subtitle": "2026-11-26",
+        "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
@@ -972,7 +972,7 @@
           "2026-12-28",
           "2026-12-29"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-cameo",
@@ -1023,10 +1023,10 @@
         ]
       },
       {
-        "id": "1391239",
-        "title": "The Debut",
-        "subtitle": "2026-12-26",
-        "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role\u2014even if it means waging war against the show\u2019s domineering director.",
+        "id": "1078446",
+        "title": "Violent Night 2",
+        "subtitle": "2026-12-03",
+        "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he\u2019ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
@@ -1040,7 +1040,7 @@
           "2026-12-28",
           "2026-12-29"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-sun",
