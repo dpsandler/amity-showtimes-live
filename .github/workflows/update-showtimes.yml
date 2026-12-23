@@ -1,0 +1,35 @@
+name: Update Amity Showtimes
+
+on:
+  schedule:
+    # Runs once daily at 6:00 AM AEST (20:00 UTC)
+    - cron: "0 20 * * *"
+  workflow_dispatch: # Allows manual 1-click runs from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch AU releases and generate showtimes.json
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python scripts/fetch_showtimes.py
+
+      - name: Commit and push updated showtimes.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add showtimes.json
+          git diff --staged --quiet || git commit -m "Update showtimes.json"
+          git push
