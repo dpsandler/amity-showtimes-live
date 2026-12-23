@@ -1,0 +1,695 @@
+{
+  "updatedAt": "2026-12-23T18:33:28.371914Z",
+  "cities": {
+    "Melbourne": [
+      {
+        "id": "1003596",
+        "title": "Avengers: Doomsday",
+        "subtitle": "2026-12-16",
+        "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1170608",
+        "title": "Dune: Part Three",
+        "subtitle": "2026-12-16",
+        "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "940009",
+        "title": "Ray Gunn",
+        "subtitle": "2026-12-03",
+        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1300968",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "subtitle": "2026-11-19",
+        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1286656",
+        "title": "I Play Rocky",
+        "subtitle": "2026-12-11",
+        "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1301248",
+        "title": "Between 2 Families",
+        "subtitle": "2026-12-03",
+        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1458099",
+        "title": "The Only Living Pickpocket in New York",
+        "subtitle": "2026-11-26",
+        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1260649",
+        "title": "Jumanji: Open World",
+        "subtitle": "2026-12-26",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1562642",
+        "title": "Ghost Soldier",
+        "subtitle": "2026-11-26",
+        "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1538497",
+        "title": "Hexed",
+        "subtitle": "2026-11-26",
+        "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1300926",
+        "title": "The Angry Birds Movie 3",
+        "subtitle": "2026-12-26",
+        "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1381071",
+        "title": "Godzilla Minus Zero",
+        "subtitle": "2026-11-05",
+        "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1408207",
+        "title": "Zero A.D.: The Birth of Christ",
+        "subtitle": "2026-12-10",
+        "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1400336",
+        "title": "Focker In-Law",
+        "subtitle": "2026-11-26",
+        "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1078446",
+        "title": "Violent Night 2",
+        "subtitle": "2026-12-03",
+        "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he\u2019ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1391239",
+        "title": "The Debut",
+        "subtitle": "2026-12-26",
+        "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role\u2014even if it means waging war against the show\u2019s domineering director.",
+        "format": "New",
+        "isNewRelease": true,
+        "city": "Melbourne",
+        "dateIds": [
+          "all",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "poster": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+        "showtimes": [
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
