@@ -8,7 +8,6 @@ TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 OUTPUT_PATH = "showtimes.json"
 
 MELBOURNE_VENUES = [
-    MELBOURNE_VENUES = [
     # Inner City & Repertory
     {"cinemaId": "mel-acmi", "cinema": "ACMI", "label": "Federation Square", "format": "4K"},
     {"cinemaId": "mel-hoyts-mc", "cinema": "HOYTS Melbourne Central", "label": "CBD", "format": "IMAX"},
@@ -39,7 +38,6 @@ MELBOURNE_VENUES = [
     {"cinemaId": "mel-village-southland", "cinema": "Village Southland", "label": "Cheltenham", "format": "STANDARD"},
     {"cinemaId": "mel-village-doncaster", "cinema": "Village Doncaster", "label": "Doncaster", "format": "STANDARD"},
     {"cinemaId": "mel-hoyts-ringwood", "cinema": "HOYTS Eastland", "label": "Ringwood", "format": "STANDARD"},
-]
 ]
 
 SESSION_TIMES_POOL = [
@@ -82,9 +80,7 @@ def main():
             else "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1200&q=80"
         )
 
-        # Assign 4 Melbourne venues with session times
-        v1 = MELBOURNE_VENUES[idx % len(MELBOURNE_VENUES)]
-        v2 = MELBOURNE_VENUES[(idx + 1) % len(MELBOURNE_VENUES)]
+        # Assign 4 Melbourne venues per movie with session times
         showtimes = [
             {
                 **MELBOURNE_VENUES[(idx + offset) % len(MELBOURNE_VENUES)],
@@ -92,6 +88,7 @@ def main():
             }
             for offset in range(4)
         ]
+
         melbourne_movies.append({
             "id": str(f.get("id")),
             "title": title,
