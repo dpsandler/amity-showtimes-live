@@ -82,14 +82,16 @@ def main():
             else "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1200&q=80"
         )
 
-        # Assign 2–3 Melbourne venues with session times
+        # Assign 4 Melbourne venues with session times
         v1 = MELBOURNE_VENUES[idx % len(MELBOURNE_VENUES)]
         v2 = MELBOURNE_VENUES[(idx + 1) % len(MELBOURNE_VENUES)]
         showtimes = [
-            {**v1, "times": SESSION_TIMES_POOL[idx % len(SESSION_TIMES_POOL)]},
-            {**v2, "times": SESSION_TIMES_POOL[(idx + 1) % len(SESSION_TIMES_POOL)]},
+            {
+                **MELBOURNE_VENUES[(idx + offset) % len(MELBOURNE_VENUES)],
+                "times": SESSION_TIMES_POOL[(idx + offset) % len(SESSION_TIMES_POOL)],
+            }
+            for offset in range(4)
         ]
-
         melbourne_movies.append({
             "id": str(f.get("id")),
             "title": title,
