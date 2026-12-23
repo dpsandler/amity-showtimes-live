@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:50:02.468131Z",
+  "updatedAt": "2026-12-23T19:17:29.897646Z",
   "cities": {
     "Melbourne": [
       {
@@ -27,6 +27,7 @@
             "cinema": "ACMI",
             "label": "Federation Square",
             "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
             "times": [
               "14:15",
               "17:30",
@@ -38,6 +39,7 @@
             "cinema": "HOYTS Melbourne Central",
             "label": "CBD",
             "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
             "times": [
               "16:00",
               "19:15"
@@ -48,6 +50,7 @@
             "cinema": "Kino Cinema",
             "label": "CBD",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
             "times": [
               "18:30",
               "21:00"
@@ -58,6 +61,7 @@
             "cinema": "Cinema Nova",
             "label": "Carlton",
             "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
             "times": [
               "15:45",
               "18:15",
@@ -91,6 +95,7 @@
             "cinema": "HOYTS Melbourne Central",
             "label": "CBD",
             "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
             "times": [
               "16:00",
               "19:15"
@@ -101,6 +106,7 @@
             "cinema": "Kino Cinema",
             "label": "CBD",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
             "times": [
               "18:30",
               "21:00"
@@ -111,6 +117,7 @@
             "cinema": "Cinema Nova",
             "label": "Carlton",
             "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
             "times": [
               "15:45",
               "18:15",
@@ -122,6 +129,7 @@
             "cinema": "Astor Theatre",
             "label": "St Kilda",
             "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
             "times": [
               "14:15",
               "17:30",
@@ -155,6 +163,7 @@
             "cinema": "Kino Cinema",
             "label": "CBD",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
             "times": [
               "18:30",
               "21:00"
@@ -165,6 +174,7 @@
             "cinema": "Cinema Nova",
             "label": "Carlton",
             "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
             "times": [
               "15:45",
               "18:15",
@@ -176,6 +186,7 @@
             "cinema": "Astor Theatre",
             "label": "St Kilda",
             "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
             "times": [
               "14:15",
               "17:30",
@@ -187,6 +198,7 @@
             "cinema": "IMAX Melbourne",
             "label": "Carlton",
             "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
             "times": [
               "16:00",
               "19:15"
@@ -219,6 +231,7 @@
             "cinema": "Cinema Nova",
             "label": "Carlton",
             "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
             "times": [
               "15:45",
               "18:15",
@@ -230,6 +243,7 @@
             "cinema": "Astor Theatre",
             "label": "St Kilda",
             "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
             "times": [
               "14:15",
               "17:30",
@@ -241,6 +255,7 @@
             "cinema": "IMAX Melbourne",
             "label": "Carlton",
             "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
             "times": [
               "16:00",
               "19:15"
@@ -251,6 +266,7 @@
             "cinema": "Classic Cinemas",
             "label": "Elsternwick",
             "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
             "times": [
               "18:30",
               "21:00"
@@ -283,6 +299,7 @@
             "cinema": "Astor Theatre",
             "label": "St Kilda",
             "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
             "times": [
               "14:15",
               "17:30",
@@ -294,6 +311,7 @@
             "cinema": "IMAX Melbourne",
             "label": "Carlton",
             "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
             "times": [
               "16:00",
               "19:15"
@@ -304,6 +322,7 @@
             "cinema": "Classic Cinemas",
             "label": "Elsternwick",
             "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
             "times": [
               "18:30",
               "21:00"
@@ -314,6 +333,7 @@
             "cinema": "Palace Cinema Como",
             "label": "South Yarra",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
             "times": [
               "15:45",
               "18:15",
@@ -347,6 +367,7 @@
             "cinema": "IMAX Melbourne",
             "label": "Carlton",
             "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
             "times": [
               "16:00",
               "19:15"
@@ -357,6 +378,7 @@
             "cinema": "Classic Cinemas",
             "label": "Elsternwick",
             "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
             "times": [
               "18:30",
               "21:00"
@@ -367,6 +389,7 @@
             "cinema": "Palace Cinema Como",
             "label": "South Yarra",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
             "times": [
               "15:45",
               "18:15",
@@ -378,6 +401,7 @@
             "cinema": "Village Jam Factory",
             "label": "South Yarra",
             "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
             "times": [
               "14:15",
               "17:30",
@@ -411,6 +435,7 @@
             "cinema": "Classic Cinemas",
             "label": "Elsternwick",
             "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
             "times": [
               "18:30",
               "21:00"
@@ -421,6 +446,7 @@
             "cinema": "Palace Cinema Como",
             "label": "South Yarra",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
             "times": [
               "15:45",
               "18:15",
@@ -432,6 +458,7 @@
             "cinema": "Village Jam Factory",
             "label": "South Yarra",
             "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
             "times": [
               "14:15",
               "17:30",
@@ -443,6 +470,7 @@
             "cinema": "Lido Cinemas",
             "label": "Hawthorn",
             "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
             "times": [
               "16:00",
               "19:15"
@@ -475,6 +503,7 @@
             "cinema": "Palace Cinema Como",
             "label": "South Yarra",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
             "times": [
               "15:45",
               "18:15",
@@ -486,6 +515,7 @@
             "cinema": "Village Jam Factory",
             "label": "South Yarra",
             "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
             "times": [
               "14:15",
               "17:30",
@@ -497,6 +527,7 @@
             "cinema": "Lido Cinemas",
             "label": "Hawthorn",
             "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
             "times": [
               "16:00",
               "19:15"
@@ -507,6 +538,7 @@
             "cinema": "Village Rivoli",
             "label": "Camberwell",
             "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
             "times": [
               "18:30",
               "21:00"
@@ -539,6 +571,7 @@
             "cinema": "Village Jam Factory",
             "label": "South Yarra",
             "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
             "times": [
               "14:15",
               "17:30",
@@ -550,6 +583,7 @@
             "cinema": "Lido Cinemas",
             "label": "Hawthorn",
             "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
             "times": [
               "16:00",
               "19:15"
@@ -560,6 +594,7 @@
             "cinema": "Village Rivoli",
             "label": "Camberwell",
             "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
             "times": [
               "18:30",
               "21:00"
@@ -570,6 +605,7 @@
             "cinema": "Palace Balwyn",
             "label": "Balwyn",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
             "times": [
               "15:45",
               "18:15",
@@ -603,6 +639,7 @@
             "cinema": "Lido Cinemas",
             "label": "Hawthorn",
             "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
             "times": [
               "16:00",
               "19:15"
@@ -613,6 +650,7 @@
             "cinema": "Village Rivoli",
             "label": "Camberwell",
             "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
             "times": [
               "18:30",
               "21:00"
@@ -623,6 +661,7 @@
             "cinema": "Palace Balwyn",
             "label": "Balwyn",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
             "times": [
               "15:45",
               "18:15",
@@ -634,6 +673,7 @@
             "cinema": "Palace Brighton Bay",
             "label": "Brighton",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
             "times": [
               "14:15",
               "17:30",
@@ -667,6 +707,7 @@
             "cinema": "Village Rivoli",
             "label": "Camberwell",
             "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
             "times": [
               "18:30",
               "21:00"
@@ -677,6 +718,7 @@
             "cinema": "Palace Balwyn",
             "label": "Balwyn",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
             "times": [
               "15:45",
               "18:15",
@@ -688,6 +730,7 @@
             "cinema": "Palace Brighton Bay",
             "label": "Brighton",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
             "times": [
               "14:15",
               "17:30",
@@ -699,6 +742,7 @@
             "cinema": "Dendy Brighton",
             "label": "Brighton",
             "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
             "times": [
               "16:00",
               "19:15"
@@ -731,6 +775,7 @@
             "cinema": "Palace Balwyn",
             "label": "Balwyn",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
             "times": [
               "15:45",
               "18:15",
@@ -742,6 +787,7 @@
             "cinema": "Palace Brighton Bay",
             "label": "Brighton",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
             "times": [
               "14:15",
               "17:30",
@@ -753,6 +799,7 @@
             "cinema": "Dendy Brighton",
             "label": "Brighton",
             "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
             "times": [
               "16:00",
               "19:15"
@@ -763,6 +810,7 @@
             "cinema": "Cameo Cinemas",
             "label": "Belgrave",
             "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
             "times": [
               "18:30",
               "21:00"
@@ -795,6 +843,7 @@
             "cinema": "Palace Brighton Bay",
             "label": "Brighton",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
             "times": [
               "14:15",
               "17:30",
@@ -806,6 +855,7 @@
             "cinema": "Dendy Brighton",
             "label": "Brighton",
             "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
             "times": [
               "16:00",
               "19:15"
@@ -816,6 +866,7 @@
             "cinema": "Cameo Cinemas",
             "label": "Belgrave",
             "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
             "times": [
               "18:30",
               "21:00"
@@ -826,6 +877,7 @@
             "cinema": "Sun Theatre",
             "label": "Yarraville",
             "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
             "times": [
               "15:45",
               "18:15",
@@ -859,6 +911,7 @@
             "cinema": "Dendy Brighton",
             "label": "Brighton",
             "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
             "times": [
               "16:00",
               "19:15"
@@ -869,6 +922,7 @@
             "cinema": "Cameo Cinemas",
             "label": "Belgrave",
             "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
             "times": [
               "18:30",
               "21:00"
@@ -879,6 +933,7 @@
             "cinema": "Sun Theatre",
             "label": "Yarraville",
             "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
             "times": [
               "15:45",
               "18:15",
@@ -890,6 +945,7 @@
             "cinema": "Palace Westgarth",
             "label": "Northcote",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
             "times": [
               "14:15",
               "17:30",
@@ -923,6 +979,7 @@
             "cinema": "Cameo Cinemas",
             "label": "Belgrave",
             "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
             "times": [
               "18:30",
               "21:00"
@@ -933,6 +990,7 @@
             "cinema": "Sun Theatre",
             "label": "Yarraville",
             "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
             "times": [
               "15:45",
               "18:15",
@@ -944,6 +1002,7 @@
             "cinema": "Palace Westgarth",
             "label": "Northcote",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
             "times": [
               "14:15",
               "17:30",
@@ -955,6 +1014,7 @@
             "cinema": "Palace Pentridge",
             "label": "Coburg",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
             "times": [
               "16:00",
               "19:15"
@@ -987,6 +1047,7 @@
             "cinema": "Sun Theatre",
             "label": "Yarraville",
             "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
             "times": [
               "15:45",
               "18:15",
@@ -998,6 +1059,7 @@
             "cinema": "Palace Westgarth",
             "label": "Northcote",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
             "times": [
               "14:15",
               "17:30",
@@ -1009,6 +1071,7 @@
             "cinema": "Palace Pentridge",
             "label": "Coburg",
             "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
             "times": [
               "16:00",
               "19:15"
@@ -1019,6 +1082,7 @@
             "cinema": "HOYTS Highpoint",
             "label": "Maribyrnong",
             "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
             "times": [
               "18:30",
               "21:00"
