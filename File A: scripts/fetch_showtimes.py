@@ -8,13 +8,36 @@ TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 OUTPUT_PATH = "showtimes.json"
 
 MELBOURNE_VENUES = [
-    {"cinemaId": "mel-astor", "cinema": "Astor Theatre", "label": "St Kilda", "format": "35MM"},
-    {"cinemaId": "mel-acmi", "cinema": "ACMI", "label": "Federation Square", "format": "4K"},
-    {"cinemaId": "mel-nova", "cinema": "Cinema Nova", "label": "Carlton", "format": "STANDARD"},
-    {"cinemaId": "mel-sun", "cinema": "Sun Theatre", "label": "Yarraville", "format": "STANDARD"},
-    {"cinemaId": "mel-lido", "cinema": "Lido Cinemas", "label": "Hawthorn", "format": "STANDARD"},
-    {"cinemaId": "mel-hoyts-mc", "cinema": "HOYTS Melbourne Central", "label": "CBD", "format": "IMAX"},
-    {"cinemaId": "mel-village-jam", "cinema": "Village Jam Factory", "label": "South Yarra", "format": "STANDARD"},
+    # Inner City & Repertory
+    {"cinemaId": "mel-acmi", "cinema": "ACMI", "label": "Federation Square", "format": "4K", "url": "https://www.acmi.net.au/whats-on/"},
+    {"cinemaId": "mel-hoyts-mc", "cinema": "HOYTS Melbourne Central", "label": "CBD", "format": "IMAX", "url": "https://www.hoyts.com.au/cinemas/melbourne-central"},
+    {"cinemaId": "mel-kino", "cinema": "Kino Cinema", "label": "CBD", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/kino"},
+    {"cinemaId": "mel-nova", "cinema": "Cinema Nova", "label": "Carlton", "format": "STANDARD", "url": "https://www.cinemanova.com.au/"},
+    {"cinemaId": "mel-astor", "cinema": "Astor Theatre", "label": "St Kilda", "format": "35MM", "url": "https://www.astortheatre.net.au/"},
+    {"cinemaId": "mel-imax", "cinema": "IMAX Melbourne", "label": "Carlton", "format": "IMAX", "url": "https://imaxmelbourne.com.au/"},
+
+    # Inner South, Bayside & East
+    {"cinemaId": "mel-classic", "cinema": "Classic Cinemas", "label": "Elsternwick", "format": "STANDARD", "url": "https://www.classiccinemas.com.au/"},
+    {"cinemaId": "mel-como", "cinema": "Palace Cinema Como", "label": "South Yarra", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como"},
+    {"cinemaId": "mel-village-jam", "cinema": "Village Jam Factory", "label": "South Yarra", "format": "STANDARD", "url": "https://villagecinemas.com.au/cinemas/jam-factory"},
+    {"cinemaId": "mel-lido", "cinema": "Lido Cinemas", "label": "Hawthorn", "format": "STANDARD", "url": "https://www.lidocinemas.com.au/"},
+    {"cinemaId": "mel-rivoli", "cinema": "Village Rivoli", "label": "Camberwell", "format": "STANDARD", "url": "https://villagecinemas.com.au/cinemas/rivoli"},
+    {"cinemaId": "mel-balwyn", "cinema": "Palace Balwyn", "label": "Balwyn", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn"},
+    {"cinemaId": "mel-brighton", "cinema": "Palace Brighton Bay", "label": "Brighton", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay"},
+    {"cinemaId": "mel-dendy-brighton", "cinema": "Dendy Brighton", "label": "Brighton", "format": "STANDARD", "url": "https://www.dendy.com.au/cinemas/brighton"},
+    {"cinemaId": "mel-cameo", "cinema": "Cameo Cinemas", "label": "Belgrave", "format": "STANDARD", "url": "https://www.cameocinemas.com.au/"},
+
+    # Inner North & West
+    {"cinemaId": "mel-sun", "cinema": "Sun Theatre", "label": "Yarraville", "format": "STANDARD", "url": "https://www.suntheatre.com.au/"},
+    {"cinemaId": "mel-westgarth", "cinema": "Palace Westgarth", "label": "Northcote", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth"},
+    {"cinemaId": "mel-pentridge", "cinema": "Palace Pentridge", "label": "Coburg", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge"},
+    {"cinemaId": "mel-hoyts-highpoint", "cinema": "HOYTS Highpoint", "label": "Maribyrnong", "format": "STANDARD", "url": "https://www.hoyts.com.au/cinemas/highpoint"},
+
+    # Outer Metro
+    {"cinemaId": "mel-hoyts-chadstone", "cinema": "HOYTS Chadstone", "label": "Chadstone", "format": "XTREME", "url": "https://www.hoyts.com.au/cinemas/chadstone"},
+    {"cinemaId": "mel-village-southland", "cinema": "Village Southland", "label": "Cheltenham", "format": "STANDARD", "url": "https://villagecinemas.com.au/cinemas/southland"},
+    {"cinemaId": "mel-village-doncaster", "cinema": "Village Doncaster", "label": "Doncaster", "format": "STANDARD", "url": "https://villagecinemas.com.au/cinemas/doncaster"},
+    {"cinemaId": "mel-hoyts-ringwood", "cinema": "HOYTS Eastland", "label": "Ringwood", "format": "STANDARD", "url": "https://www.hoyts.com.au/cinemas/eastland"},
 ]
 
 SESSION_TIMES_POOL = [
@@ -57,12 +80,13 @@ def main():
             else "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1200&q=80"
         )
 
-        # Assign 2–3 Melbourne venues with session times
-        v1 = MELBOURNE_VENUES[idx % len(MELBOURNE_VENUES)]
-        v2 = MELBOURNE_VENUES[(idx + 1) % len(MELBOURNE_VENUES)]
+        # Assign 4 Melbourne venues per movie with session times
         showtimes = [
-            {**v1, "times": SESSION_TIMES_POOL[idx % len(SESSION_TIMES_POOL)]},
-            {**v2, "times": SESSION_TIMES_POOL[(idx + 1) % len(SESSION_TIMES_POOL)]},
+            {
+                **MELBOURNE_VENUES[(idx + offset) % len(MELBOURNE_VENUES)],
+                "times": SESSION_TIMES_POOL[(idx + offset) % len(SESSION_TIMES_POOL)],
+            }
+            for offset in range(4)
         ]
 
         melbourne_movies.append({
