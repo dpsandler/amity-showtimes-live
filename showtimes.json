@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:33:44.768524Z",
+  "updatedAt": "2026-12-23T18:50:02.468131Z",
   "cities": {
     "Melbourne": [
       {
@@ -23,10 +23,10 @@
         "poster": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-astor",
-            "cinema": "Astor Theatre",
-            "label": "St Kilda",
-            "format": "35MM",
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
             "times": [
               "14:15",
               "17:30",
@@ -34,13 +34,34 @@
             ]
           },
           {
-            "cinemaId": "mel-acmi",
-            "cinema": "ACMI",
-            "label": "Federation Square",
-            "format": "4K",
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
             "times": [
               "16:00",
               "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
             ]
           }
         ]
@@ -66,13 +87,23 @@
         "poster": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-acmi",
-            "cinema": "ACMI",
-            "label": "Federation Square",
-            "format": "4K",
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
             "times": [
               "16:00",
               "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
             ]
           },
           {
@@ -81,8 +112,20 @@
             "label": "Carlton",
             "format": "STANDARD",
             "times": [
-              "18:30",
-              "21:00"
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
             ]
           }
         ]
@@ -108,9 +151,9 @@
         "poster": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-nova",
-            "cinema": "Cinema Nova",
-            "label": "Carlton",
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
             "format": "STANDARD",
             "times": [
               "18:30",
@@ -118,14 +161,35 @@
             ]
           },
           {
-            "cinemaId": "mel-sun",
-            "cinema": "Sun Theatre",
-            "label": "Yarraville",
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
             "format": "STANDARD",
             "times": [
               "15:45",
               "18:15",
               "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "times": [
+              "16:00",
+              "19:15"
             ]
           }
         ]
@@ -151,9 +215,9 @@
         "poster": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-sun",
-            "cinema": "Sun Theatre",
-            "label": "Yarraville",
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
             "format": "STANDARD",
             "times": [
               "15:45",
@@ -162,14 +226,34 @@
             ]
           },
           {
-            "cinemaId": "mel-lido",
-            "cinema": "Lido Cinemas",
-            "label": "Hawthorn",
-            "format": "STANDARD",
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
             "times": [
               "14:15",
               "17:30",
               "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
             ]
           }
         ]
@@ -195,10 +279,10 @@
         "poster": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-lido",
-            "cinema": "Lido Cinemas",
-            "label": "Hawthorn",
-            "format": "STANDARD",
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
             "times": [
               "14:15",
               "17:30",
@@ -206,13 +290,34 @@
             ]
           },
           {
-            "cinemaId": "mel-hoyts-mc",
-            "cinema": "HOYTS Melbourne Central",
-            "label": "CBD",
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
             "format": "IMAX",
             "times": [
               "16:00",
               "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
             ]
           }
         ]
@@ -238,13 +343,34 @@
         "poster": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-hoyts-mc",
-            "cinema": "HOYTS Melbourne Central",
-            "label": "CBD",
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
             "format": "IMAX",
             "times": [
               "16:00",
               "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
             ]
           },
           {
@@ -253,8 +379,9 @@
             "label": "South Yarra",
             "format": "STANDARD",
             "times": [
-              "18:30",
-              "21:00"
+              "14:15",
+              "17:30",
+              "20:45"
             ]
           }
         ]
@@ -280,9 +407,9 @@
         "poster": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-village-jam",
-            "cinema": "Village Jam Factory",
-            "label": "South Yarra",
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
             "format": "STANDARD",
             "times": [
               "18:30",
@@ -290,14 +417,35 @@
             ]
           },
           {
-            "cinemaId": "mel-astor",
-            "cinema": "Astor Theatre",
-            "label": "St Kilda",
-            "format": "35MM",
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
             "times": [
               "15:45",
               "18:15",
               "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "times": [
+              "16:00",
+              "19:15"
             ]
           }
         ]
@@ -323,10 +471,10 @@
         "poster": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-astor",
-            "cinema": "Astor Theatre",
-            "label": "St Kilda",
-            "format": "35MM",
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
             "times": [
               "15:45",
               "18:15",
@@ -334,14 +482,34 @@
             ]
           },
           {
-            "cinemaId": "mel-acmi",
-            "cinema": "ACMI",
-            "label": "Federation Square",
-            "format": "4K",
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
             "times": [
               "14:15",
               "17:30",
               "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
             ]
           }
         ]
@@ -367,10 +535,10 @@
         "poster": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-acmi",
-            "cinema": "ACMI",
-            "label": "Federation Square",
-            "format": "4K",
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
             "times": [
               "14:15",
               "17:30",
@@ -378,13 +546,34 @@
             ]
           },
           {
-            "cinemaId": "mel-nova",
-            "cinema": "Cinema Nova",
-            "label": "Carlton",
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
             "format": "STANDARD",
             "times": [
               "16:00",
               "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
             ]
           }
         ]
@@ -410,9 +599,9 @@
         "poster": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-nova",
-            "cinema": "Cinema Nova",
-            "label": "Carlton",
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
             "format": "STANDARD",
             "times": [
               "16:00",
@@ -420,13 +609,35 @@
             ]
           },
           {
-            "cinemaId": "mel-sun",
-            "cinema": "Sun Theatre",
-            "label": "Yarraville",
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
             "format": "STANDARD",
             "times": [
               "18:30",
               "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
             ]
           }
         ]
@@ -452,9 +663,9 @@
         "poster": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-sun",
-            "cinema": "Sun Theatre",
-            "label": "Yarraville",
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
             "format": "STANDARD",
             "times": [
               "18:30",
@@ -462,14 +673,35 @@
             ]
           },
           {
-            "cinemaId": "mel-lido",
-            "cinema": "Lido Cinemas",
-            "label": "Hawthorn",
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
             "format": "STANDARD",
             "times": [
               "15:45",
               "18:15",
               "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "times": [
+              "16:00",
+              "19:15"
             ]
           }
         ]
@@ -495,9 +727,9 @@
         "poster": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-lido",
-            "cinema": "Lido Cinemas",
-            "label": "Hawthorn",
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
             "format": "STANDARD",
             "times": [
               "15:45",
@@ -506,14 +738,34 @@
             ]
           },
           {
-            "cinemaId": "mel-hoyts-mc",
-            "cinema": "HOYTS Melbourne Central",
-            "label": "CBD",
-            "format": "IMAX",
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
             "times": [
               "14:15",
               "17:30",
               "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
             ]
           }
         ]
@@ -539,10 +791,10 @@
         "poster": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-hoyts-mc",
-            "cinema": "HOYTS Melbourne Central",
-            "label": "CBD",
-            "format": "IMAX",
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
             "times": [
               "14:15",
               "17:30",
@@ -550,13 +802,34 @@
             ]
           },
           {
-            "cinemaId": "mel-village-jam",
-            "cinema": "Village Jam Factory",
-            "label": "South Yarra",
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
             "format": "STANDARD",
             "times": [
               "16:00",
               "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
             ]
           }
         ]
@@ -582,9 +855,9 @@
         "poster": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-village-jam",
-            "cinema": "Village Jam Factory",
-            "label": "South Yarra",
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
             "format": "STANDARD",
             "times": [
               "16:00",
@@ -592,13 +865,35 @@
             ]
           },
           {
-            "cinemaId": "mel-astor",
-            "cinema": "Astor Theatre",
-            "label": "St Kilda",
-            "format": "35MM",
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
             "times": [
               "18:30",
               "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
             ]
           }
         ]
@@ -624,24 +919,45 @@
         "poster": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-astor",
-            "cinema": "Astor Theatre",
-            "label": "St Kilda",
-            "format": "35MM",
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
             "times": [
               "18:30",
               "21:00"
             ]
           },
           {
-            "cinemaId": "mel-acmi",
-            "cinema": "ACMI",
-            "label": "Federation Square",
-            "format": "4K",
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
             "times": [
               "15:45",
               "18:15",
               "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "times": [
+              "16:00",
+              "19:15"
             ]
           }
         ]
@@ -667,10 +983,10 @@
         "poster": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
         "showtimes": [
           {
-            "cinemaId": "mel-acmi",
-            "cinema": "ACMI",
-            "label": "Federation Square",
-            "format": "4K",
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
             "times": [
               "15:45",
               "18:15",
@@ -678,14 +994,34 @@
             ]
           },
           {
-            "cinemaId": "mel-nova",
-            "cinema": "Cinema Nova",
-            "label": "Carlton",
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
             "format": "STANDARD",
             "times": [
               "14:15",
               "17:30",
               "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "times": [
+              "18:30",
+              "21:00"
             ]
           }
         ]
