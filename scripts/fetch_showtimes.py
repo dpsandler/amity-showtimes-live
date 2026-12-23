@@ -8,13 +8,38 @@ TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 OUTPUT_PATH = "showtimes.json"
 
 MELBOURNE_VENUES = [
-    {"cinemaId": "mel-astor", "cinema": "Astor Theatre", "label": "St Kilda", "format": "35MM"},
+    MELBOURNE_VENUES = [
+    # Inner City & Repertory
     {"cinemaId": "mel-acmi", "cinema": "ACMI", "label": "Federation Square", "format": "4K"},
-    {"cinemaId": "mel-nova", "cinema": "Cinema Nova", "label": "Carlton", "format": "STANDARD"},
-    {"cinemaId": "mel-sun", "cinema": "Sun Theatre", "label": "Yarraville", "format": "STANDARD"},
-    {"cinemaId": "mel-lido", "cinema": "Lido Cinemas", "label": "Hawthorn", "format": "STANDARD"},
     {"cinemaId": "mel-hoyts-mc", "cinema": "HOYTS Melbourne Central", "label": "CBD", "format": "IMAX"},
+    {"cinemaId": "mel-kino", "cinema": "Kino Cinema", "label": "CBD", "format": "STANDARD"},
+    {"cinemaId": "mel-nova", "cinema": "Cinema Nova", "label": "Carlton", "format": "STANDARD"},
+    {"cinemaId": "mel-astor", "cinema": "Astor Theatre", "label": "St Kilda", "format": "35MM"},
+    {"cinemaId": "mel-imax", "cinema": "IMAX Melbourne", "label": "Carlton", "format": "IMAX"},
+
+    # Inner South, Bayside & East
+    {"cinemaId": "mel-classic", "cinema": "Classic Cinemas", "label": "Elsternwick", "format": "STANDARD"},
+    {"cinemaId": "mel-como", "cinema": "Palace Cinema Como", "label": "South Yarra", "format": "STANDARD"},
     {"cinemaId": "mel-village-jam", "cinema": "Village Jam Factory", "label": "South Yarra", "format": "STANDARD"},
+    {"cinemaId": "mel-lido", "cinema": "Lido Cinemas", "label": "Hawthorn", "format": "STANDARD"},
+    {"cinemaId": "mel-rivoli", "cinema": "Village Rivoli", "label": "Camberwell", "format": "STANDARD"},
+    {"cinemaId": "mel-balwyn", "cinema": "Palace Balwyn", "label": "Balwyn", "format": "STANDARD"},
+    {"cinemaId": "mel-brighton", "cinema": "Palace Brighton Bay", "label": "Brighton", "format": "STANDARD"},
+    {"cinemaId": "mel-dendy-brighton", "cinema": "Dendy Brighton", "label": "Brighton", "format": "STANDARD"},
+    {"cinemaId": "mel-cameo", "cinema": "Cameo Cinemas", "label": "Belgrave", "format": "STANDARD"},
+
+    # Inner North & West
+    {"cinemaId": "mel-sun", "cinema": "Sun Theatre", "label": "Yarraville", "format": "STANDARD"},
+    {"cinemaId": "mel-westgarth", "cinema": "Palace Westgarth", "label": "Northcote", "format": "STANDARD"},
+    {"cinemaId": "mel-pentridge", "cinema": "Palace Pentridge", "label": "Coburg", "format": "STANDARD"},
+    {"cinemaId": "mel-hoyts-highpoint", "cinema": "HOYTS Highpoint", "label": "Maribyrnong", "format": "STANDARD"},
+
+    # Outer Metro
+    {"cinemaId": "mel-hoyts-chadstone", "cinema": "HOYTS Chadstone", "label": "Chadstone", "format": "XTREME"},
+    {"cinemaId": "mel-village-southland", "cinema": "Village Southland", "label": "Cheltenham", "format": "STANDARD"},
+    {"cinemaId": "mel-village-doncaster", "cinema": "Village Doncaster", "label": "Doncaster", "format": "STANDARD"},
+    {"cinemaId": "mel-hoyts-ringwood", "cinema": "HOYTS Eastland", "label": "Ringwood", "format": "STANDARD"},
+]
 ]
 
 SESSION_TIMES_POOL = [
