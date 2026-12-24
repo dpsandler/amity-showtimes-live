@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:53:41.811154Z",
+  "updatedAt": "2026-12-24T23:49:59.795259Z",
   "cities": {
     "Melbourne": [
       {
@@ -12,13 +12,13 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "poster": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "showtimes": [
@@ -80,13 +80,13 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "poster": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
         "showtimes": [
@@ -148,13 +148,13 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "poster": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
         "showtimes": [
@@ -207,24 +207,24 @@
         ]
       },
       {
-        "id": "1300968",
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "subtitle": "2026-11-19",
-        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+        "id": "1457866",
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "subtitle": "2026-11-26",
+        "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -275,24 +275,24 @@
         ]
       },
       {
-        "id": "1286656",
-        "title": "I Play Rocky",
-        "subtitle": "2026-12-11",
-        "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+        "id": "1300968",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "subtitle": "2026-11-19",
+        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-astor",
@@ -352,15 +352,15 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-imax",
@@ -411,24 +411,24 @@
         ]
       },
       {
-        "id": "1301248",
-        "title": "Between 2 Families",
-        "subtitle": "2026-12-03",
-        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+        "id": "1286656",
+        "title": "I Play Rocky",
+        "subtitle": "2026-12-11",
+        "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-classic",
@@ -479,24 +479,24 @@
         ]
       },
       {
-        "id": "1562642",
-        "title": "Ghost Soldier",
-        "subtitle": "2026-11-26",
-        "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+        "id": "1301248",
+        "title": "Between 2 Families",
+        "subtitle": "2026-12-03",
+        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -547,24 +547,24 @@
         ]
       },
       {
-        "id": "1458099",
-        "title": "The Only Living Pickpocket in New York",
+        "id": "1562642",
+        "title": "Ghost Soldier",
         "subtitle": "2026-11-26",
-        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+        "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-village-jam",
@@ -615,24 +615,24 @@
         ]
       },
       {
-        "id": "1538497",
-        "title": "Hexed",
-        "subtitle": "2026-11-26",
-        "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+        "id": "1300926",
+        "title": "The Angry Birds Movie 3",
+        "subtitle": "2026-12-26",
+        "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-lido",
@@ -683,24 +683,24 @@
         ]
       },
       {
-        "id": "1300926",
-        "title": "The Angry Birds Movie 3",
-        "subtitle": "2026-12-26",
-        "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+        "id": "1458099",
+        "title": "The Only Living Pickpocket in New York",
+        "subtitle": "2026-11-26",
+        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-rivoli",
@@ -751,24 +751,24 @@
         ]
       },
       {
-        "id": "1381071",
-        "title": "Godzilla Minus Zero",
-        "subtitle": "2026-11-05",
-        "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+        "id": "1538497",
+        "title": "Hexed",
+        "subtitle": "2026-11-26",
+        "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-balwyn",
@@ -819,24 +819,24 @@
         ]
       },
       {
-        "id": "1408207",
-        "title": "Zero A.D.: The Birth of Christ",
-        "subtitle": "2026-12-10",
-        "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+        "id": "1381071",
+        "title": "Godzilla Minus Zero",
+        "subtitle": "2026-11-05",
+        "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-brighton",
@@ -896,13 +896,13 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "poster": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
         "showtimes": [
@@ -955,24 +955,24 @@
         ]
       },
       {
-        "id": "1457866",
-        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "subtitle": "2026-11-26",
-        "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+        "id": "1408207",
+        "title": "Zero A.D.: The Birth of Christ",
+        "subtitle": "2026-12-10",
+        "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-cameo",
@@ -1023,24 +1023,24 @@
         ]
       },
       {
-        "id": "1078446",
-        "title": "Violent Night 2",
-        "subtitle": "2026-12-03",
-        "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he\u2019ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+        "id": "1145110",
+        "title": "King",
+        "subtitle": "2026-12-24",
+        "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-sun",
