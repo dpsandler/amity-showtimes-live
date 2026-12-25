@@ -2,6 +2,7 @@
   "expo": {
     "name": "AMITY",
     "slug": "amity",
+    "owner": "amityville"
     "version": "1.0.0",
     "ios": {
       "bundleIdentifier": "com.dpsandler.amity"
