@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:42:21.876871Z",
+  "updatedAt": "2026-12-25T21:44:45.625078Z",
   "cities": {
     "Melbourne": [
       {
@@ -67,6 +67,224 @@
               "18:15",
               "20:45"
             ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
           }
         ]
       },
@@ -133,6 +351,224 @@
             "times": [
               "14:15",
               "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
               "20:45"
             ]
           }
@@ -203,6 +639,225 @@
               "16:00",
               "19:15"
             ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
           }
         ]
       },
@@ -270,6 +925,225 @@
             "times": [
               "18:30",
               "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
             ]
           }
         ]
@@ -339,6 +1213,224 @@
               "18:15",
               "20:45"
             ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
           }
         ]
       },
@@ -405,6 +1497,224 @@
             "times": [
               "14:15",
               "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
               "20:45"
             ]
           }
@@ -475,6 +1785,225 @@
               "16:00",
               "19:15"
             ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
           }
         ]
       },
@@ -542,6 +2071,225 @@
             "times": [
               "18:30",
               "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
             ]
           }
         ]
@@ -611,6 +2359,224 @@
               "18:15",
               "20:45"
             ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
           }
         ]
       },
@@ -677,6 +2643,224 @@
             "times": [
               "14:15",
               "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "15:45",
+              "18:15",
               "20:45"
             ]
           }
@@ -747,6 +2931,225 @@
               "16:00",
               "19:15"
             ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
           }
         ]
       },
@@ -814,6 +3217,225 @@
             "times": [
               "18:30",
               "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-sun",
+            "cinema": "Sun Theatre",
+            "label": "Yarraville",
+            "format": "STANDARD",
+            "url": "https://www.suntheatre.com.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "16:00",
+              "19:15"
             ]
           }
         ]
@@ -883,6 +3505,224 @@
               "18:15",
               "20:45"
             ]
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
           }
         ]
       },
@@ -949,6 +3789,224 @@
             "times": [
               "14:15",
               "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-pentridge",
+            "cinema": "Palace Pentridge",
+            "label": "Coburg",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "15:45",
+              "18:15",
               "20:45"
             ]
           }
@@ -1019,6 +4077,225 @@
               "16:00",
               "19:15"
             ]
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
           }
         ]
       },
@@ -1086,6 +4363,225 @@
             "times": [
               "18:30",
               "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-chadstone",
+            "cinema": "HOYTS Chadstone",
+            "label": "Chadstone",
+            "format": "XTREME",
+            "url": "https://www.hoyts.com.au/cinemas/chadstone",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-southland",
+            "cinema": "Village Southland",
+            "label": "Cheltenham",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/southland",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-doncaster",
+            "cinema": "Village Doncaster",
+            "label": "Doncaster",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/doncaster",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "format": "STANDARD",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-acmi",
+            "cinema": "ACMI",
+            "label": "Federation Square",
+            "format": "4K",
+            "url": "https://www.acmi.net.au/whats-on/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-hoyts-mc",
+            "cinema": "HOYTS Melbourne Central",
+            "label": "CBD",
+            "format": "IMAX",
+            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-kino",
+            "cinema": "Kino Cinema",
+            "label": "CBD",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/kino",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "format": "STANDARD",
+            "url": "https://www.cinemanova.com.au/",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-astor",
+            "cinema": "Astor Theatre",
+            "label": "St Kilda",
+            "format": "35MM",
+            "url": "https://www.astortheatre.net.au/",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-imax",
+            "cinema": "IMAX Melbourne",
+            "label": "Carlton",
+            "format": "IMAX",
+            "url": "https://imaxmelbourne.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "format": "STANDARD",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-como",
+            "cinema": "Palace Cinema Como",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-village-jam",
+            "cinema": "Village Jam Factory",
+            "label": "South Yarra",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "format": "STANDARD",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-rivoli",
+            "cinema": "Village Rivoli",
+            "label": "Camberwell",
+            "format": "STANDARD",
+            "url": "https://villagecinemas.com.au/cinemas/rivoli",
+            "times": [
+              "16:00",
+              "19:15"
+            ]
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "18:30",
+              "21:00"
+            ]
+          },
+          {
+            "cinemaId": "mel-brighton",
+            "cinema": "Palace Brighton Bay",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+            "times": [
+              "15:45",
+              "18:15",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-dendy-brighton",
+            "cinema": "Dendy Brighton",
+            "label": "Brighton",
+            "format": "STANDARD",
+            "url": "https://www.dendy.com.au/cinemas/brighton",
+            "times": [
+              "14:15",
+              "17:30",
+              "20:45"
+            ]
+          },
+          {
+            "cinemaId": "mel-cameo",
+            "cinema": "Cameo Cinemas",
+            "label": "Belgrave",
+            "format": "STANDARD",
+            "url": "https://www.cameocinemas.com.au/",
+            "times": [
+              "16:00",
+              "19:15"
             ]
           }
         ]
