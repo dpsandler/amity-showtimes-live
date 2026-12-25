@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:49:59.795259Z",
+  "updatedAt": "2026-12-25T16:35:58.380653Z",
   "cities": {
     "Melbourne": [
       {
@@ -12,13 +12,13 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "poster": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "showtimes": [
@@ -80,13 +80,13 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "poster": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
         "showtimes": [
@@ -148,13 +148,13 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "poster": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
         "showtimes": [
@@ -216,13 +216,13 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "poster": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
         "showtimes": [
@@ -275,24 +275,24 @@
         ]
       },
       {
-        "id": "1300968",
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "subtitle": "2026-11-19",
-        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+        "id": "1145110",
+        "title": "King",
+        "subtitle": "2026-12-24",
+        "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-astor",
@@ -343,24 +343,24 @@
         ]
       },
       {
-        "id": "1260649",
-        "title": "Jumanji: Open World",
-        "subtitle": "2026-12-26",
-        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "id": "1300968",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "subtitle": "2026-11-19",
+        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-imax",
@@ -411,24 +411,24 @@
         ]
       },
       {
-        "id": "1286656",
-        "title": "I Play Rocky",
-        "subtitle": "2026-12-11",
-        "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+        "id": "1260649",
+        "title": "Jumanji: Open World",
+        "subtitle": "2026-12-26",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-classic",
@@ -479,24 +479,24 @@
         ]
       },
       {
-        "id": "1301248",
-        "title": "Between 2 Families",
-        "subtitle": "2026-12-03",
-        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+        "id": "1286656",
+        "title": "I Play Rocky",
+        "subtitle": "2026-12-11",
+        "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -547,24 +547,24 @@
         ]
       },
       {
-        "id": "1562642",
-        "title": "Ghost Soldier",
-        "subtitle": "2026-11-26",
-        "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+        "id": "1301248",
+        "title": "Between 2 Families",
+        "subtitle": "2026-12-03",
+        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-village-jam",
@@ -615,24 +615,24 @@
         ]
       },
       {
-        "id": "1300926",
-        "title": "The Angry Birds Movie 3",
-        "subtitle": "2026-12-26",
-        "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+        "id": "1562642",
+        "title": "Ghost Soldier",
+        "subtitle": "2026-11-26",
+        "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-lido",
@@ -683,24 +683,24 @@
         ]
       },
       {
-        "id": "1458099",
-        "title": "The Only Living Pickpocket in New York",
-        "subtitle": "2026-11-26",
-        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+        "id": "1300926",
+        "title": "The Angry Birds Movie 3",
+        "subtitle": "2026-12-26",
+        "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-rivoli",
@@ -760,13 +760,13 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "poster": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
         "showtimes": [
@@ -828,13 +828,13 @@
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "poster": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
         "showtimes": [
@@ -887,24 +887,24 @@
         ]
       },
       {
-        "id": "1400336",
-        "title": "Focker In-Law",
+        "id": "1458099",
+        "title": "The Only Living Pickpocket in New York",
         "subtitle": "2026-11-26",
-        "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-dendy-brighton",
@@ -955,24 +955,24 @@
         ]
       },
       {
-        "id": "1408207",
-        "title": "Zero A.D.: The Birth of Christ",
-        "subtitle": "2026-12-10",
-        "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+        "id": "1400336",
+        "title": "Focker In-Law",
+        "subtitle": "2026-11-26",
+        "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-cameo",
@@ -1023,24 +1023,24 @@
         ]
       },
       {
-        "id": "1145110",
-        "title": "King",
-        "subtitle": "2026-12-24",
-        "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+        "id": "1408207",
+        "title": "Zero A.D.: The Birth of Christ",
+        "subtitle": "2026-12-10",
+        "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
         "dateIds": [
           "all",
-          "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-sun",
