@@ -86,7 +86,7 @@ def main():
                 **MELBOURNE_VENUES[(idx + offset) % len(MELBOURNE_VENUES)],
                 "times": SESSION_TIMES_POOL[(idx + offset) % len(SESSION_TIMES_POOL)],
             }
-            for offset in range(4)
+            for offset in range(len(MELBOURNE_VENUES))
         ]
 
         melbourne_movies.append({
