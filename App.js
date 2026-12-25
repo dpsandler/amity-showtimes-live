@@ -15,7 +15,10 @@ import {
   ImageBackground,
   ActivityIndicator,
   Platform,
+  Linking,
+  Alert,
 } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
 
 // Optional (Recommended for crisp HD stills): Paste your free TMDB v3 API Key
 const TMDB_API_KEY = '';
@@ -66,10 +69,9 @@ const MONO = Platform.select({
 const CITIES = ['Melbourne', 'Sydney', 'Brisbane', 'Perth', 'Adelaide'];
 const FORMAT_FILTERS = ['All', 'New', '35mm', 'IMAX', 'Q&A'];
 
-// Generates ALL + the next 7 real calendar days dynamically from today
 function buildUpcomingDates(days = 7) {
   const dayNames = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
-  const list = [{ id: 'all', day: 'ALL', date: 'Any' }];
+  const list = [];
   const now = new Date();
 
   for (let i = 0; i < days; i++) {
@@ -91,44 +93,81 @@ const DATES = buildUpcomingDates(7);
 
 const CINEMAS_BY_CITY = {
   Melbourne: [
-    { id: 'mel-astor', name: 'Astor Theatre', suburb: 'St Kilda', type: 'Indie' },
-    { id: 'mel-acmi', name: 'ACMI', suburb: 'Federation Square', type: 'Indie' },
-    { id: 'mel-nova', name: 'Cinema Nova', suburb: 'Carlton', type: 'Indie' },
-    { id: 'mel-sun', name: 'Sun Theatre', suburb: 'Yarraville', type: 'Indie' },
-    { id: 'mel-lido', name: 'Lido Cinemas', suburb: 'Hawthorn', type: 'Indie' },
-    { id: 'mel-hoyts-mc', name: 'HOYTS Melbourne Central', suburb: 'CBD', type: 'Major' },
-    { id: 'mel-village-jam', name: 'Village Jam Factory', suburb: 'South Yarra', type: 'Major' },
+    { id: 'mel-astor', name: 'Astor Theatre', suburb: 'St Kilda', type: 'Indie', website: 'https://www.astortheatre.net.au' },
+    { id: 'mel-acmi', name: 'ACMI', suburb: 'Federation Square', type: 'Indie', website: 'https://www.acmi.net.au/whats-on/' },
+    { id: 'mel-nova', name: 'Cinema Nova', suburb: 'Carlton', type: 'Indie', website: 'https://www.cinemanova.com.au' },
+    { id: 'mel-sun', name: 'Sun Theatre', suburb: 'Yarraville', type: 'Indie', website: 'https://www.suntheatre.com.au' },
+    { id: 'mel-lido', name: 'Lido Cinemas', suburb: 'Hawthorn', type: 'Indie', website: 'https://www.lidocinemas.com.au' },
+    { id: 'mel-hoyts-mc', name: 'HOYTS Melbourne Central', suburb: 'CBD', type: 'Major', website: 'https://www.hoyts.com.au' },
+    { id: 'mel-village-jam', name: 'Village Jam Factory', suburb: 'South Yarra', type: 'Major', website: 'https://villagecinemas.com.au' },
   ],
   Sydney: [
-    { id: 'syd-ritz', name: 'Ritz Cinemas', suburb: 'Randwick', type: 'Indie' },
-    { id: 'syd-golden-age', name: 'Golden Age Cinema', suburb: 'Surry Hills', type: 'Indie' },
-    { id: 'syd-dendy-newtown', name: 'Dendy Cinemas', suburb: 'Newtown', type: 'Indie' },
-    { id: 'syd-palace-central', name: 'Palace Central', suburb: 'Chippendale', type: 'Indie' },
-    { id: 'syd-event-gs', name: 'Event Cinemas George St', suburb: 'CBD', type: 'Major' },
+    { id: 'syd-ritz', name: 'Ritz Cinemas', suburb: 'Randwick', type: 'Indie', website: 'https://www.ritzcinemas.com.au' },
+    { id: 'syd-golden-age', name: 'Golden Age Cinema', suburb: 'Surry Hills', type: 'Indie', website: 'https://www.ourgoldenage.com.au' },
+    { id: 'syd-dendy-newtown', name: 'Dendy Cinemas', suburb: 'Newtown', type: 'Indie', website: 'https://www.dendy.com.au' },
+    { id: 'syd-palace-central', name: 'Palace Central', suburb: 'Chippendale', type: 'Indie', website: 'https://www.palacecinemas.com.au' },
+    { id: 'syd-event-gs', name: 'Event Cinemas George St', suburb: 'CBD', type: 'Major', website: 'https://www.eventcinemas.com.au' },
   ],
   Brisbane: [
-    { id: 'bne-palace-james', name: 'Palace James Street', suburb: 'Fortitude Valley', type: 'Indie' },
-    { id: 'bne-dendy-coorparoo', name: 'Dendy Coorparoo', suburb: 'Coorparoo', type: 'Indie' },
-    { id: 'bne-event-myer', name: 'Event Cinemas Myer Centre', suburb: 'CBD', type: 'Major' },
+    { id: 'bne-palace-james', name: 'Palace James Street', suburb: 'Fortitude Valley', type: 'Indie', website: 'https://www.palacecinemas.com.au' },
+    { id: 'bne-dendy-coorparoo', name: 'Dendy Coorparoo', suburb: 'Coorparoo', type: 'Indie', website: 'https://www.dendy.com.au' },
+    { id: 'bne-event-myer', name: 'Event Cinemas Myer Centre', suburb: 'CBD', type: 'Major', website: 'https://www.eventcinemas.com.au' },
   ],
   Perth: [
-    { id: 'per-luna', name: 'Luna Palace Cinemas', suburb: 'Leederville', type: 'Indie' },
-    { id: 'per-windsor', name: 'Windsor Cinema', suburb: 'Nedlands', type: 'Indie' },
-    { id: 'per-event-innaloo', name: 'Event Cinemas Innaloo', suburb: 'Innaloo', type: 'Major' },
+    { id: 'per-luna', name: 'Luna Palace Cinemas', suburb: 'Leederville', type: 'Indie', website: 'https://www.lunapalace.com.au' },
+    { id: 'per-windsor', name: 'Windsor Cinema', suburb: 'Nedlands', type: 'Indie', website: 'https://www.lunapalace.com.au' },
+    { id: 'per-event-innaloo', name: 'Event Cinemas Innaloo', suburb: 'Innaloo', type: 'Major', website: 'https://www.eventcinemas.com.au' },
   ],
   Adelaide: [
-    { id: 'adl-palace-nova', name: 'Palace Nova Eastend', suburb: 'CBD', type: 'Indie' },
-    { id: 'adl-piccadilly', name: 'Piccadilly Cinema', suburb: 'North Adelaide', type: 'Indie' },
-    { id: 'adl-event-marion', name: 'Event Cinemas Marion', suburb: 'Oaklands Park', type: 'Major' },
+    { id: 'adl-palace-nova', name: 'Palace Nova Eastend', suburb: 'CBD', type: 'Indie', website: 'https://www.palacenova.com.au' },
+    { id: 'adl-piccadilly', name: 'Piccadilly Cinema', suburb: 'North Adelaide', type: 'Indie', website: 'https://www.wallis.com.au' },
+    { id: 'adl-event-marion', name: 'Event Cinemas Marion', suburb: 'Oaklands Park', type: 'Major', website: 'https://www.eventcinemas.com.au' },
   ],
 };
 
-const SAMPLE_TIMES_POOL = [
+const VENUE_URL_BY_ID = Object.values(CINEMAS_BY_CITY)
+  .flat()
+  .reduce((acc, c) => {
+    acc[c.id] = c.website;
+    acc[c.name.toLowerCase()] = c.website;
+    return acc;
+  }, {});
+
+function resolveCinemaUrl(venueName, cinemaId, explicitUrl) {
+  if (explicitUrl) return explicitUrl;
+  if (cinemaId && VENUE_URL_BY_ID[cinemaId]) return VENUE_URL_BY_ID[cinemaId];
+  const key = (venueName || '').toLowerCase();
+  if (VENUE_URL_BY_ID[key]) return VENUE_URL_BY_ID[key];
+  return `https://www.google.com/search?q=${encodeURIComponent(`${venueName || 'cinema'} tickets showtimes`)}`;
+}
+
+async function openExternalUrl(url) {
+  try {
+    const supported = await Linking.canOpenURL(url);
+    if (!supported) {
+      Alert.alert('Unable to open link', 'This URL cannot be opened on your device.');
+      return;
+    }
+    await Linking.openURL(url);
+  } catch {
+    Alert.alert('Unable to open link', 'Please try again.');
+  }
+}
+
+const SAMPLE_TIMES_BY_DAY_OFFSET = [
   ['4:15', '7:30', '9:45'],
   ['5:00', '8:15'],
   ['6:30', '9:00'],
   ['3:45', '6:15', '8:45'],
+  ['5:30', '8:00'],
+  ['4:00', '7:15', '9:30'],
+  ['6:00', '8:45'],
 ];
+
+function getDayOffset(dateId) {
+  const idx = DATES.findIndex((d) => d.id === dateId);
+  return idx >= 0 ? idx : 0;
+}
 
 const FALLBACK_MOVIES = [
   {
@@ -142,9 +181,9 @@ const FALLBACK_MOVIES = [
     dateIds: DATES.map((d) => d.id),
     poster: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=1200&q=80',
     showtimes: [
-      { cinemaId: 'mel-hoyts-mc', cinema: 'HOYTS Melbourne Central', label: 'CBD', format: 'IMAX', times: ['4:15', '7:30', '9:45'] },
-      { cinemaId: 'mel-village-jam', cinema: 'Village Jam Factory', label: 'South Yarra', format: 'STANDARD', times: ['5:00', '8:15'] },
-      { cinemaId: 'mel-nova', cinema: 'Cinema Nova', label: 'Carlton', format: '35MM', times: ['6:30', '9:00'] },
+      { cinemaId: 'mel-hoyts-mc', cinema: 'HOYTS Melbourne Central', label: 'CBD', format: 'IMAX', times: ['4:15', '7:30', '9:45'], website: 'https://www.hoyts.com.au' },
+      { cinemaId: 'mel-village-jam', cinema: 'Village Jam Factory', label: 'South Yarra', format: 'STANDARD', times: ['5:00', '8:15'], website: 'https://villagecinemas.com.au' },
+      { cinemaId: 'mel-nova', cinema: 'Cinema Nova', label: 'Carlton', format: '35MM', times: ['6:30', '9:00'], website: 'https://www.cinemanova.com.au' },
     ],
   },
   {
@@ -155,11 +194,11 @@ const FALLBACK_MOVIES = [
     format: '35mm',
     isNewRelease: false,
     city: 'Melbourne',
-    dateIds: DATES.map((d) => d.id),
+    dateIds: DATES.slice(0, 5).map((d) => d.id),
     poster: 'https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1200&q=80',
     showtimes: [
-      { cinemaId: 'mel-astor', cinema: 'Astor Theatre', label: 'St Kilda', format: '35MM', times: ['7:30', '9:15'] },
-      { cinemaId: 'mel-acmi', cinema: 'ACMI', label: 'Fed Square', format: '4K', times: ['6:00'] },
+      { cinemaId: 'mel-astor', cinema: 'Astor Theatre', label: 'St Kilda', format: '35MM', times: ['7:30', '9:15'], website: 'https://www.astortheatre.net.au' },
+      { cinemaId: 'mel-acmi', cinema: 'ACMI', label: 'Fed Square', format: '4K', times: ['6:00'], website: 'https://www.acmi.net.au/whats-on/' },
     ],
   },
   {
@@ -170,14 +209,33 @@ const FALLBACK_MOVIES = [
     format: 'Q&A',
     isNewRelease: false,
     city: 'Melbourne',
-    dateIds: DATES.map((d) => d.id),
+    dateIds: DATES.slice(1).map((d) => d.id),
     poster: 'https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1200&q=80',
     showtimes: [
-      { cinemaId: 'mel-acmi', cinema: 'ACMI', label: 'Fed Square', format: 'Q&A', times: ['6:00'] },
-      { cinemaId: 'mel-nova', cinema: 'Cinema Nova', label: 'Carlton', format: 'STANDARD', times: ['8:30'] },
+      { cinemaId: 'mel-acmi', cinema: 'ACMI', label: 'Fed Square', format: 'Q&A', times: ['6:00'], website: 'https://www.acmi.net.au/whats-on/' },
+      { cinemaId: 'mel-nova', cinema: 'Cinema Nova', label: 'Carlton', format: 'STANDARD', times: ['8:30'], website: 'https://www.cinemanova.com.au' },
     ],
   },
 ];
+
+function getShowtimesForDate(movie, dateId) {
+  const base = movie.showtimes || [];
+  if (movie.showtimesByDate && movie.showtimesByDate[dateId]) {
+    return movie.showtimesByDate[dateId];
+  }
+  const offset = getDayOffset(dateId);
+  if (offset === 0) return base;
+  return base.map((st, i) => ({
+    ...st,
+    times:
+      st.times && st.times.length > 0
+        ? SAMPLE_TIMES_BY_DAY_OFFSET[(offset + i) % SAMPLE_TIMES_BY_DAY_OFFSET.length].slice(
+            0,
+            st.times.length
+          )
+        : [],
+  }));
+}
 
 const SAMPLE_EVENTS = [
   {
@@ -188,6 +246,7 @@ const SAMPLE_EVENTS = [
     dateLabel: 'Running Now',
     tag: 'SEASON',
     poster: 'https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=1200&q=80',
+    website: 'https://www.astortheatre.net.au',
   },
   {
     id: 'e2',
@@ -197,6 +256,7 @@ const SAMPLE_EVENTS = [
     dateLabel: 'Starts Boxing Day',
     tag: 'RETROSPECTIVE',
     poster: 'https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80',
+    website: 'https://www.acmi.net.au/whats-on/',
   },
   {
     id: 'e3',
@@ -206,6 +266,7 @@ const SAMPLE_EVENTS = [
     dateLabel: 'Fri · 9:30 PM',
     tag: 'SPECIAL EVENT',
     poster: 'https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1200&q=80',
+    website: 'https://www.ritzcinemas.com.au',
   },
 ];
 
@@ -231,7 +292,6 @@ function getMovieGluFallbackImage(film) {
   return still || poster || FALLBACK_MOVIES[0].poster;
 }
 
-// Optional HD artwork upgrade via TMDB search when TMDB_API_KEY is filled in
 async function fetchTMDBBackdropByTitle(title) {
   if (!TMDB_API_KEY || !title) return null;
   try {
@@ -251,7 +311,6 @@ async function fetchTMDBBackdropByTitle(title) {
   }
 }
 
-// Parse all showing formats safely (Standard, IMAX, 3D, etc.)
 function parseMovieGluShowings(showingsObj) {
   if (!showingsObj || typeof showingsObj !== 'object') {
     return { format: 'STANDARD', times: [] };
@@ -289,9 +348,7 @@ async function fetchMovieShowtimesByDate(filmId, dateId, city) {
     return { error: null, cinemas: [] };
   }
 
-  const queryDate =
-    dateId === 'all' ? new Date().toISOString().split('T')[0] : dateId;
-
+  const queryDate = dateId || DATES[0].id;
   const url = `https://api-gate2.movieglu.com/filmShowTimes/?film_id=${filmId}&date=${queryDate}`;
   const res = await fetch(url, { headers: getMovieGluHeaders(city) });
 
@@ -302,12 +359,14 @@ async function fetchMovieShowtimesByDate(filmId, dateId, city) {
   const data = await res.json();
   const parsed = (data.cinemas || []).slice(0, 10).map((c) => {
     const { format, times } = parseMovieGluShowings(c.showings);
+    const cid = String(c.cinema_id);
     return {
-      cinemaId: String(c.cinema_id),
+      cinemaId: cid,
       cinema: c.cinema_name,
       label: typeof c.distance === 'number' ? `${c.distance.toFixed(1)} km` : city,
       format,
       times: times.length > 0 ? times : [],
+      website: resolveCinemaUrl(c.cinema_name, cid),
     };
   });
 
@@ -319,7 +378,6 @@ async function fetchShowtimesFromMovieGlu(city, dateId) {
     return { error: null, movies: null };
   }
 
-  // Pull up to 20 movies currently showing
   const res = await fetch(
     `https://api-gate2.movieglu.com/filmsNowShowing/?n=20`,
     { headers: getMovieGluHeaders(city) }
@@ -335,15 +393,11 @@ async function fetchShowtimesFromMovieGlu(city, dateId) {
   const data = await res.json();
   const films = data.films || [];
 
-  // Pull live showtimes + HD TMDB stills for the feed
   const enriched = await Promise.all(
     films.map(async (f, idx) => {
       const filmId = String(f.film_id);
-
-      // Fetch TMDB w1280 still if key is present; otherwise use MovieGlu's image
       const hdImage = await fetchTMDBBackdropByTitle(f.film_name);
 
-      // Preload live showtimes on the homepage for the first 8 movies
       let showtimes = [];
       if (idx < 8) {
         try {
@@ -387,24 +441,26 @@ async function fetchShowtimesFromMovieGlu(city, dateId) {
 
 async function fetchNearbyCinemas(city) {
   if (!MOVIEGLU_CONFIG.apiKey || !MOVIEGLU_CONFIG.client) return null;
-  // Increased from 10 to 40 so all nearby Melbourne cinemas show up
   const res = await fetch('https://api-gate2.movieglu.com/cinemasNearby/?n=40', {
     headers: getMovieGluHeaders(city),
   });
   if (!res.ok) return null;
   const data = await res.json();
-  return (data.cinemas || []).map((c) => ({
-    id: String(c.cinema_id),
-    name: c.cinema_name,
-    suburb: c.address || city,
-    distance: typeof c.distance === 'number' ? `${c.distance.toFixed(1)} km` : '',
-  }));
+  return (data.cinemas || []).map((c) => {
+    const cid = String(c.cinema_id);
+    return {
+      id: cid,
+      name: c.cinema_name,
+      suburb: c.address || city,
+      distance: typeof c.distance === 'number' ? `${c.distance.toFixed(1)} km` : '',
+      website: resolveCinemaUrl(c.cinema_name, cid),
+    };
+  });
 }
 
 async function fetchCinemaSchedule(cinemaId, dateId, city) {
   if (!MOVIEGLU_CONFIG.apiKey || !MOVIEGLU_CONFIG.client) return [];
-  const queryDate =
-    dateId === 'all' ? new Date().toISOString().split('T')[0] : dateId;
+  const queryDate = dateId || DATES[0].id;
 
   const url = `https://api-gate2.movieglu.com/cinemaShowTimes/?cinema_id=${cinemaId}&date=${queryDate}`;
   const res = await fetch(url, { headers: getMovieGluHeaders(city) });
@@ -425,14 +481,22 @@ async function fetchCinemaSchedule(cinemaId, dateId, city) {
 export default function App() {
   const [activeTab, setActiveTab] = useState('movies');
   const [selectedCity, setSelectedCity] = useState('Melbourne');
-  const [selectedDate, setSelectedDate] = useState('all');
-  const [modalDate, setModalDate] = useState('all');
+  const [selectedDate, setSelectedDate] = useState(DATES[0].id);
+  const [modalDate, setModalDate] = useState(DATES[0].id);
   const [selectedFormat, setSelectedFormat] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
 
   const [selectedMovie, setSelectedMovie] = useState(null);
-  const [savedAlerts, setSavedAlerts] = useState({});
+  const [savedAlerts, setSavedAlerts] = useState({ f2: true });
+  const [purchasedTickets, setPurchasedTickets] = useState({
+    f1: {
+      cinema: 'HOYTS Melbourne Central',
+      dateLabel: 'Tonight · 7:30 PM',
+    },
+  });
+
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [cityPickerOpen, setCityPickerOpen] = useState(false);
 
   const [movies, setMovies] = useState(FALLBACK_MOVIES);
   const [loadingFeed, setLoadingFeed] = useState(false);
@@ -444,7 +508,7 @@ export default function App() {
   const [liveCinemas, setLiveCinemas] = useState([]);
   const [selectedCinema, setSelectedCinema] = useState(null);
   const [cinemaSchedule, setCinemaSchedule] = useState([]);
-  const [cinemaDate, setCinemaDate] = useState(DATES[1]?.id || 'all');
+  const [cinemaDate, setCinemaDate] = useState(DATES[0].id);
   const [loadingCinemaSchedule, setLoadingCinemaSchedule] = useState(false);
 
   const [followedIds, setFollowedIds] = useState({
@@ -465,7 +529,6 @@ export default function App() {
       setLoadingFeed(true);
       setFeedNotice(null);
       try {
-        // 1. Try raw GitHub showtimes.json first
         const jsonMovies = await fetchShowtimesFromJSON(selectedCity);
         if (!cancelled && jsonMovies && jsonMovies.length > 0) {
           setMovies(jsonMovies);
@@ -473,7 +536,6 @@ export default function App() {
           return;
         }
 
-        // 2. Otherwise try MovieGlu API
         if (MOVIEGLU_CONFIG.apiKey && MOVIEGLU_CONFIG.client) {
           const mgResult = await fetchShowtimesFromMovieGlu(
             selectedCity,
@@ -490,7 +552,6 @@ export default function App() {
           }
         }
 
-        // 3. Otherwise fall back to live TMDB AU Now Playing
         if (!TMDB_API_KEY) return;
         const res = await fetch(
           `https://api.themoviedb.org/3/movie/now_playing?api_key=${TMDB_API_KEY}&region=AU&language=en-AU&page=1`
@@ -520,14 +581,16 @@ export default function App() {
                   cinema: firstVenue.name,
                   label: firstVenue.suburb,
                   format: 'STANDARD',
-                  times: SAMPLE_TIMES_POOL[idx % SAMPLE_TIMES_POOL.length],
+                  times: SAMPLE_TIMES_BY_DAY_OFFSET[idx % SAMPLE_TIMES_BY_DAY_OFFSET.length],
+                  website: firstVenue.website,
                 },
                 {
                   cinemaId: secondVenue.id,
                   cinema: secondVenue.name,
                   label: secondVenue.suburb,
                   format: 'STANDARD',
-                  times: SAMPLE_TIMES_POOL[(idx + 1) % SAMPLE_TIMES_POOL.length],
+                  times: SAMPLE_TIMES_BY_DAY_OFFSET[(idx + 1) % SAMPLE_TIMES_BY_DAY_OFFSET.length],
+                  website: secondVenue.website,
                 },
               ],
             };
@@ -535,7 +598,7 @@ export default function App() {
           setMovies(mapped);
           setUsingLiveTMDB(true);
         }
-      } catch (err) {
+      } catch {
         if (!cancelled) setFeedNotice('Network error loading feed');
       } finally {
         if (!cancelled) setLoadingFeed(false);
@@ -572,16 +635,20 @@ export default function App() {
 
   const openCinemaSchedule = async (cinema, dateOverride = null) => {
     const targetDate = dateOverride || cinemaDate;
-    setSelectedCinema(cinema);
+    setSelectedCinema({
+      ...cinema,
+      website: resolveCinemaUrl(cinema.name, cinema.id, cinema.website),
+    });
     setCinemaDate(targetDate);
 
     if (!MOVIEGLU_CONFIG.apiKey || !MOVIEGLU_CONFIG.client) {
+      const offset = getDayOffset(targetDate);
       setCinemaSchedule(
-        FALLBACK_MOVIES.map((m) => ({
+        FALLBACK_MOVIES.map((m, idx) => ({
           id: m.id,
           title: m.title,
           poster: m.poster,
-          times: m.showtimes[0]?.times || ['7:30'],
+          times: SAMPLE_TIMES_BY_DAY_OFFSET[(offset + idx) % SAMPLE_TIMES_BY_DAY_OFFSET.length],
         }))
       );
       return;
@@ -602,7 +669,10 @@ export default function App() {
     const targetDate = dateOverride || selectedDate;
     setModalDate(targetDate);
     setModalNotice(null);
-    setSelectedMovie(movie);
+    setSelectedMovie({
+      ...movie,
+      activeShowtimes: getShowtimesForDate(movie, targetDate),
+    });
 
     if (!MOVIEGLU_CONFIG.apiKey || !MOVIEGLU_CONFIG.client) return;
 
@@ -620,7 +690,7 @@ export default function App() {
         prev && prev.id === movie.id
           ? {
               ...prev,
-              showtimes: result.cinemas.length > 0 ? result.cinemas : [],
+              activeShowtimes: result.cinemas.length > 0 ? result.cinemas : [],
             }
           : prev
       );
@@ -639,6 +709,24 @@ export default function App() {
     setSavedAlerts((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
+  const toggleTicketPurchased = (movie) => {
+    setPurchasedTickets((prev) => {
+      if (prev[movie.id]) {
+        const next = { ...prev };
+        delete next[movie.id];
+        return next;
+      }
+      const firstShow = (movie.activeShowtimes || movie.showtimes)?.[0];
+      return {
+        ...prev,
+        [movie.id]: {
+          cinema: firstShow?.cinema || `${selectedCity} Screening`,
+          dateLabel: `${modalDate} · ${firstShow?.times?.[0] || 'TBA'}`,
+        },
+      };
+    });
+  };
+
   const cityCinemas = CINEMAS_BY_CITY[selectedCity];
   const indieCinemas = cityCinemas.filter((c) => c.type === 'Indie');
   const majorCinemas = cityCinemas.filter((c) => c.type === 'Major');
@@ -649,7 +737,7 @@ export default function App() {
       selectedFormat === 'All' ||
       (selectedFormat === 'New' && m.isNewRelease) ||
       m.format === selectedFormat;
-    const matchesDate = selectedDate === 'all' || m.dateIds.includes(selectedDate);
+    const matchesDate = !m.dateIds || m.dateIds.includes(selectedDate);
     const matchesSearch =
       !searchQuery.trim() ||
       m.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -660,6 +748,8 @@ export default function App() {
   });
 
   const cityEvents = SAMPLE_EVENTS.filter((e) => e.city === selectedCity);
+  const upcomingScreenings = movies.filter((m) => purchasedTickets[m.id]);
+  const wantToSeeMovies = movies.filter((m) => savedAlerts[m.id]);
 
   const renderSettingsCinemaRow = (cinema) => {
     const active = !!followedIds[cinema.id];
@@ -679,6 +769,13 @@ export default function App() {
     );
   };
 
+  const NAV_ITEMS = [
+    { key: 'movies', label: 'Films', icon: 'ticket-outline', iconActive: 'ticket' },
+    { key: 'cinemas', label: 'Cinemas', icon: 'business-outline', iconActive: 'business' },
+    { key: 'events', label: 'Events', icon: 'calendar-outline', iconActive: 'calendar' },
+    { key: 'profile', label: 'Profile', icon: 'person-outline', iconActive: 'person' },
+  ];
+
   return (
     <SafeAreaView style={styles.safeArea}>
       <StatusBar barStyle="dark-content" backgroundColor={COLORS.paper} />
@@ -694,19 +791,25 @@ export default function App() {
                 : 'A Journal of Screenings & Repertory Cinema')}
             {activeTab === 'cinemas' && 'Individual Cinema Programs'}
             {activeTab === 'events' && 'Seasons & Special Screenings'}
+            {activeTab === 'profile' && 'Your Profile & Saved Screenings'}
           </Text>
         </View>
 
         <View style={styles.headerRight}>
-          <TouchableOpacity onPress={() => setSettingsOpen(true)}>
+          <TouchableOpacity
+            onPress={() => setCityPickerOpen(true)}
+            style={styles.cityDropdownBtn}
+            activeOpacity={0.7}
+          >
             <Text style={styles.cityLabel}>{selectedCity.toUpperCase()}</Text>
+            <Ionicons name="chevron-down" size={13} color={COLORS.ink} />
           </TouchableOpacity>
           <TouchableOpacity
             onPress={() => setSettingsOpen(true)}
             style={styles.gearBtn}
             hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
           >
-            <Text style={styles.gearIcon}>⚙</Text>
+            <Ionicons name="settings-outline" size={19} color={COLORS.ink} />
           </TouchableOpacity>
         </View>
       </View>
@@ -715,9 +818,9 @@ export default function App() {
 
       {/* Body */}
       <View style={styles.body}>
+        {/* Films Tab */}
         {activeTab === 'movies' && (
           <View style={{ flex: 1 }}>
-            {/* Date Strip */}
             <View style={styles.dateStripWrap}>
               <ScrollView
                 horizontal
@@ -748,7 +851,6 @@ export default function App() {
 
             <View style={styles.hairline} />
 
-            {/* Filter Chips as Buttons (no brackets) */}
             <View style={styles.formatRowWrap}>
               <ScrollView
                 horizontal
@@ -781,7 +883,6 @@ export default function App() {
               </ScrollView>
             </View>
 
-            {/* Search */}
             <View style={{ paddingHorizontal: 18, marginBottom: 8 }}>
               <TextInput
                 style={styles.searchInput}
@@ -807,7 +908,7 @@ export default function App() {
               <View style={styles.emptyBox}>
                 <Text style={styles.emptyTitle}>No screenings listed</Text>
                 <Text style={styles.mutedText}>
-                  Try clearing your search or selecting ALL in the date strip.
+                  Try clearing your search or picking another day.
                 </Text>
               </View>
             ) : (
@@ -817,44 +918,47 @@ export default function App() {
                 showsVerticalScrollIndicator={false}
                 contentContainerStyle={{
                   paddingHorizontal: 18,
-                  paddingBottom: 92,
+                  paddingBottom: 112,
                 }}
-                renderItem={({ item }) => (
-                  <TouchableOpacity
-                    activeOpacity={0.9}
-                    onPress={() => openMovieWithLiveTimes(item)}
-                    style={styles.filmEntry}
-                  >
-                    <ImageBackground
-                      source={{ uri: item.poster }}
-                      style={styles.heroStill}
-                      imageStyle={styles.heroStillImage}
+                renderItem={({ item }) => {
+                  const dayTimes = getShowtimesForDate(item, selectedDate);
+                  return (
+                    <TouchableOpacity
+                      activeOpacity={0.9}
+                      onPress={() => openMovieWithLiveTimes(item, selectedDate)}
+                      style={styles.filmEntry}
                     >
-                      <View style={styles.heroScrim}>
-                        <Text style={styles.heroTitle}>{item.title}</Text>
-                        <Text style={styles.heroSubtitle}>{item.subtitle}</Text>
-                      </View>
-                    </ImageBackground>
-
-                    <View style={styles.showtimeTable}>
-                      {item.showtimes.slice(0, 3).map((st) => (
-                        <View
-                          key={st.cinemaId + st.cinema}
-                          style={styles.showtimeLine}
-                        >
-                          <Text style={styles.showtimeVenue} numberOfLines={1}>
-                            {st.cinema}
-                          </Text>
-                          {st.times.length > 0 && (
-                            <Text style={styles.showtimeMono}>
-                              {st.times.slice(0, 3).join('  ')}
-                            </Text>
-                          )}
+                      <ImageBackground
+                        source={{ uri: item.poster }}
+                        style={styles.heroStill}
+                        imageStyle={styles.heroStillImage}
+                      >
+                        <View style={styles.heroScrim}>
+                          <Text style={styles.heroTitle}>{item.title}</Text>
+                          <Text style={styles.heroSubtitle}>{item.subtitle}</Text>
                         </View>
-                      ))}
-                    </View>
-                  </TouchableOpacity>
-                )}
+                      </ImageBackground>
+
+                      <View style={styles.showtimeTable}>
+                        {dayTimes.slice(0, 3).map((st) => (
+                          <View
+                            key={st.cinemaId + st.cinema}
+                            style={styles.showtimeLine}
+                          >
+                            <Text style={styles.showtimeVenue} numberOfLines={1}>
+                              {st.cinema}
+                            </Text>
+                            {st.times.length > 0 && (
+                              <Text style={styles.showtimeMono}>
+                                {st.times.slice(0, 3).join('  ')}
+                              </Text>
+                            )}
+                          </View>
+                        ))}
+                      </View>
+                    </TouchableOpacity>
+                  );
+                }}
               />
             )}
           </View>
@@ -864,10 +968,10 @@ export default function App() {
         {activeTab === 'cinemas' && (
           <ScrollView
             showsVerticalScrollIndicator={false}
-            contentContainerStyle={{ paddingHorizontal: 18, paddingBottom: 92 }}
+            contentContainerStyle={{ paddingHorizontal: 18, paddingBottom: 112 }}
           >
             <Text style={styles.sectionLabel}>
-              {selectedCity.toUpperCase()} VENUES ({liveCinemas.length}) · TAP FOR PROGRAM
+              {selectedCity.toUpperCase()} VENUES · TAP FOR PROGRAM
             </Text>
             {(liveCinemas.length > 0 ? liveCinemas : cityCinemas).map((c) => (
               <TouchableOpacity
@@ -892,7 +996,7 @@ export default function App() {
         {activeTab === 'events' && (
           <ScrollView
             showsVerticalScrollIndicator={false}
-            contentContainerStyle={{ paddingHorizontal: 18, paddingBottom: 92 }}
+            contentContainerStyle={{ paddingHorizontal: 18, paddingBottom: 112 }}
           >
             <Text style={styles.sectionLabel}>
               FEATURED SEASONS & RETROSPECTIVES
@@ -901,12 +1005,17 @@ export default function App() {
               <View style={styles.emptyBox}>
                 <Text style={styles.emptyTitle}>No events in {selectedCity}</Text>
                 <Text style={styles.mutedText}>
-                  Switch to Melbourne or Sydney via the Settings gear icon.
+                  Switch to Melbourne or Sydney via the city picker above.
                 </Text>
               </View>
             ) : (
               cityEvents.map((ev) => (
-                <View key={ev.id} style={styles.eventEntry}>
+                <TouchableOpacity
+                  key={ev.id}
+                  activeOpacity={0.88}
+                  onPress={() => openExternalUrl(resolveCinemaUrl(ev.venue, null, ev.website))}
+                  style={styles.eventEntry}
+                >
                   <Image
                     source={{ uri: ev.poster }}
                     style={styles.eventImage}
@@ -915,14 +1024,153 @@ export default function App() {
                   <Text style={styles.eventTag}>{ev.tag}</Text>
                   <Text style={styles.eventTitle}>{ev.title}</Text>
                   <Text style={styles.eventVenue}>
-                    {ev.venue} — {ev.dateLabel}
+                    {ev.venue} — {ev.dateLabel} · Website ↗
                   </Text>
+                </TouchableOpacity>
+              ))
+            )}
+          </ScrollView>
+        )}
+
+        {/* Profile Tab */}
+        {activeTab === 'profile' && (
+          <ScrollView
+            showsVerticalScrollIndicator={false}
+            contentContainerStyle={{ paddingHorizontal: 18, paddingBottom: 112 }}
+          >
+            <Text style={styles.sectionLabel}>CITY</Text>
+            <TouchableOpacity
+              style={styles.profileCityRow}
+              onPress={() => setCityPickerOpen(true)}
+              activeOpacity={0.7}
+            >
+              <Text style={styles.profileCityValue}>{selectedCity}</Text>
+              <Ionicons name="chevron-down" size={16} color={COLORS.ink} />
+            </TouchableOpacity>
+
+            <Text style={[styles.sectionLabel, { marginTop: 26 }]}>
+              UPCOMING SCREENINGS
+            </Text>
+            {upcomingScreenings.length === 0 ? (
+              <View style={styles.emptyInlineBox}>
+                <Text style={styles.mutedText}>
+                  No upcoming tickets yet. Open any film and tap “Mark Ticket Purchased.”
+                </Text>
+              </View>
+            ) : (
+              upcomingScreenings.map((m) => {
+                const ticket = purchasedTickets[m.id];
+                return (
+                  <TouchableOpacity
+                    key={m.id}
+                    onPress={() => openMovieWithLiveTimes(m, selectedDate)}
+                    style={styles.profileFilmRow}
+                    activeOpacity={0.8}
+                  >
+                    <Image
+                      source={{ uri: m.poster }}
+                      style={styles.profileThumb}
+                      resizeMode="cover"
+                    />
+                    <View style={{ flex: 1 }}>
+                      <Text style={styles.profileFilmTitle}>{m.title}</Text>
+                      <Text style={styles.profileFilmMeta}>
+                        {ticket.cinema} · {ticket.dateLabel}
+                      </Text>
+                      <View style={styles.ticketConfirmedRow}>
+                        <Ionicons name="ticket" size={12} color={COLORS.vermilion} />
+                        <Text style={styles.ticketConfirmedText}>TICKET CONFIRMED</Text>
+                      </View>
+                    </View>
+                  </TouchableOpacity>
+                );
+              })
+            )}
+
+            <Text style={[styles.sectionLabel, { marginTop: 26 }]}>
+              WANT TO SEE
+            </Text>
+            {wantToSeeMovies.length === 0 ? (
+              <View style={styles.emptyInlineBox}>
+                <Text style={styles.mutedText}>
+                  Your watchlist is empty. Tap “Notify Me” on any film to track it here.
+                </Text>
+              </View>
+            ) : (
+              wantToSeeMovies.map((m) => (
+                <View key={m.id} style={styles.profileFilmRow}>
+                  <TouchableOpacity
+                    onPress={() => openMovieWithLiveTimes(m, selectedDate)}
+                    style={{ flexDirection: 'row', alignItems: 'center', flex: 1, gap: 12 }}
+                    activeOpacity={0.8}
+                  >
+                    <Image
+                      source={{ uri: m.poster }}
+                      style={styles.profileThumb}
+                      resizeMode="cover"
+                    />
+                    <View style={{ flex: 1 }}>
+                      <Text style={styles.profileFilmTitle}>{m.title}</Text>
+                      <Text style={styles.profileFilmMeta}>{m.subtitle}</Text>
+                    </View>
+                  </TouchableOpacity>
+
+                  <TouchableOpacity
+                    onPress={() => toggleMovieAlert(m.id)}
+                    style={styles.alertPillActive}
+                  >
+                    <Ionicons name="notifications" size={12} color={COLORS.paper} />
+                    <Text style={styles.alertPillActiveText}>Alert Active</Text>
+                  </TouchableOpacity>
                 </View>
               ))
             )}
           </ScrollView>
         )}
       </View>
+
+      {/* Quick City Picker Modal */}
+      <Modal
+        visible={cityPickerOpen}
+        animationType="fade"
+        transparent={true}
+        onRequestClose={() => setCityPickerOpen(false)}
+      >
+        <TouchableOpacity
+          style={styles.centerModalOverlay}
+          activeOpacity={1}
+          onPress={() => setCityPickerOpen(false)}
+        >
+          <View style={styles.cityPickerCard}>
+            <Text style={[styles.sectionLabel, { marginTop: 0 }]}>SELECT CITY</Text>
+            {CITIES.map((city) => {
+              const active = city === selectedCity;
+              return (
+                <TouchableOpacity
+                  key={city}
+                  onPress={() => {
+                    setSelectedCity(city);
+                    setCityPickerOpen(false);
+                  }}
+                  style={styles.cityPickerRow}
+                >
+                  <Text
+                    style={[
+                      styles.cityPickerText,
+                      active && { fontWeight: '800', color: COLORS.vermilion },
+                    ]}
+                  >
+                    {city}
+                  </Text>
+                  {active && (
+                    <Ionicons name="checkmark" size={18} color={COLORS.vermilion} />
+                  )}
+                </TouchableOpacity>
+              );
+            })}
+          </View>
+        </TouchableOpacity>
+      </Modal>
 
       {/* Movie Detail Modal */}
       <Modal
@@ -954,7 +1202,7 @@ export default function App() {
                     showsHorizontalScrollIndicator={false}
                     contentContainerStyle={{ gap: 16 }}
                   >
-                    {DATES.filter((d) => d.id !== 'all').map((d) => {
+                    {DATES.map((d) => {
                       const active = d.id === modalDate;
                       return (
                         <TouchableOpacity
@@ -975,9 +1223,7 @@ export default function App() {
                   </ScrollView>
                 </View>
 
-                <Text style={styles.sectionLabel}>
-                  SHOWTIMES ({modalDate === 'all' ? 'TODAY' : modalDate})
-                </Text>
+                <Text style={styles.sectionLabel}>SHOWTIMES ({modalDate})</Text>
 
                 {modalNotice && (
                   <View style={[styles.noticeBanner, { marginHorizontal: 0 }]}>
@@ -990,39 +1236,60 @@ export default function App() {
                     <ActivityIndicator color={COLORS.ink} />
                     <Text style={styles.mutedText}>Fetching live times...</Text>
                   </View>
-                ) : selectedMovie.showtimes.length === 0 ? (
+                ) : (selectedMovie.activeShowtimes || []).length === 0 ? (
                   <Text style={[styles.mutedText, { marginBottom: 18 }]}>
                     No sessions listed for this date.
                   </Text>
                 ) : (
-                  <ScrollView style={{ maxHeight: 240, marginBottom: 18 }}>
-                    {selectedMovie.showtimes.map((st) => (
-                      <View
-                        key={st.cinemaId + st.cinema}
-                        style={styles.modalShowtimeRow}
-                      >
-                        <Text style={styles.modalVenue}>
-                          {st.cinema}{' '}
-                          {st.format ? (
-                            <Text style={styles.venueFormatTag}>
-                              {st.format}
+                  <ScrollView style={{ maxHeight: 220, marginBottom: 16 }}>
+                    {(selectedMovie.activeShowtimes || []).map((st) => {
+                      const venueUrl = resolveCinemaUrl(
+                        st.cinema,
+                        st.cinemaId,
+                        st.website
+                      );
+                      return (
+                        <View
+                          key={st.cinemaId + st.cinema}
+                          style={styles.modalShowtimeRow}
+                        >
+                          <View style={styles.modalVenueHeader}>
+                            <Text style={styles.modalVenue}>
+                              {st.cinema}{' '}
+                              {st.format ? (
+                                <Text style={styles.venueFormatTag}>
+                                  {st.format}
+                                </Text>
+                              ) : null}
                             </Text>
-                          ) : null}
-                        </Text>
+                            <TouchableOpacity
+                              onPress={() => openExternalUrl(venueUrl)}
+                              hitSlop={{ top: 6, bottom: 6, left: 6, right: 6 }}
+                            >
+                              <Text style={styles.venueLinkText}>Website ↗</Text>
+                            </TouchableOpacity>
+                          </View>
 
-                        <View style={styles.pillRow}>
-                          {st.times.length > 0 ? (
-                            st.times.map((t) => (
-                              <View key={t} style={styles.timePill}>
-                                <Text style={styles.timePillText}>{t}</Text>
-                              </View>
-                            ))
-                          ) : (
-                            <Text style={styles.mutedText}>Check venue</Text>
-                          )}
+                          <View style={styles.pillRow}>
+                            {st.times.length > 0 ? (
+                              st.times.map((t) => (
+                                <TouchableOpacity
+                                  key={t}
+                                  style={styles.timePill}
+                                  onPress={() => openExternalUrl(venueUrl)}
+                                >
+                                  <Text style={styles.timePillText}>{t}</Text>
+                                </TouchableOpacity>
+                              ))
+                            ) : (
+                              <TouchableOpacity onPress={() => openExternalUrl(venueUrl)}>
+                                <Text style={styles.venueLinkText}>Check venue ↗</Text>
+                              </TouchableOpacity>
+                            )}
+                          </View>
                         </View>
-                      </View>
-                    ))}
+                      );
+                    })}
                   </ScrollView>
                 )}
 
@@ -1040,8 +1307,27 @@ export default function App() {
                     ]}
                   >
                     {savedAlerts[selectedMovie.id]
-                      ? '✓ REMINDER SAVED'
-                      : 'NOTIFY ME FOR NEW SESSIONS'}
+                      ? '✓ IN WANT TO SEE (ALERT ON)'
+                      : 'NOTIFY ME / WANT TO SEE'}
+                  </Text>
+                </TouchableOpacity>
+
+                <TouchableOpacity
+                  style={[
+                    styles.secondaryBtn,
+                    purchasedTickets[selectedMovie.id] && styles.secondaryBtnActive,
+                  ]}
+                  onPress={() => toggleTicketPurchased(selectedMovie)}
+                >
+                  <Text
+                    style={[
+                      styles.secondaryBtnText,
+                      purchasedTickets[selectedMovie.id] && { color: COLORS.vermilion },
+                    ]}
+                  >
+                    {purchasedTickets[selectedMovie.id]
+                      ? '✓ TICKET PURCHASED (REMOVE)'
+                      : 'MARK TICKET PURCHASED'}
                   </Text>
                 </TouchableOpacity>
               </>
@@ -1068,7 +1354,22 @@ export default function App() {
                   </TouchableOpacity>
                 </View>
 
-                <Text style={styles.modalMeta}>{selectedCinema.suburb}</Text>
+                <View style={styles.cinemaModalMetaRow}>
+                  <Text style={styles.modalMeta}>{selectedCinema.suburb}</Text>
+                  <TouchableOpacity
+                    onPress={() =>
+                      openExternalUrl(
+                        resolveCinemaUrl(
+                          selectedCinema.name,
+                          selectedCinema.id,
+                          selectedCinema.website
+                        )
+                      )
+                    }
+                  >
+                    <Text style={styles.venueLinkText}>Open Cinema Site ↗</Text>
+                  </TouchableOpacity>
+                </View>
 
                 <View style={styles.modalDateWrap}>
                   <ScrollView
@@ -1076,7 +1377,7 @@ export default function App() {
                     showsHorizontalScrollIndicator={false}
                     contentContainerStyle={{ gap: 16 }}
                   >
-                    {DATES.filter((d) => d.id !== 'all').map((d) => {
+                    {DATES.map((d) => {
                       const active = d.id === cinemaDate;
                       return (
                         <TouchableOpacity
@@ -1121,9 +1422,21 @@ export default function App() {
                           <Text style={styles.cinemaProgramTitle}>{f.title}</Text>
                           <View style={styles.pillRow}>
                             {f.times.map((t) => (
-                              <View key={t} style={styles.timePill}>
+                              <TouchableOpacity
+                                key={t}
+                                style={styles.timePill}
+                                onPress={() =>
+                                  openExternalUrl(
+                                    resolveCinemaUrl(
+                                      selectedCinema.name,
+                                      selectedCinema.id,
+                                      selectedCinema.website
+                                    )
+                                  )
+                                }
+                              >
                                 <Text style={styles.timePillText}>{t}</Text>
-                              </View>
+                              </TouchableOpacity>
                             ))}
                           </View>
                         </View>
@@ -1199,29 +1512,33 @@ export default function App() {
         </View>
       </Modal>
 
-      {/* Bottom Bar */}
-      <View style={styles.bottomBar}>
-        {[
-          { key: 'movies', label: 'FILMS' },
-          { key: 'cinemas', label: 'CINEMAS' },
-          { key: 'events', label: 'EVENTS' },
-        ].map((tab) => {
-          const active = activeTab === tab.key;
-          return (
-            <TouchableOpacity
-              key={tab.key}
-              style={styles.bottomTab}
-              onPress={() => setActiveTab(tab.key)}
-            >
-              <Text
-                style={[styles.bottomLabel, active && styles.bottomLabelActive]}
+      {/* Floating Pill-Shaped Bottom Navigation Menu */}
+      <View style={styles.floatingBarWrap} pointerEvents="box-none">
+        <View style={styles.floatingPill}>
+          {NAV_ITEMS.map((tab) => {
+            const active = activeTab === tab.key;
+            return (
+              <TouchableOpacity
+                key={tab.key}
+                style={styles.pillTab}
+                onPress={() => setActiveTab(tab.key)}
+                activeOpacity={0.7}
               >
-                {tab.label}
-              </Text>
-              {active && <View style={styles.bottomDot} />}
-            </TouchableOpacity>
-          );
-        })}
+                <Ionicons
+                  name={active ? tab.iconActive : tab.icon}
+                  size={20}
+                  color={active ? COLORS.ink : COLORS.inkMuted}
+                />
+                <Text
+                  style={[styles.pillLabel, active && styles.pillLabelActive]}
+                >
+                  {tab.label}
+                </Text>
+                {active && <View style={styles.pillDot} />}
+              </TouchableOpacity>
+            );
+          })}
+        </View>
       </View>
     </SafeAreaView>
   );
@@ -1249,7 +1566,14 @@ const styles = StyleSheet.create({
     color: COLORS.inkMuted,
     marginTop: 1,
   },
-  headerRight: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  headerRight: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  cityDropdownBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    paddingVertical: 4,
+    paddingHorizontal: 6,
+  },
   cityLabel: {
     fontSize: 11,
     fontWeight: '700',
@@ -1257,11 +1581,10 @@ const styles = StyleSheet.create({
     color: COLORS.ink,
   },
   gearBtn: { padding: 2 },
-  gearIcon: { fontSize: 18, color: COLORS.ink },
   hairline: { height: 1, backgroundColor: COLORS.rule, marginHorizontal: 18 },
   body: { flex: 1 },
   dateStripWrap: { paddingVertical: 10 },
-  dateItem: { paddingHorizontal: 12, paddingVertical: 4, alignItems: 'center' },
+  dateItem: { paddingHorizontal: 14, paddingVertical: 4, alignItems: 'center' },
   dateDivider: { borderRightWidth: 1, borderRightColor: COLORS.rule },
   dateDay: {
     fontSize: 9.5,
@@ -1413,6 +1736,12 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: COLORS.rule,
   },
+  emptyInlineBox: {
+    paddingVertical: 14,
+    borderTopWidth: 1,
+    borderBottomWidth: 1,
+    borderColor: COLORS.rule,
+  },
   emptyTitle: {
     fontFamily: DISPLAY_FONT,
     fontWeight: '700',
@@ -1421,6 +1750,101 @@ const styles = StyleSheet.create({
     marginBottom: 4,
   },
   mutedText: { fontSize: 13, color: COLORS.inkMuted, lineHeight: 18 },
+  profileCityRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingVertical: 12,
+    borderTopWidth: 1,
+    borderBottomWidth: 1,
+    borderColor: COLORS.rule,
+  },
+  profileCityValue: {
+    fontFamily: DISPLAY_FONT,
+    fontSize: 20,
+    fontWeight: '700',
+    color: COLORS.ink,
+  },
+  profileFilmRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    paddingVertical: 12,
+    borderBottomWidth: 1,
+    borderBottomColor: COLORS.rule,
+  },
+  profileThumb: {
+    width: 84,
+    height: 54,
+    backgroundColor: COLORS.paperSoft,
+  },
+  profileFilmTitle: {
+    fontFamily: DISPLAY_FONT,
+    fontSize: 17,
+    fontWeight: '700',
+    color: COLORS.ink,
+  },
+  profileFilmMeta: {
+    fontSize: 12,
+    color: COLORS.inkMuted,
+    marginTop: 2,
+  },
+  ticketConfirmedRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
+    marginTop: 5,
+  },
+  ticketConfirmedText: {
+    fontFamily: MONO,
+    fontSize: 10,
+    fontWeight: '700',
+    color: COLORS.vermilion,
+    letterSpacing: 0.6,
+  },
+  alertPillActive: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    backgroundColor: COLORS.vermilion,
+    paddingHorizontal: 10,
+    paddingVertical: 6,
+    borderRadius: 999,
+  },
+  alertPillActiveText: {
+    color: COLORS.paper,
+    fontSize: 11,
+    fontWeight: '700',
+  },
+  centerModalOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(23, 21, 18, 0.45)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 24,
+  },
+  cityPickerCard: {
+    width: '100%',
+    maxWidth: 320,
+    backgroundColor: COLORS.paper,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: COLORS.rule,
+    padding: 20,
+  },
+  cityPickerRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingVertical: 12,
+    borderBottomWidth: 1,
+    borderBottomColor: COLORS.rule,
+  },
+  cityPickerText: {
+    fontFamily: DISPLAY_FONT,
+    fontSize: 18,
+    color: COLORS.ink,
+  },
   modalOverlay: {
     flex: 1,
     backgroundColor: 'rgba(23, 21, 18, 0.55)',
@@ -1456,6 +1880,12 @@ const styles = StyleSheet.create({
     marginTop: 6,
   },
   modalMeta: { fontSize: 12.5, color: COLORS.inkMuted, marginBottom: 10 },
+  cinemaModalMetaRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 10,
+  },
   modalOverview: {
     fontSize: 13.5,
     lineHeight: 20,
@@ -1482,11 +1912,23 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     borderBottomColor: COLORS.rule,
   },
+  modalVenueHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    gap: 8,
+    marginBottom: 8,
+  },
   modalVenue: {
     fontSize: 14.5,
     fontWeight: '700',
     color: COLORS.ink,
-    marginBottom: 8,
+    flex: 1,
+  },
+  venueLinkText: {
+    fontSize: 12,
+    fontWeight: '700',
+    color: COLORS.vermilion,
   },
   venueFormatTag: {
     fontFamily: MONO,
@@ -1567,26 +2009,66 @@ const styles = StyleSheet.create({
     letterSpacing: 1.4,
   },
   primaryBtnTextSaved: { color: COLORS.ink },
-  bottomBar: {
-    flexDirection: 'row',
-    borderTopWidth: 1,
-    borderTopColor: COLORS.ink,
-    backgroundColor: COLORS.paper,
+  secondaryBtn: {
+    borderWidth: 1,
+    borderColor: COLORS.rule,
     paddingVertical: 12,
-    paddingBottom: Platform.OS === 'ios' ? 18 : 12,
+    alignItems: 'center',
+    borderRadius: 4,
+    marginTop: 8,
   },
-  bottomTab: { flex: 1, alignItems: 'center' },
-  bottomLabel: {
-    fontSize: 11,
-    letterSpacing: 1.5,
+  secondaryBtnActive: {
+    borderColor: COLORS.vermilion,
+  },
+  secondaryBtnText: {
+    color: COLORS.ink,
+    fontSize: 11.5,
+    fontWeight: '700',
+    letterSpacing: 1.2,
+  },
+  floatingBarWrap: {
+    position: 'absolute',
+    left: 20,
+    right: 20,
+    bottom: Platform.OS === 'ios' ? 24 : 16,
+    alignItems: 'center',
+  },
+  floatingPill: {
+    flexDirection: 'row',
+    width: '100%',
+    backgroundColor: COLORS.paperSoft,
+    borderRadius: 999,
+    borderWidth: 1,
+    borderColor: COLORS.rule,
+    paddingVertical: 9,
+    paddingHorizontal: 10,
+    shadowColor: COLORS.ink,
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.12,
+    shadowRadius: 12,
+    elevation: 6,
+  },
+  pillTab: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: 2,
+  },
+  pillLabel: {
+    fontSize: 10.5,
     color: COLORS.inkMuted,
+    marginTop: 2,
     fontWeight: '600',
   },
-  bottomLabelActive: { color: COLORS.ink, fontWeight: '800' },
-  bottomDot: {
-    width: 14,
-    height: 2,
+  pillLabelActive: {
+    color: COLORS.ink,
+    fontWeight: '800',
+  },
+  pillDot: {
+    width: 4,
+    height: 4,
+    borderRadius: 2,
     backgroundColor: COLORS.vermilion,
-    marginTop: 4,
+    marginTop: 2,
   },
 });
