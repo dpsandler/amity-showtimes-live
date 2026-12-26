@@ -3,13 +3,13 @@
     "name": "AMITY",
     "slug": "amity",
     "owner": "amityville",
-    "icon": "./assets/icon.png"
+    "icon": "./assets/icon.png",
     "version": "1.0.0",
     "ios": {
       "bundleIdentifier": "com.dpsandler.amity",
+      "icon": "./assets/icon.png",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
-        "icon": "./assets/icon.png"
       }
     },
     "extra": {
