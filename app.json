@@ -2,19 +2,20 @@
   "expo": {
     "name": "AMITY",
     "slug": "amity",
-    "owner": "amityville"
+    "owner": "amityville",
+    "icon": "./assets/icon.png"
     "version": "1.0.0",
     "ios": {
       "bundleIdentifier": "com.dpsandler.amity",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
+        "icon": "./assets/icon.png"
       }
     },
     "extra": {
       "eas": {
         "projectId": "df6d1f13-e167-4bd8-a9ba-f7c3fc49e871"
       }
-    },
-    "owner": "amityville"
+    }
   }
 }
