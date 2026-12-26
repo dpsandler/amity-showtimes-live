@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import {
   SafeAreaView,
   View,
@@ -15,13 +15,14 @@ import {
   StatusBar,
   TextInput,
   Platform,
+  Animated,
+  PanResponder,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
 const SHOWTIMES_URL =
   'https://raw.githubusercontent.com/dpsandler/amity-showtimes-live/refs/heads/main/showtimes.json';
 
-// Uses EAS env var in production builds; falls back cleanly if unset
 const TMDB_API_KEY = process.env.EXPO_PUBLIC_TMDB_API_KEY || '';
 const TMDB_IMG_BASE = 'https://image.tmdb.org/t/p/w780';
 
@@ -146,7 +147,6 @@ const SAMPLE_EVENTS = [
 const FALLBACK_STILL =
   'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=900&q=80';
 
-// Playful rounded typography tokens
 const DISPLAY_FONT = Platform.select({
   ios: 'AvenirNext-Heavy',
   android: 'sans-serif-black',
@@ -242,13 +242,17 @@ export function openBookingUrl(stOrUrl) {
 function extractMovieArray(json) {
   if (Array.isArray(json)) return json;
   if (!json || typeof json !== 'object') return [];
-  const citiesObj = json.cities && typeof json.cities === 'object' ? json.cities : null;
+  const citiesObj =
+    json.cities && typeof json.cities === 'object' ? json.cities : null;
   if (citiesObj) {
     const melKey = Object.keys(citiesObj).find((k) =>
-      ['melbourne', 'greater melbourne', 'vic', 'australia'].includes(k.toLowerCase())
+      ['melbourne', 'greater melbourne', 'vic', 'australia'].includes(
+        k.toLowerCase()
+      )
     );
     if (melKey && Array.isArray(citiesObj[melKey])) return citiesObj[melKey];
-    if (melKey && Array.isArray(citiesObj[melKey]?.movies)) return citiesObj[melKey].movies;
+    if (melKey && Array.isArray(citiesObj[melKey]?.movies))
+      return citiesObj[melKey].movies;
     const firstCityVal = Object.values(citiesObj).find((v) => Array.isArray(v));
     if (firstCityVal) return firstCityVal;
   }
@@ -292,6 +296,46 @@ async function fetchTmdbStill(movie) {
   }
 }
 
+// Reusable hook for swipe-down-to-dismiss bottom sheets
+function useSwipeToClose(visible, onClose) {
+  const translateY = useRef(new Animated.Value(0)).current;
+
+  useEffect(() => {
+    if (visible) {
+      translateY.setValue(0);
+    }
+  }, [visible, translateY]);
+
+  const panResponder = useRef(
+    PanResponder.create({
+      onStartShouldSetPanResponder: () => true,
+      onMoveShouldSetPanResponder: (_, g) => g.dy > 4,
+      onPanResponderMove: (_, g) => {
+        if (g.dy > 0) translateY.setValue(g.dy);
+      },
+      onPanResponderRelease: (_, g) => {
+        if (g.dy > 110 || g.vy > 0.7) {
+          Animated.timing(translateY, {
+            toValue: 600,
+            duration: 180,
+            useNativeDriver: true,
+          }).start(() => {
+            onClose();
+            translateY.setValue(0);
+          });
+        } else {
+          Animated.spring(translateY, {
+            toValue: 0,
+            useNativeDriver: true,
+          }).start();
+        }
+      },
+    })
+  ).current;
+
+  return { translateY, panHandlers: panResponder.panHandlers };
+}
+
 // ---------------------------------------------------------------------------
 // Main App
 // ---------------------------------------------------------------------------
@@ -312,12 +356,14 @@ export default function App() {
   const [selectedDate, setSelectedDate] = useState(initialDate);
   const [selectedFormat, setSelectedFormat] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
-  const [onlyFavouritesOnHome, setOnlyFavouritesOnHome] = useState(true);
 
   const [selectedMovie, setSelectedMovie] = useState(null);
   const [modalDate, setModalDate] = useState(initialDate);
 
-  // Favourite cinemas (default selections shown first on homepage & inside modal)
+  const [selectedCinema, setSelectedCinema] = useState(null);
+  const [cinemaModalDate, setCinemaModalDate] = useState(initialDate);
+
+  // Favourite cinemas (pinned first on homepage cards & inside modals)
   const [favouriteCinemaIds, setFavouriteCinemaIds] = useState({
     'mel-astor': true,
     'mel-acmi': true,
@@ -328,6 +374,13 @@ export default function App() {
   // Profile tracking: tickets bought & want-to-see watchlist
   const [upcomingTickets, setUpcomingTickets] = useState({});
   const [wantToSee, setWantToSee] = useState({});
+
+  const movieSwipe = useSwipeToClose(!!selectedMovie, () =>
+    setSelectedMovie(null)
+  );
+  const cinemaSwipe = useSwipeToClose(!!selectedCinema, () =>
+    setSelectedCinema(null)
+  );
 
   const toggleFavouriteCinema = (cinemaId) => {
     setFavouriteCinemaIds((prev) => ({
@@ -372,7 +425,6 @@ export default function App() {
     });
   };
 
-  // Load live showtimes.json + backfill missing stills in background
   const loadShowtimes = useCallback(async (isPullRefresh = false) => {
     if (isPullRefresh) {
       setRefreshing(true);
@@ -440,7 +492,6 @@ export default function App() {
       setLoading(false);
       setRefreshing(false);
 
-      // Background TMDB still backfill
       if (TMDB_API_KEY) {
         const stillCache = new Map();
         normalized.forEach(async (item) => {
@@ -455,12 +506,16 @@ export default function App() {
           }
           if (!url) return;
           setMovies((prev) =>
-            prev.map((curr) => (curr.id === item.id ? { ...curr, still: url } : curr))
+            prev.map((curr) =>
+              curr.id === item.id ? { ...curr, still: url } : curr
+            )
           );
         });
       }
     } catch (err) {
-      setError(`Could not load live showtimes (${err?.message || 'network error'}).`);
+      setError(
+        `Could not load live showtimes (${err?.message || 'network error'}).`
+      );
       setLoading(false);
       setRefreshing(false);
     }
@@ -470,7 +525,7 @@ export default function App() {
     loadShowtimes(false);
   }, [loadShowtimes]);
 
-  // All 23 Greater Melbourne cinemas, with favourites pinned to the top
+  // All 23 Greater Melbourne cinemas, favourites pinned to the top
   const allCinemas = useMemo(() => {
     const map = new Map();
     Object.keys(VENUE_URLS).forEach((id) => {
@@ -512,7 +567,7 @@ export default function App() {
     [allCinemas, favouriteCinemaIds]
   );
 
-  // Filtered movies for the homepage feed
+  // Filtered movies for homepage (no favourites chip filter)
   const filteredMovies = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return movies.filter((m) => {
@@ -529,29 +584,21 @@ export default function App() {
         );
         if (!matchesFmt) return false;
       }
-      if (onlyFavouritesOnHome && favouriteCount > 0) {
-        const hasFav = (m.showtimes || []).some(
-          (s) => !!favouriteCinemaIds[s.cinemaId]
-        );
-        if (!hasFav) return false;
-      }
       return true;
     });
-  }, [movies, searchQuery, selectedFormat, onlyFavouritesOnHome, favouriteCinemaIds, favouriteCount]);
+  }, [movies, searchQuery, selectedFormat]);
 
-  // All 23 cinemas inside the Movie Detail Modal, sorted with favourites FIRST
+  // All 23 cinemas inside Movie Detail Modal, sorted with favourites FIRST
   const modalShowtimes = useMemo(() => {
     if (!selectedMovie) return [];
     const byCinema = new Map();
 
-    // 1. Add venues from showtimes.json for this movie
     (selectedMovie.showtimes || []).forEach((st) => {
       const key = st.cinemaId || st.cinema;
       if (!key) return;
       byCinema.set(key, st);
     });
 
-    // 2. Ensure ALL 23 Greater Melbourne cinemas appear
     Object.keys(VENUE_URLS).forEach((id) => {
       const name = VENUE_NAMES[id] || id;
       const alreadyHas =
@@ -570,7 +617,6 @@ export default function App() {
       }
     });
 
-    // 3. Sort: Favourite cinemas FIRST, then venues with session times, then alphabetical
     return Array.from(byCinema.values()).sort((a, b) => {
       const aFav = !!favouriteCinemaIds[a.cinemaId];
       const bFav = !!favouriteCinemaIds[b.cinemaId];
@@ -582,9 +628,32 @@ export default function App() {
     });
   }, [selectedMovie, favouriteCinemaIds]);
 
+  // Films playing at the selected cinema inside the Cinema Schedule Modal
+  const cinemaMovies = useMemo(() => {
+    if (!selectedCinema) return [];
+    const results = [];
+    movies.forEach((m) => {
+      const match = (m.showtimes || []).find(
+        (st) =>
+          st.cinemaId === selectedCinema.cinemaId ||
+          (st.cinema || '').toLowerCase() ===
+            (selectedCinema.cinema || '').toLowerCase()
+      );
+      if (match) {
+        results.push({ movie: m, showtime: match });
+      }
+    });
+    return results;
+  }, [selectedCinema, movies]);
+
   const openMovieModal = (movie) => {
     setModalDate(selectedDate || initialDate);
     setSelectedMovie(movie);
+  };
+
+  const openCinemaModal = (cinema) => {
+    setCinemaModalDate(selectedDate || initialDate);
+    setSelectedCinema(cinema);
   };
 
   const cityEvents = useMemo(
@@ -593,7 +662,7 @@ export default function App() {
   );
 
   // -------------------------------------------------------------------------
-  // Render Movie Card (Homepage) — favourites shown first inside card rows
+  // Render Movie Card (Homepage)
   // -------------------------------------------------------------------------
   const renderMovieCard = ({ item }) => {
     const sortedCardShowtimes = [...(item.showtimes || [])].sort((a, b) => {
@@ -605,7 +674,10 @@ export default function App() {
 
     return (
       <View style={styles.card}>
-        <TouchableOpacity activeOpacity={0.9} onPress={() => openMovieModal(item)}>
+        <TouchableOpacity
+          activeOpacity={0.9}
+          onPress={() => openMovieModal(item)}
+        >
           <ImageBackground
             source={{ uri: item.still || FALLBACK_STILL }}
             style={styles.cardImage}
@@ -626,14 +698,26 @@ export default function App() {
 
         <View style={styles.showtimeTable}>
           {sortedCardShowtimes.slice(0, 3).map((st, sIdx) => {
-            const timesForDate = getTimesForDate(st, selectedDate, item.id, DATES);
+            const timesForDate = getTimesForDate(
+              st,
+              selectedDate,
+              item.id,
+              DATES
+            );
             const isFav = !!favouriteCinemaIds[st.cinemaId];
             return (
               <View
                 key={`${selectedDate}-${st.cinemaId || st.cinema}-${sIdx}`}
                 style={styles.showtimeLine}
               >
-                <View style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 5 }}>
+                <View
+                  style={{
+                    flex: 1,
+                    flexDirection: 'row',
+                    alignItems: 'center',
+                    gap: 5,
+                  }}
+                >
                   {isFav && <Ionicons name="star" size={12} color="#8B3420" />}
                   <Text style={styles.showtimeVenue} numberOfLines={1}>
                     {st.cinema}
@@ -662,12 +746,16 @@ export default function App() {
   };
 
   // -------------------------------------------------------------------------
-  // Render Cinema Row (Cinemas tab) — all 23 venues with Favourite star
+  // Render Cinema Row (Cinemas tab — opens in-app Cinema Schedule Modal)
   // -------------------------------------------------------------------------
   const renderCinemaRow = ({ item }) => {
     const isFav = !!favouriteCinemaIds[item.cinemaId];
     return (
-      <View style={styles.cinemaRow}>
+      <TouchableOpacity
+        style={styles.cinemaRow}
+        activeOpacity={0.8}
+        onPress={() => openCinemaModal(item)}
+      >
         <TouchableOpacity
           onPress={() => toggleFavouriteCinema(item.cinemaId)}
           hitSlop={{ top: 10, bottom: 10, left: 10, right: 10 }}
@@ -679,29 +767,23 @@ export default function App() {
             color={isFav ? '#8B3420' : '#9B9284'}
           />
         </TouchableOpacity>
-        <TouchableOpacity
-          style={{ flex: 1 }}
-          activeOpacity={0.75}
-          onPress={() => openBookingUrl(item)}
-        >
+        <View style={{ flex: 1 }}>
           <Text style={styles.cinemaName}>{item.cinema}</Text>
           <Text style={styles.cinemaSub}>
             {[
               item.label,
-              item.movieCount > 0 ? `${item.movieCount} sessions listed` : 'Official site',
+              item.movieCount > 0
+                ? `${item.movieCount} films playing`
+                : 'View program',
             ]
               .filter(Boolean)
               .join(' · ')}
           </Text>
-        </TouchableOpacity>
-        <TouchableOpacity
-          style={styles.visitBadge}
-          activeOpacity={0.8}
-          onPress={() => openBookingUrl(item)}
-        >
-          <Text style={styles.visitBadgeText}>BOOK →</Text>
-        </TouchableOpacity>
-      </View>
+        </View>
+        <View style={styles.visitBadge}>
+          <Text style={styles.visitBadgeText}>TIMES →</Text>
+        </View>
+      </TouchableOpacity>
     );
   };
 
@@ -740,7 +822,9 @@ export default function App() {
                     onPress={() => setSelectedDate(d.id)}
                     style={[styles.datePill, active && styles.datePillActive]}
                   >
-                    <Text style={[styles.dateDay, active && styles.dateTextActive]}>
+                    <Text
+                      style={[styles.dateDay, active && styles.dateTextActive]}
+                    >
                       {d.day} {d.date}
                     </Text>
                   </TouchableOpacity>
@@ -749,7 +833,7 @@ export default function App() {
             </ScrollView>
           </View>
 
-          {/* Search & Favourites / Format Filter Row */}
+          {/* Search & Format Filter Row (no Favourites chip) */}
           <View style={styles.controlsWrap}>
             <View style={styles.searchBar}>
               <Ionicons name="search" size={16} color="#848378" />
@@ -766,27 +850,6 @@ export default function App() {
               showsHorizontalScrollIndicator={false}
               contentContainerStyle={styles.filterRow}
             >
-              <TouchableOpacity
-                onPress={() => setOnlyFavouritesOnHome((v) => !v)}
-                style={[
-                  styles.filterChip,
-                  onlyFavouritesOnHome && styles.filterChipActive,
-                ]}
-              >
-                <Ionicons
-                  name={onlyFavouritesOnHome ? 'star' : 'star-outline'}
-                  size={12}
-                  color={onlyFavouritesOnHome ? '#F4F0E8' : '#171512'}
-                />
-                <Text
-                  style={[
-                    styles.filterChipText,
-                    onlyFavouritesOnHome && styles.filterChipTextActive,
-                  ]}
-                >
-                  Favourites ({favouriteCount})
-                </Text>
-              </TouchableOpacity>
               {FORMAT_FILTERS.map((fmt) => {
                 const active = fmt === selectedFormat;
                 return (
@@ -827,7 +890,7 @@ export default function App() {
           ) : (
             <FlatList
               data={filteredMovies}
-              extraData={{ selectedDate, favouriteCinemaIds, onlyFavouritesOnHome }}
+              extraData={{ selectedDate, favouriteCinemaIds }}
               keyExtractor={(item) => item.id}
               renderItem={renderMovieCard}
               refreshing={refreshing}
@@ -838,14 +901,6 @@ export default function App() {
                   <Text style={styles.mutedText}>
                     No films match your current filters.
                   </Text>
-                  {onlyFavouritesOnHome && (
-                    <TouchableOpacity
-                      style={styles.retryBtn}
-                      onPress={() => setOnlyFavouritesOnHome(false)}
-                    >
-                      <Text style={styles.retryBtnText}>SHOW ALL CINEMAS</Text>
-                    </TouchableOpacity>
-                  )}
                 </View>
               }
               ListFooterComponent={
@@ -860,7 +915,7 @@ export default function App() {
         </View>
       )}
 
-      {/* CINEMAS TAB — Always shows all 23 Greater Melbourne venues */}
+      {/* CINEMAS TAB — All 23 venues, tap to open in-app schedule */}
       {activeTab === 'cinemas' && (
         <FlatList
           data={allCinemas}
@@ -870,7 +925,7 @@ export default function App() {
           contentContainerStyle={styles.listContent}
           ListHeaderComponent={
             <Text style={styles.sectionSubHeader}>
-              Tap the star to pin favourites to your home feed and top of each movie sheet.
+              Tap a cinema to see all sessions, or star favourites to pin them first.
             </Text>
           }
         />
@@ -881,7 +936,9 @@ export default function App() {
         <ScrollView contentContainerStyle={styles.listContent}>
           {cityEvents.length === 0 ? (
             <View style={styles.cardBox}>
-              <Text style={styles.cardBoxTitle}>No events in {selectedCity}</Text>
+              <Text style={styles.cardBoxTitle}>
+                No events in {selectedCity}
+              </Text>
               <Text style={styles.mutedText}>
                 Switch to Melbourne using the city pill at the top to preview upcoming seasons.
               </Text>
@@ -923,16 +980,18 @@ export default function App() {
             <View style={{ flex: 1 }}>
               <Text style={styles.profileHeading}>Your Cinema Profile</Text>
               <Text style={styles.profileSub}>
-                {favouriteCount} favourite cinemas · {Object.keys(wantToSee).length} saved
+                {favouriteCount} favourite cinemas ·{' '}
+                {Object.keys(wantToSee).length} saved
               </Text>
             </View>
           </View>
 
-          {/* City Section */}
           <View style={styles.profileSection}>
             <Text style={styles.sectionLabel}>CITY</Text>
             <View style={styles.cityRowProfile}>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+              <View
+                style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}
+              >
                 <Ionicons name="location-outline" size={18} color="#171512" />
                 <Text style={styles.cityProfileValue}>{selectedCity}, AU</Text>
               </View>
@@ -945,10 +1004,11 @@ export default function App() {
             </View>
           </View>
 
-          {/* Upcoming Screenings (Bought Tickets) */}
           <View style={styles.profileSection}>
             <Text style={styles.sectionLabel}>UPCOMING SCREENINGS</Text>
-            <Text style={styles.sectionHint}>Movies you’ve bought tickets to</Text>
+            <Text style={styles.sectionHint}>
+              Movies you’ve bought tickets to
+            </Text>
             {Object.values(upcomingTickets).length === 0 ? (
               <Text style={styles.emptySmall}>
                 No upcoming tickets yet. Open any film and tap “Bought Tickets”.
@@ -971,7 +1031,6 @@ export default function App() {
             )}
           </View>
 
-          {/* Want to See Watchlist */}
           <View style={styles.profileSection}>
             <Text style={styles.sectionLabel}>WANT TO SEE</Text>
             <Text style={styles.sectionHint}>Movies you plan on seeing</Text>
@@ -1003,10 +1062,30 @@ export default function App() {
       <View style={styles.navOuter}>
         <View style={styles.navPill}>
           {[
-            { key: 'films', label: 'FILMS', icon: 'film-outline', activeIcon: 'film' },
-            { key: 'cinemas', label: 'CINEMAS', icon: 'ticket-outline', activeIcon: 'ticket' },
-            { key: 'events', label: 'EVENTS', icon: 'calendar-outline', activeIcon: 'calendar' },
-            { key: 'profile', label: 'PROFILE', icon: 'person-outline', activeIcon: 'person' },
+            {
+              key: 'films',
+              label: 'FILMS',
+              icon: 'film-outline',
+              activeIcon: 'film',
+            },
+            {
+              key: 'cinemas',
+              label: 'CINEMAS',
+              icon: 'ticket-outline',
+              activeIcon: 'ticket',
+            },
+            {
+              key: 'events',
+              label: 'EVENTS',
+              icon: 'calendar-outline',
+              activeIcon: 'calendar',
+            },
+            {
+              key: 'profile',
+              label: 'PROFILE',
+              icon: 'person-outline',
+              activeIcon: 'person',
+            },
           ].map((tab) => {
             const active = activeTab === tab.key;
             return (
@@ -1021,7 +1100,9 @@ export default function App() {
                   size={20}
                   color={active ? '#8B3420' : '#4A433B'}
                 />
-                <Text style={[styles.navLabel, active && styles.navLabelActive]}>
+                <Text
+                  style={[styles.navLabel, active && styles.navLabelActive]}
+                >
                   {tab.label}
                 </Text>
                 {active && <View style={styles.navDot} />}
@@ -1031,7 +1112,7 @@ export default function App() {
         </View>
       </View>
 
-      {/* Movie Detail Modal — Shows ALL 23 cinemas with favourites FIRST */}
+      {/* Movie Detail Modal (Swipe down handle/header to close) */}
       <Modal
         visible={!!selectedMovie}
         animationType="slide"
@@ -1039,21 +1120,28 @@ export default function App() {
         onRequestClose={() => setSelectedMovie(null)}
       >
         <View style={styles.modalOverlay}>
-          <View style={styles.modalSheet}>
+          <Animated.View
+            style={[
+              styles.modalSheet,
+              { transform: [{ translateY: movieSwipe.translateY }] },
+            ]}
+          >
             {selectedMovie && (
               <>
-                <View style={styles.modalHandle} />
-                <View style={styles.modalHeader}>
-                  <Text style={styles.modalTitle} numberOfLines={2}>
-                    {selectedMovie.title}
-                  </Text>
-                  <TouchableOpacity
-                    onPress={() => setSelectedMovie(null)}
-                    style={styles.closeBtn}
-                    activeOpacity={0.8}
-                  >
-                    <Text style={styles.closeBtnText}>CLOSE</Text>
-                  </TouchableOpacity>
+                <View {...movieSwipe.panHandlers}>
+                  <View style={styles.modalHandle} />
+                  <View style={styles.modalHeader}>
+                    <Text style={styles.modalTitle} numberOfLines={2}>
+                      {selectedMovie.title}
+                    </Text>
+                    <TouchableOpacity
+                      onPress={() => setSelectedMovie(null)}
+                      style={styles.closeBtn}
+                      activeOpacity={0.8}
+                    >
+                      <Text style={styles.closeBtnText}>CLOSE</Text>
+                    </TouchableOpacity>
+                  </View>
                 </View>
 
                 {!!selectedMovie.subtitle && (
@@ -1065,27 +1153,38 @@ export default function App() {
                   </Text>
                 )}
 
-                {/* Quick Profile Action Buttons */}
                 <View style={styles.modalActionRow}>
                   <TouchableOpacity
                     style={[
                       styles.modalActionBtn,
-                      upcomingTickets[selectedMovie.id] && styles.modalActionBtnActive,
+                      upcomingTickets[selectedMovie.id] &&
+                        styles.modalActionBtnActive,
                     ]}
                     onPress={() => toggleTicketBought(selectedMovie)}
                   >
                     <Ionicons
-                      name={upcomingTickets[selectedMovie.id] ? 'ticket' : 'ticket-outline'}
+                      name={
+                        upcomingTickets[selectedMovie.id]
+                          ? 'ticket'
+                          : 'ticket-outline'
+                      }
                       size={15}
-                      color={upcomingTickets[selectedMovie.id] ? '#F4F0E8' : '#171512'}
+                      color={
+                        upcomingTickets[selectedMovie.id]
+                          ? '#F4F0E8'
+                          : '#171512'
+                      }
                     />
                     <Text
                       style={[
                         styles.modalActionText,
-                        upcomingTickets[selectedMovie.id] && styles.modalActionTextActive,
+                        upcomingTickets[selectedMovie.id] &&
+                          styles.modalActionTextActive,
                       ]}
                     >
-                      {upcomingTickets[selectedMovie.id] ? 'Ticket Saved' : 'Bought Tickets'}
+                      {upcomingTickets[selectedMovie.id]
+                        ? 'Ticket Saved'
+                        : 'Bought Tickets'}
                     </Text>
                   </TouchableOpacity>
 
@@ -1097,22 +1196,30 @@ export default function App() {
                     onPress={() => toggleWantToSee(selectedMovie)}
                   >
                     <Ionicons
-                      name={wantToSee[selectedMovie.id] ? 'bookmark' : 'bookmark-outline'}
+                      name={
+                        wantToSee[selectedMovie.id]
+                          ? 'bookmark'
+                          : 'bookmark-outline'
+                      }
                       size={15}
-                      color={wantToSee[selectedMovie.id] ? '#F4F0E8' : '#171512'}
+                      color={
+                        wantToSee[selectedMovie.id] ? '#F4F0E8' : '#171512'
+                      }
                     />
                     <Text
                       style={[
                         styles.modalActionText,
-                        wantToSee[selectedMovie.id] && styles.modalActionTextActive,
+                        wantToSee[selectedMovie.id] &&
+                          styles.modalActionTextActive,
                       ]}
                     >
-                      {wantToSee[selectedMovie.id] ? 'In Watchlist' : 'Want to See'}
+                      {wantToSee[selectedMovie.id]
+                        ? 'In Watchlist'
+                        : 'Want to See'}
                     </Text>
                   </TouchableOpacity>
                 </View>
 
-                {/* Modal Date Strip (No ALL option) */}
                 <View style={styles.modalDateWrap}>
                   <ScrollView
                     horizontal
@@ -1125,10 +1232,16 @@ export default function App() {
                         <TouchableOpacity
                           key={d.id}
                           onPress={() => setModalDate(d.id)}
-                          style={[styles.datePill, active && styles.datePillActive]}
+                          style={[
+                            styles.datePill,
+                            active && styles.datePillActive,
+                          ]}
                         >
                           <Text
-                            style={[styles.dateDay, active && styles.dateTextActive]}
+                            style={[
+                              styles.dateDay,
+                              active && styles.dateTextActive,
+                            ]}
                           >
                             {d.day} {d.date}
                           </Text>
@@ -1194,9 +1307,14 @@ export default function App() {
                           <TouchableOpacity
                             onPress={() => openBookingUrl(st)}
                             activeOpacity={0.75}
-                            style={[styles.visitBadge, { alignSelf: 'flex-start', marginLeft: 22 }]}
+                            style={[
+                              styles.visitBadge,
+                              { alignSelf: 'flex-start', marginLeft: 22 },
+                            ]}
                           >
-                            <Text style={styles.visitBadgeText}>CHECK TIMES →</Text>
+                            <Text style={styles.visitBadgeText}>
+                              CHECK TIMES →
+                            </Text>
                           </TouchableOpacity>
                         )}
                       </View>
@@ -1205,7 +1323,152 @@ export default function App() {
                 </ScrollView>
               </>
             )}
-          </View>
+          </Animated.View>
+        </View>
+      </Modal>
+
+      {/* Individual Cinema Schedule Modal (Swipe down handle/header to close) */}
+      <Modal
+        visible={!!selectedCinema}
+        animationType="slide"
+        transparent={true}
+        onRequestClose={() => setSelectedCinema(null)}
+      >
+        <View style={styles.modalOverlay}>
+          <Animated.View
+            style={[
+              styles.modalSheet,
+              { transform: [{ translateY: cinemaSwipe.translateY }] },
+            ]}
+          >
+            {selectedCinema && (
+              <>
+                <View {...cinemaSwipe.panHandlers}>
+                  <View style={styles.modalHandle} />
+                  <View style={styles.modalHeader}>
+                    <View style={{ flex: 1 }}>
+                      <Text style={styles.modalTitle} numberOfLines={2}>
+                        {selectedCinema.cinema}
+                      </Text>
+                      {!!selectedCinema.label && (
+                        <Text style={styles.modalMeta}>
+                          {selectedCinema.label}
+                        </Text>
+                      )}
+                    </View>
+                    <TouchableOpacity
+                      onPress={() => setSelectedCinema(null)}
+                      style={styles.closeBtn}
+                      activeOpacity={0.8}
+                    >
+                      <Text style={styles.closeBtnText}>CLOSE</Text>
+                    </TouchableOpacity>
+                  </View>
+                </View>
+
+                <View style={styles.modalDateWrap}>
+                  <ScrollView
+                    horizontal
+                    showsHorizontalScrollIndicator={false}
+                    contentContainerStyle={{ gap: 10 }}
+                  >
+                    {DATES.map((d) => {
+                      const active = d.id === cinemaModalDate;
+                      return (
+                        <TouchableOpacity
+                          key={d.id}
+                          onPress={() => setCinemaModalDate(d.id)}
+                          style={[
+                            styles.datePill,
+                            active && styles.datePillActive,
+                          ]}
+                        >
+                          <Text
+                            style={[
+                              styles.dateDay,
+                              active && styles.dateTextActive,
+                            ]}
+                          >
+                            {d.day} {d.date}
+                          </Text>
+                        </TouchableOpacity>
+                      );
+                    })}
+                  </ScrollView>
+                </View>
+
+                <ScrollView
+                  showsVerticalScrollIndicator={false}
+                  style={{ maxHeight: 380 }}
+                >
+                  {cinemaMovies.length === 0 ? (
+                    <Text style={styles.mutedText}>
+                      No sessions listed for this venue right now.
+                    </Text>
+                  ) : (
+                    cinemaMovies.map(({ movie, showtime }, idx) => {
+                      const timesForDate = getTimesForDate(
+                        showtime,
+                        cinemaModalDate,
+                        movie.id,
+                        DATES
+                      );
+                      return (
+                        <View
+                          key={`${cinemaModalDate}-${movie.id}-${idx}`}
+                          style={styles.modalShowtimeRow}
+                        >
+                          <View
+                            style={{
+                              flexDirection: 'row',
+                              gap: 12,
+                              alignItems: 'center',
+                            }}
+                          >
+                            <Image
+                              source={{ uri: movie.still || FALLBACK_STILL }}
+                              style={styles.ticketThumb}
+                            />
+                            <View style={{ flex: 1 }}>
+                              <Text
+                                style={styles.showtimeVenue}
+                                numberOfLines={1}
+                              >
+                                {movie.title}
+                              </Text>
+                              {!!showtime.format && (
+                                <Text style={styles.venueFormatTag}>
+                                  [{showtime.format.toUpperCase()}]
+                                </Text>
+                              )}
+                            </View>
+                          </View>
+
+                          <View
+                            style={[
+                              styles.modalPillWrap,
+                              { marginLeft: 0, marginTop: 10 },
+                            ]}
+                          >
+                            {timesForDate.map((time, tIdx) => (
+                              <TouchableOpacity
+                                key={`${cinemaModalDate}-${movie.id}-${time}-${tIdx}`}
+                                onPress={() => openBookingUrl(showtime)}
+                                activeOpacity={0.7}
+                                style={styles.modalTimePill}
+                              >
+                                <Text style={styles.showtimeMono}>{time}</Text>
+                              </TouchableOpacity>
+                            ))}
+                          </View>
+                        </View>
+                      );
+                    })
+                  )}
+                </ScrollView>
+              </>
+            )}
+          </Animated.View>
         </View>
       </Modal>
 
@@ -1233,7 +1496,10 @@ export default function App() {
                 return (
                   <TouchableOpacity
                     key={city}
-                    style={[styles.cityOptionRow, active && styles.cityOptionRowActive]}
+                    style={[
+                      styles.cityOptionRow,
+                      active && styles.cityOptionRowActive,
+                    ]}
                     onPress={() => {
                       setSelectedCity(city);
                       setCityModalOpen(false);
@@ -1247,7 +1513,9 @@ export default function App() {
                     >
                       {city}
                     </Text>
-                    {active && <Ionicons name="checkmark" size={18} color="#F4F0E8" />}
+                    {active && (
+                      <Ionicons name="checkmark" size={18} color="#F4F0E8" />
+                    )}
                   </TouchableOpacity>
                 );
               })}
@@ -1624,7 +1892,6 @@ const styles = StyleSheet.create({
     fontWeight: '700',
     color: '#171512',
   },
-  // Floating Rounded Pill Bottom Navigation (The Free Press Style)
   navOuter: {
     position: 'absolute',
     left: 18,
@@ -1670,7 +1937,6 @@ const styles = StyleSheet.create({
     backgroundColor: '#8B3420',
     marginTop: 1,
   },
-  // Modals
   modalOverlay: {
     flex: 1,
     backgroundColor: 'rgba(23, 21, 18, 0.55)',
@@ -1691,7 +1957,7 @@ const styles = StyleSheet.create({
     paddingBottom: 34,
   },
   modalHandle: {
-    width: 38,
+    width: 42,
     height: 4,
     borderRadius: 2,
     backgroundColor: '#C8BFAF',
@@ -1726,7 +1992,7 @@ const styles = StyleSheet.create({
   modalMeta: {
     fontSize: 12,
     color: '#5C574F',
-    marginTop: 6,
+    marginTop: 4,
   },
   modalOverview: {
     fontSize: 13.5,
@@ -1784,7 +2050,7 @@ const styles = StyleSheet.create({
     fontSize: 11,
     fontWeight: '800',
     color: '#8B3420',
-    marginLeft: 6,
+    marginLeft: 2,
   },
   modalPillWrap: {
     flexDirection: 'row',
