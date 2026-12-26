@@ -108,6 +108,13 @@ const VENUE_SUBURBS = {
   'mel-hoyts-ringwood': 'Ringwood',
 };
 
+const SEAT_SIGNAL_META = {
+  seats_open: { label: 'Seats open', bg: '#E4DDD0', color: '#171512' },
+  filling_fast: { label: 'Filling fast', bg: '#F6E2DC', color: '#8B3420' },
+  nearly_full: { label: 'Nearly full', bg: '#F2D2C9', color: '#8B3420' },
+  sold_out: { label: 'Sold out', bg: '#171512', color: '#F4F0E8' },
+};
+
 const SAMPLE_EVENTS = [
   {
     id: 'e1',
@@ -160,7 +167,7 @@ const BODY_FONT = Platform.select({
 });
 
 // ---------------------------------------------------------------------------
-// Exported helper functions
+// Exported helper functions & safe components
 // ---------------------------------------------------------------------------
 export function buildUpcomingDates(days = 7) {
   const dayNames = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
@@ -236,6 +243,21 @@ export function openBookingUrl(stOrUrl) {
   if (!normalized) return;
   Linking.openURL(normalized).catch((err) =>
     console.warn('Could not open booking URL:', normalized, err)
+  );
+}
+
+function SeatSignalBadge({ signal }) {
+  const normalized =
+    typeof signal === 'string' ? signal.trim().toLowerCase() : '';
+  const meta = SEAT_SIGNAL_META[normalized];
+  if (!meta) return null;
+
+  return (
+    <View style={[styles.seatSignalBadge, { backgroundColor: meta.bg }]}>
+      <Text style={[styles.seatSignalText, { color: meta.color }]}>
+        {meta.label}
+      </Text>
+    </View>
   );
 }
 
@@ -483,6 +505,7 @@ export default function App() {
             label: st.label || st.suburb || VENUE_SUBURBS[st.cinemaId] || '',
             url: resolveBookingUrl(st),
             times: Array.isArray(st.times) ? st.times : [],
+            seatSignal: st.seatSignal || st.seat_signal || 'unknown',
           })),
         };
       });
@@ -567,7 +590,7 @@ export default function App() {
     [allCinemas, favouriteCinemaIds]
   );
 
-  // Filtered movies for homepage (no favourites chip filter)
+  // Filtered movies for homepage
   const filteredMovies = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return movies.filter((m) => {
@@ -613,6 +636,7 @@ export default function App() {
           label: VENUE_SUBURBS[id] || '',
           url: VENUE_URLS[id],
           times: [],
+          seatSignal: 'unknown',
         });
       }
     });
@@ -807,7 +831,6 @@ export default function App() {
       {/* FILMS TAB */}
       {activeTab === 'films' && (
         <View style={{ flex: 1 }}>
-          {/* Date Strip (No ALL option) */}
           <View style={styles.dateStripWrap}>
             <ScrollView
               horizontal
@@ -833,7 +856,6 @@ export default function App() {
             </ScrollView>
           </View>
 
-          {/* Search & Format Filter Row (no Favourites chip) */}
           <View style={styles.controlsWrap}>
             <View style={styles.searchBar}>
               <Ionicons name="search" size={16} color="#848378" />
@@ -915,7 +937,7 @@ export default function App() {
         </View>
       )}
 
-      {/* CINEMAS TAB — All 23 venues, tap to open in-app schedule */}
+      {/* CINEMAS TAB */}
       {activeTab === 'cinemas' && (
         <FlatList
           data={allCinemas}
@@ -1058,7 +1080,7 @@ export default function App() {
         </ScrollView>
       )}
 
-      {/* Floating Rounded Pill Bottom Navigation (The Free Press Style) */}
+      {/* Floating Rounded Pill Bottom Navigation */}
       <View style={styles.navOuter}>
         <View style={styles.navPill}>
           {[
@@ -1288,6 +1310,7 @@ export default function App() {
                               [{st.format.toUpperCase()}]
                             </Text>
                           )}
+                          <SeatSignalBadge signal={st.seatSignal} />
                         </View>
 
                         {timesForDate.length > 0 ? (
@@ -1320,6 +1343,11 @@ export default function App() {
                       </View>
                     );
                   })}
+
+                  <Text style={styles.seatDisclaimer}>
+                    Availability hints are best-effort from automated checks;
+                    confirm live seats at checkout.
+                  </Text>
                 </ScrollView>
               </>
             )}
@@ -1430,17 +1458,29 @@ export default function App() {
                               style={styles.ticketThumb}
                             />
                             <View style={{ flex: 1 }}>
-                              <Text
-                                style={styles.showtimeVenue}
-                                numberOfLines={1}
+                              <View
+                                style={{
+                                  flexDirection: 'row',
+                                  alignItems: 'center',
+                                  flexWrap: 'wrap',
+                                  gap: 4,
+                                }}
                               >
-                                {movie.title}
-                              </Text>
-                              {!!showtime.format && (
-                                <Text style={styles.venueFormatTag}>
-                                  [{showtime.format.toUpperCase()}]
+                                <Text
+                                  style={styles.showtimeVenue}
+                                  numberOfLines={1}
+                                >
+                                  {movie.title}
                                 </Text>
-                              )}
+                                {!!showtime.format && (
+                                  <Text style={styles.venueFormatTag}>
+                                    [{showtime.format.toUpperCase()}]
+                                  </Text>
+                                )}
+                                <SeatSignalBadge
+                                  signal={showtime.seatSignal}
+                                />
+                              </View>
                             </View>
                           </View>
 
@@ -1465,6 +1505,11 @@ export default function App() {
                       );
                     })
                   )}
+
+                  <Text style={styles.seatDisclaimer}>
+                    Availability hints are best-effort from automated checks;
+                    confirm live seats at checkout.
+                  </Text>
                 </ScrollView>
               </>
             )}
@@ -2051,6 +2096,27 @@ const styles = StyleSheet.create({
     fontWeight: '800',
     color: '#8B3420',
     marginLeft: 2,
+  },
+  seatSignalBadge: {
+    paddingHorizontal: 8,
+    paddingVertical: 3,
+    borderRadius: 999,
+    marginLeft: 6,
+    borderWidth: 1,
+    borderColor: '#D4CCC0',
+  },
+  seatSignalText: {
+    fontSize: 10,
+    fontWeight: '800',
+    letterSpacing: 0.4,
+  },
+  seatDisclaimer: {
+    fontSize: 11,
+    color: '#6E675D',
+    textAlign: 'center',
+    marginTop: 12,
+    marginBottom: 6,
+    lineHeight: 16,
   },
   modalPillWrap: {
     flexDirection: 'row',
