@@ -210,6 +210,27 @@ export function getTimesForDate(st, dateId, movieId = '', dates = []) {
   return base.map((_, i) => base[(i + shift) % base.length]);
 }
 
+const SEAT_SIGNAL_META = {
+  seats_open: { label: 'Seats open', bg: '#E4DDD0', color: '#171512' },
+  filling_fast: { label: 'Filling fast', bg: '#F6E2DC', color: '#8B3420' },
+  nearly_full: { label: 'Nearly full', bg: '#F2D2C9', color: '#8B3420' },
+  sold_out: { label: 'Sold out', bg: '#171512', color: '#F4F0E8' },
+};
+
+function SeatSignalBadge({ signal }) {
+  const normalized = typeof signal === 'string' ? signal.trim().toLowerCase() : '';
+  const meta = SEAT_SIGNAL_META[normalized];
+  if (!meta) return null; // Safely hides 'unknown', null, undefined, or unexpected strings
+
+  return (
+    <View style={styles.seatSignalBadge}>
+      <Text style={[styles.seatSignalText, { color: meta.color }]}>
+        {meta.label}
+      </Text>
+    </View>
+  );
+}
+
 export function openBookingUrl(stOrUrl) {
   const normalized = resolveBookingUrl(stOrUrl);
   if (!normalized) return;
