@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:35:19.240616Z",
+  "updatedAt": "2026-12-27T17:12:18.300821Z",
   "cities": {
     "Melbourne": [
       {
@@ -34,7 +34,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -47,7 +47,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -60,7 +60,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -74,7 +74,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -88,7 +88,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -101,7 +101,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -114,7 +114,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -128,7 +128,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -142,7 +142,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -155,7 +155,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -168,7 +168,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -182,7 +182,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -196,7 +196,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -209,7 +209,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -222,7 +222,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -236,7 +236,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -250,7 +250,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -263,7 +263,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -276,7 +276,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -290,7 +290,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -304,7 +304,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -317,7 +317,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -330,7 +330,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -365,7 +365,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -378,7 +378,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -392,7 +392,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -406,7 +406,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -419,7 +419,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -432,7 +432,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -446,7 +446,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -460,7 +460,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -473,7 +473,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -486,7 +486,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -500,7 +500,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -514,7 +514,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -527,7 +527,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -540,7 +540,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -554,7 +554,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -568,7 +568,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -581,7 +581,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -594,7 +594,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -608,7 +608,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -622,7 +622,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -635,7 +635,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -648,7 +648,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -662,7 +662,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -697,7 +697,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -711,7 +711,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -725,7 +725,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -738,7 +738,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -751,7 +751,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -765,7 +765,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -779,7 +779,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -792,7 +792,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -805,7 +805,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -819,7 +819,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -833,7 +833,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -846,7 +846,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -859,7 +859,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -873,7 +873,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -887,7 +887,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -900,7 +900,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -913,7 +913,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -927,7 +927,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -941,7 +941,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -954,7 +954,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -967,7 +967,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -981,7 +981,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -995,7 +995,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -1031,7 +1031,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -1045,7 +1045,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -1058,7 +1058,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -1071,7 +1071,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -1085,7 +1085,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -1099,7 +1099,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -1112,7 +1112,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -1125,7 +1125,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -1139,7 +1139,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -1153,7 +1153,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -1166,7 +1166,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -1179,7 +1179,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -1193,7 +1193,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -1207,7 +1207,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -1220,7 +1220,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -1233,7 +1233,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -1247,7 +1247,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -1261,7 +1261,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -1274,7 +1274,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -1287,7 +1287,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -1301,7 +1301,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -1315,7 +1315,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -1328,7 +1328,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -1364,7 +1364,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -1377,7 +1377,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -1390,7 +1390,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -1404,7 +1404,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -1418,7 +1418,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -1431,7 +1431,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -1444,7 +1444,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -1458,7 +1458,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -1472,7 +1472,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -1485,7 +1485,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -1498,7 +1498,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -1512,7 +1512,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -1526,7 +1526,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -1539,7 +1539,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -1552,7 +1552,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -1566,7 +1566,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -1580,7 +1580,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -1593,7 +1593,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -1606,7 +1606,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -1620,7 +1620,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -1634,7 +1634,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -1647,7 +1647,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -1660,7 +1660,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -1682,7 +1682,7 @@
           "2027-01-01",
           "2027-01-02"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/i1RygkRl9rOc820zlgrb7lrprcH.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-imax",
@@ -1695,7 +1695,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -1708,7 +1708,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -1722,7 +1722,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -1736,7 +1736,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -1749,7 +1749,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -1762,7 +1762,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -1776,7 +1776,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -1790,7 +1790,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -1803,7 +1803,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -1816,7 +1816,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -1830,7 +1830,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -1844,7 +1844,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -1857,7 +1857,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -1870,7 +1870,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -1884,7 +1884,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -1898,7 +1898,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -1911,7 +1911,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -1924,7 +1924,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -1938,7 +1938,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -1952,7 +1952,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -1965,7 +1965,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -1978,7 +1978,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -1992,7 +1992,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -2027,7 +2027,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -2041,7 +2041,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -2055,7 +2055,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -2068,7 +2068,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -2081,7 +2081,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -2095,7 +2095,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -2109,7 +2109,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -2122,7 +2122,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -2135,7 +2135,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -2149,7 +2149,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -2163,7 +2163,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -2176,7 +2176,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -2189,7 +2189,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -2203,7 +2203,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -2217,7 +2217,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -2230,7 +2230,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -2243,7 +2243,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -2257,7 +2257,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -2271,7 +2271,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -2284,7 +2284,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -2297,7 +2297,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -2311,7 +2311,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -2325,7 +2325,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -2361,7 +2361,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -2375,7 +2375,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -2388,7 +2388,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -2401,7 +2401,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -2415,7 +2415,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -2429,7 +2429,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -2442,7 +2442,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -2455,7 +2455,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -2469,7 +2469,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -2483,7 +2483,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -2496,7 +2496,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -2509,7 +2509,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -2523,7 +2523,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -2537,7 +2537,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -2550,7 +2550,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -2563,7 +2563,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -2577,7 +2577,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -2591,7 +2591,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -2604,7 +2604,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -2617,7 +2617,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -2631,7 +2631,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -2645,7 +2645,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -2658,7 +2658,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -2694,7 +2694,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -2707,7 +2707,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -2720,7 +2720,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -2734,7 +2734,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -2748,7 +2748,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -2761,7 +2761,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -2774,7 +2774,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -2788,7 +2788,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -2802,7 +2802,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -2815,7 +2815,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -2828,7 +2828,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -2842,7 +2842,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -2856,7 +2856,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -2869,7 +2869,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -2882,7 +2882,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -2896,7 +2896,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -2910,7 +2910,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -2923,7 +2923,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -2936,7 +2936,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -2950,7 +2950,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -2964,7 +2964,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -2977,7 +2977,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -2990,7 +2990,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -3025,7 +3025,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -3038,7 +3038,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -3052,7 +3052,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -3066,7 +3066,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -3079,7 +3079,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -3092,7 +3092,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -3106,7 +3106,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -3120,7 +3120,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -3133,7 +3133,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -3146,7 +3146,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -3160,7 +3160,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -3174,7 +3174,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -3187,7 +3187,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -3200,7 +3200,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -3214,7 +3214,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -3228,7 +3228,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -3241,7 +3241,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -3254,7 +3254,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -3268,7 +3268,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -3282,7 +3282,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -3295,7 +3295,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -3308,7 +3308,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -3322,7 +3322,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -3357,7 +3357,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -3371,7 +3371,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -3385,7 +3385,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -3398,7 +3398,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -3411,7 +3411,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -3425,7 +3425,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -3439,7 +3439,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -3452,7 +3452,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -3465,7 +3465,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -3479,7 +3479,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -3493,7 +3493,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -3506,7 +3506,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -3519,7 +3519,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -3533,7 +3533,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -3547,7 +3547,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -3560,7 +3560,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -3573,7 +3573,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -3587,7 +3587,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -3601,7 +3601,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -3614,7 +3614,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -3627,7 +3627,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -3641,7 +3641,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -3655,7 +3655,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -3691,7 +3691,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -3705,7 +3705,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -3718,7 +3718,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -3731,7 +3731,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -3745,7 +3745,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -3759,7 +3759,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -3772,7 +3772,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -3785,7 +3785,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -3799,7 +3799,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -3813,7 +3813,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -3826,7 +3826,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -3839,7 +3839,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -3853,7 +3853,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -3867,7 +3867,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -3880,7 +3880,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -3893,7 +3893,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -3907,7 +3907,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -3921,7 +3921,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -3934,7 +3934,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -3947,7 +3947,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -3961,7 +3961,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -3975,7 +3975,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -3988,7 +3988,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -4024,7 +4024,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -4037,7 +4037,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -4050,7 +4050,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -4064,7 +4064,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -4078,7 +4078,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -4091,7 +4091,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -4104,7 +4104,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -4118,7 +4118,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -4132,7 +4132,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -4145,7 +4145,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -4158,7 +4158,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -4172,7 +4172,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -4186,7 +4186,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -4199,7 +4199,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -4212,7 +4212,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -4226,7 +4226,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -4240,7 +4240,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -4253,7 +4253,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -4266,7 +4266,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -4280,7 +4280,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -4294,7 +4294,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -4307,7 +4307,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -4320,7 +4320,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -4355,7 +4355,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -4368,7 +4368,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -4382,7 +4382,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -4396,7 +4396,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -4409,7 +4409,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -4422,7 +4422,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -4436,7 +4436,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -4450,7 +4450,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -4463,7 +4463,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -4476,7 +4476,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -4490,7 +4490,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -4504,7 +4504,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -4517,7 +4517,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -4530,7 +4530,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -4544,7 +4544,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -4558,7 +4558,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -4571,7 +4571,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -4584,7 +4584,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -4598,7 +4598,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -4612,7 +4612,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -4625,7 +4625,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -4638,7 +4638,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -4652,7 +4652,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
@@ -4687,7 +4687,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-sun",
@@ -4701,7 +4701,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -4715,7 +4715,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -4728,7 +4728,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -4741,7 +4741,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -4755,7 +4755,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -4769,7 +4769,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -4782,7 +4782,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -4795,7 +4795,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -4809,7 +4809,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -4823,7 +4823,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -4836,7 +4836,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -4849,7 +4849,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -4863,7 +4863,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -4877,7 +4877,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -4890,7 +4890,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -4903,7 +4903,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -4917,7 +4917,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -4931,7 +4931,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -4944,7 +4944,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -4957,7 +4957,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -4971,7 +4971,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -4985,15 +4985,15 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       },
       {
-        "id": "1408207",
-        "title": "Zero A.D.: The Birth of Christ",
-        "subtitle": "2026-12-10",
-        "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+        "id": "1391239",
+        "title": "The Debut",
+        "subtitle": "2026-12-26",
+        "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
         "format": "New",
         "isNewRelease": true,
         "city": "Melbourne",
@@ -5007,7 +5007,7 @@
           "2027-01-01",
           "2027-01-02"
         ],
-        "poster": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+        "poster": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-sun",
@@ -5021,7 +5021,7 @@
               "20:45"
             ],
             "seatSignal": "sold_out",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-westgarth",
@@ -5035,7 +5035,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-pentridge",
@@ -5048,7 +5048,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-highpoint",
@@ -5061,7 +5061,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-chadstone",
@@ -5075,7 +5075,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-southland",
@@ -5089,7 +5089,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-doncaster",
@@ -5102,7 +5102,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-ringwood",
@@ -5115,7 +5115,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-acmi",
@@ -5129,7 +5129,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-hoyts-mc",
@@ -5143,7 +5143,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-kino",
@@ -5156,7 +5156,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-nova",
@@ -5169,7 +5169,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-astor",
@@ -5183,7 +5183,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-imax",
@@ -5197,7 +5197,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-classic",
@@ -5210,7 +5210,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-como",
@@ -5223,7 +5223,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-village-jam",
@@ -5237,7 +5237,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-lido",
@@ -5251,7 +5251,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-rivoli",
@@ -5264,7 +5264,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-balwyn",
@@ -5277,7 +5277,7 @@
               "21:00"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-brighton",
@@ -5291,7 +5291,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-dendy-brighton",
@@ -5305,7 +5305,7 @@
               "20:45"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           },
           {
             "cinemaId": "mel-cameo",
@@ -5318,7 +5318,7 @@
               "19:15"
             ],
             "seatSignal": "unknown",
-            "seatSignalUpdatedAt": "2026-12-27T12:35:19.309560+00:00"
+            "seatSignalUpdatedAt": "2026-12-27T17:12:18.361306+00:00"
           }
         ]
       }
