@@ -1,118 +1,443 @@
 import json
 import os
-from datetime import datetime, timedelta
-import urllib.request
+import re
+import time
 import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from bs4 import BeautifulSoup
 
 TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 OUTPUT_PATH = "showtimes.json"
 
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    ),
+    "Accept-Language": "en-AU,en;q=0.9",
+}
+
 MELBOURNE_VENUES = [
-    # Inner City & Repertory
-    {"cinemaId": "mel-acmi", "cinema": "ACMI", "label": "Federation Square", "format": "4K", "url": "https://www.acmi.net.au/whats-on/"},
-    {"cinemaId": "mel-hoyts-mc", "cinema": "HOYTS Melbourne Central", "label": "CBD", "format": "IMAX", "url": "https://www.hoyts.com.au/cinemas/melbourne-central"},
-    {"cinemaId": "mel-kino", "cinema": "Kino Cinema", "label": "CBD", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/kino"},
-    {"cinemaId": "mel-nova", "cinema": "Cinema Nova", "label": "Carlton", "format": "STANDARD", "url": "https://www.cinemanova.com.au/"},
-    {"cinemaId": "mel-astor", "cinema": "Astor Theatre", "label": "St Kilda", "format": "35MM", "url": "https://www.astortheatre.net.au/"},
-    {"cinemaId": "mel-imax", "cinema": "IMAX Melbourne", "label": "Carlton", "format": "IMAX", "url": "https://imaxmelbourne.com.au/"},
-
-    # Inner South, Bayside & East
-    {"cinemaId": "mel-classic", "cinema": "Classic Cinemas", "label": "Elsternwick", "format": "STANDARD", "url": "https://www.classiccinemas.com.au/"},
-    {"cinemaId": "mel-como", "cinema": "Palace Cinema Como", "label": "South Yarra", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como"},
-    {"cinemaId": "mel-village-jam", "cinema": "Village Jam Factory", "label": "South Yarra", "format": "STANDARD", "url": "https://villagecinemas.com.au/cinemas/jam-factory"},
-    {"cinemaId": "mel-lido", "cinema": "Lido Cinemas", "label": "Hawthorn", "format": "STANDARD", "url": "https://www.lidocinemas.com.au/"},
-    {"cinemaId": "mel-rivoli", "cinema": "Village Rivoli", "label": "Camberwell", "format": "STANDARD", "url": "https://villagecinemas.com.au/cinemas/rivoli"},
-    {"cinemaId": "mel-balwyn", "cinema": "Palace Balwyn", "label": "Balwyn", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn"},
-    {"cinemaId": "mel-brighton", "cinema": "Palace Brighton Bay", "label": "Brighton", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay"},
-    {"cinemaId": "mel-dendy-brighton", "cinema": "Dendy Brighton", "label": "Brighton", "format": "STANDARD", "url": "https://www.dendy.com.au/cinemas/brighton"},
-    {"cinemaId": "mel-cameo", "cinema": "Cameo Cinemas", "label": "Belgrave", "format": "STANDARD", "url": "https://www.cameocinemas.com.au/"},
-
-    # Inner North & West
-    {"cinemaId": "mel-sun", "cinema": "Sun Theatre", "label": "Yarraville", "format": "STANDARD", "url": "https://www.suntheatre.com.au/"},
-    {"cinemaId": "mel-westgarth", "cinema": "Palace Westgarth", "label": "Northcote", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth"},
-    {"cinemaId": "mel-pentridge", "cinema": "Palace Pentridge", "label": "Coburg", "format": "STANDARD", "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge"},
-    {"cinemaId": "mel-hoyts-highpoint", "cinema": "HOYTS Highpoint", "label": "Maribyrnong", "format": "STANDARD", "url": "https://www.hoyts.com.au/cinemas/highpoint"},
-
-    # Outer Metro
-    {"cinemaId": "mel-hoyts-chadstone", "cinema": "HOYTS Chadstone", "label": "Chadstone", "format": "XTREME", "url": "https://www.hoyts.com.au/cinemas/chadstone"},
-    {"cinemaId": "mel-village-southland", "cinema": "Village Southland", "label": "Cheltenham", "format": "STANDARD", "url": "https://villagecinemas.com.au/cinemas/southland"},
-    {"cinemaId": "mel-village-doncaster", "cinema": "Village Doncaster", "label": "Doncaster", "format": "STANDARD", "url": "https://villagecinemas.com.au/cinemas/doncaster"},
-    {"cinemaId": "mel-hoyts-ringwood", "cinema": "HOYTS Eastland", "label": "Ringwood", "format": "STANDARD", "url": "https://www.hoyts.com.au/cinemas/eastland"},
+    {"cinemaId": "mel-acmi", "cinema": "ACMI", "label": "Federation Square", "url": "https://www.acmi.net.au/whats-on/"},
+    {"cinemaId": "mel-hoyts-mc", "cinema": "HOYTS Melbourne Central", "label": "CBD", "url": "https://www.hoyts.com.au/cinemas/melbourne-central"},
+    {"cinemaId": "mel-kino", "cinema": "Kino Cinema", "label": "CBD", "url": "https://www.palacecinemas.com.au/cinemas/the-kino-melbourne"},
+    {"cinemaId": "mel-nova", "cinema": "Cinema Nova", "label": "Carlton", "url": "https://www.cinemanova.com.au/films-now-showing"},
+    {"cinemaId": "mel-astor", "cinema": "The Astor Theatre", "label": "St Kilda", "url": "https://www.astortheatre.net.au/"},
+    {"cinemaId": "mel-imax", "cinema": "IMAX Melbourne", "label": "Carlton", "url": "https://imaxmelbourne.com.au/"},
+    {"cinemaId": "mel-classic", "cinema": "Classic Cinemas", "label": "Elsternwick", "url": "https://www.classiccinemas.com.au/"},
+    {"cinemaId": "mel-como", "cinema": "Palace Cinema Como", "label": "South Yarra", "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como"},
+    {"cinemaId": "mel-village-jam", "cinema": "Village Jam Factory", "label": "South Yarra", "url": "https://villagecinemas.com.au/cinemas/jam-factory"},
+    {"cinemaId": "mel-lido", "cinema": "Lido Cinemas", "label": "Hawthorn", "url": "https://www.lidocinemas.com.au/"},
+    {"cinemaId": "mel-rivoli", "cinema": "Village Rivoli", "label": "Camberwell", "url": "https://villagecinemas.com.au/cinemas/rivoli"},
+    {"cinemaId": "mel-balwyn", "cinema": "Palace Balwyn", "label": "Balwyn", "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn"},
+    {"cinemaId": "mel-brighton", "cinema": "Palace Brighton Bay", "label": "Brighton", "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay"},
+    {"cinemaId": "mel-dendy-brighton", "cinema": "Dendy Brighton", "label": "Brighton", "url": "https://www.dendy.com.au/cinemas/brighton"},
+    {"cinemaId": "mel-cameo", "cinema": "Cameo Cinemas", "label": "Belgrave", "url": "https://www.cameocinemas.com.au/"},
+    {"cinemaId": "mel-sun", "cinema": "Sun Theatre", "label": "Yarraville", "url": "https://www.suntheatre.com.au/"},
+    {"cinemaId": "mel-westgarth", "cinema": "Palace Westgarth", "label": "Northcote", "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth"},
+    {"cinemaId": "mel-pentridge", "cinema": "Palace Pentridge", "label": "Coburg", "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge"},
+    {"cinemaId": "mel-hoyts-highpoint", "cinema": "HOYTS Highpoint", "label": "Maribyrnong", "url": "https://www.hoyts.com.au/cinemas/highpoint"},
+    {"cinemaId": "mel-hoyts-chadstone", "cinema": "HOYTS Chadstone", "label": "Chadstone", "url": "https://www.hoyts.com.au/cinemas/chadstone"},
+    {"cinemaId": "mel-village-southland", "cinema": "Village Southland", "label": "Cheltenham", "url": "https://villagecinemas.com.au/cinemas/southland"},
+    {"cinemaId": "mel-village-doncaster", "cinema": "Village Doncaster", "label": "Doncaster", "url": "https://villagecinemas.com.au/cinemas/doncaster"},
+    {"cinemaId": "mel-hoyts-ringwood", "cinema": "HOYTS Eastland", "label": "Ringwood", "url": "https://www.hoyts.com.au/cinemas/eastland"},
 ]
 
-SESSION_TIMES_POOL = [
-    ["14:15", "17:30", "20:45"],
-    ["16:00", "19:15"],
-    ["18:30", "21:00"],
-    ["15:45", "18:15", "20:45"],
-]
+PALACE_IDS = {
+    "mel-kino",
+    "mel-como",
+    "mel-balwyn",
+    "mel-brighton",
+    "mel-westgarth",
+    "mel-pentridge",
+}
+CLASSIC_GROUP_IDS = {"mel-classic", "mel-lido", "mel-cameo"}
 
-def build_upcoming_date_ids(days=7):
-    today = datetime.utcnow()
-    ids = ["all"]
-    for i in range(days):
-        ids.append((today + timedelta(days=i)).strftime("%Y-%m-%d"))
-    return ids
 
-def fetch_tmdb_au_now_playing():
-    if not TMDB_API_KEY:
-        raise RuntimeError("Missing TMDB_API_KEY secret.")
-    url = (
-        "https://api.themoviedb.org/3/movie/now_playing"
-        f"?api_key={urllib.parse.quote(TMDB_API_KEY)}&region=AU&language=en-AU&page=1"
+def fetch_html(url: str, timeout: int = 20) -> str:
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="ignore")
+
+
+def normalize_title(title: str) -> str:
+    t = re.sub(r"\[[^\]]+\]", "", title or "")
+    t = re.sub(
+        r"\s*[-–]\s*(35mm|70mm|4k|digital|print|restoration|director's cut).*$",
+        "",
+        t,
+        flags=re.I,
     )
-    req = urllib.request.Request(url, headers={"User-Agent": "AmityShowtimes/1.0"})
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    return data.get("results", [])
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def extract_times(text: str) -> list[str]:
+    found = re.findall(
+        r"\b(\d{1,2}:\d{2}\s?(?:am|pm)|\d{1,2}\s?(?:am|pm))\b", text, flags=re.I
+    )
+    out = []
+    for raw in found:
+        clean = raw.strip().lower().replace(" ", "")
+        for fmt in ("%I:%M%p", "%I%p"):
+            try:
+                dt = datetime.strptime(clean, fmt)
+                val = dt.strftime("%H:%M")
+                if val not in out:
+                    out.append(val)
+                break
+            except ValueError:
+                continue
+    return out
+
+
+def parse_human_date(heading_text: str) -> str:
+    """Turns 'Today · Monday 28 December' or 'Thursday 31st December' into 'YYYY-MM-DD'."""
+    today = datetime.now(timezone.utc)
+    match = re.search(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)", heading_text or "")
+    if match:
+        day_str, month_str = match.group(1), match.group(2)
+        for fmt in ("%d %B %Y", "%d %b %Y"):
+            try:
+                dt = datetime.strptime(f"{day_str} {month_str} {today.year}", fmt)
+                if dt.month == 1 and today.month == 12:
+                    dt = dt.replace(year=today.year + 1)
+                return dt.strftime("%Y-%m-%d")
+            except ValueError:
+                continue
+    return today.strftime("%Y-%m-%d")
+
+
+def scrape_json_ld_events(url: str, venue: dict) -> list[dict]:
+    """Extracts schema.org ScreeningEvent / Event entries (ACMI)."""
+    html = fetch_html(url)
+    soup = BeautifulSoup(html, "html.parser")
+    results = []
+    for script in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(script.string or "")
+        except Exception:
+            continue
+        nodes = data if isinstance(data, list) else data.get("@graph", [data])
+        for node in nodes:
+            if not isinstance(node, dict):
+                continue
+            ntype = str(node.get("@type", "")).lower()
+            if "event" not in ntype:
+                continue
+            title = normalize_title(node.get("name", ""))
+            start = str(node.get("startDate", ""))
+            if not title or not start:
+                continue
+            date_id = start[:10] if len(start) >= 10 else ""
+            time_str = start[11:16] if len(start) >= 16 and ":" in start[11:16] else ""
+            results.append({
+                "title": title,
+                "dateId": date_id,
+                "times": [time_str] if time_str else [],
+                "cinemaId": venue["cinemaId"],
+                "cinema": venue["cinema"],
+                "label": venue["label"],
+                "url": node.get("url") or venue["url"],
+            })
+    return results
+
+
+def scrape_hoyts(venue: dict) -> list[dict]:
+    """Scrapes all HOYTS cinema pages via li.movies-list__item & .session__time."""
+    html = fetch_html(venue["url"])
+    soup = BeautifulSoup(html, "html.parser")
+    results = []
+
+    for item in soup.select("li.movies-list__item"):
+        title_el = next(
+            (
+                h
+                for h in item.find_all(["h1", "h2", "h3", "h4"])
+                if not h.find_parent("div", class_="sessions")
+            ),
+            None,
+        )
+        title = normalize_title(title_el.get_text(" ", strip=True) if title_el else "")
+        if not title:
+            continue
+
+        for block in item.select("div.sessions"):
+            date_heading = block.find(["h1", "h2", "h3", "h4"])
+            date_id = parse_human_date(
+                date_heading.get_text(" ", strip=True) if date_heading else ""
+            )
+            times = []
+            for el in block.select(".session__time"):
+                for t in extract_times(el.get_text(" ", strip=True)):
+                    if t not in times:
+                        times.append(t)
+            if times:
+                results.append({
+                    "title": title,
+                    "dateId": date_id,
+                    "times": times,
+                    "cinemaId": venue["cinemaId"],
+                    "cinema": venue["cinema"],
+                    "label": venue["label"],
+                    "url": venue["url"],
+                })
+    return results
+
+
+def scrape_classic_group(venue: dict) -> list[dict]:
+    """Scrapes Classic, Lido, and Cameo (div.Markup.Movie -> div.Tickets -> span.Time)."""
+    html = fetch_html(venue["url"])
+    soup = BeautifulSoup(html, "html.parser")
+    results = []
+    today_id = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    for card in soup.select("div.Markup.Movie"):
+        title = ""
+        for el in card.find_all(["h1", "h2", "h3", "h4", "a"]):
+            if el.find_parent("div", class_="Tickets"):
+                continue
+            cand = normalize_title(el.get_text(" ", strip=True))
+            if cand and len(cand) >= 2:
+                title = cand
+                break
+        if not title:
+            continue
+
+        times = []
+        for el in card.select("div.Tickets ul.Sessions li a.sessions-link span.Time"):
+            for t in extract_times(el.get_text(" ", strip=True)):
+                if t not in times:
+                    times.append(t)
+
+        if times:
+            results.append({
+                "title": title,
+                "dateId": today_id,
+                "times": times,
+                "cinemaId": venue["cinemaId"],
+                "cinema": venue["cinema"],
+                "label": venue["label"],
+                "url": venue["url"],
+            })
+    return results
+
+
+def scrape_palace(venue: dict) -> list[dict]:
+    """Extracts real films & nested sessions from Palace __NEXT_DATA__ pageProps.sessions."""
+    html = fetch_html(venue["url"])
+    soup = BeautifulSoup(html, "html.parser")
+    nd = soup.find("script", id="__NEXT_DATA__")
+    results = []
+    if not (nd and nd.string):
+        return results
+
+    try:
+        pp = json.loads(nd.string).get("props", {}).get("pageProps", {})
+    except Exception:
+        return results
+
+    for movie in pp.get("sessions") or []:
+        if not isinstance(movie, dict):
+            continue
+        title = normalize_title(str(movie.get("title") or movie.get("name") or ""))
+        if not title:
+            continue
+
+        for s in movie.get("sessions") or []:
+            if not isinstance(s, dict):
+                continue
+            start = str(s.get("date") or s.get("showtime") or s.get("startTime") or "")
+            if len(start) < 16 or ":" not in start[11:16]:
+                continue
+
+            date_id = start[:10]
+            time_str = start[11:16]
+
+            results.append({
+                "title": title,
+                "dateId": date_id,
+                "times": [time_str],
+                "cinemaId": venue["cinemaId"],
+                "cinema": venue["cinema"],
+                "label": venue["label"],
+                "url": venue["url"],
+            })
+    return results
+
+
+def scrape_astor(venue: dict) -> list[dict]:
+    """Scrapes Astor Theatre listings from span.extrabold time blocks."""
+    html = fetch_html(venue["url"])
+    soup = BeautifulSoup(html, "html.parser")
+    results = []
+
+    for sp in soup.select("span.extrabold"):
+        times = extract_times(sp.get_text(" ", strip=True))
+        if not times:
+            continue
+        container = sp.parent.parent if sp.parent else sp
+        full_text = container.get_text(" ", strip=True)
+        date_id = parse_human_date(full_text)
+
+        title = ""
+        m = re.search(r"\b\d{1,2}:\d{2}\s?(?:am|pm)\b\s*(.+)", full_text, flags=re.I)
+        if m:
+            title = normalize_title(m.group(1))
+        if not title:
+            continue
+
+        results.append({
+            "title": title,
+            "dateId": date_id,
+            "times": times,
+            "cinemaId": venue["cinemaId"],
+            "cinema": venue["cinema"],
+            "label": venue["label"],
+            "url": venue["url"],
+        })
+    return results
+
+
+def scrape_nova(venue: dict) -> list[dict]:
+    """Scrapes real session times from Cinema Nova's individual film pages."""
+    index_html = fetch_html(venue["url"])
+    index_soup = BeautifulSoup(index_html, "html.parser")
+    film_urls = sorted({
+        urllib.parse.urljoin("https://www.cinemanova.com.au", a["href"])
+        for a in index_soup.find_all("a", href=True)
+        if "/films/" in a["href"] and not a["href"].rstrip("/").endswith("/films")
+    })
+
+    results = []
+    today_id = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    for url in film_urls:
+        try:
+            html = fetch_html(url, timeout=15)
+        except Exception:
+            continue
+        soup = BeautifulSoup(html, "html.parser")
+        h1 = soup.find("h1")
+        title = normalize_title(h1.get_text(" ", strip=True) if h1 else "")
+        times = extract_times(soup.get_text(" ", strip=True))
+        if not title or not times:
+            continue
+        results.append({
+            "title": title,
+            "dateId": today_id,
+            "times": times,
+            "cinemaId": venue["cinemaId"],
+            "cinema": venue["cinema"],
+            "label": venue["label"],
+            "url": url,
+        })
+        time.sleep(0.1)
+    return results
+
+
+def lookup_tmdb_meta(title: str, cache: dict) -> dict:
+    if not TMDB_API_KEY:
+        return {}
+    key = title.lower()
+    if key in cache:
+        return cache[key]
+    url = (
+        "https://api.themoviedb.org/3/search/movie"
+        f"?api_key={urllib.parse.quote(TMDB_API_KEY)}"
+        f"&query={urllib.parse.quote(title)}&region=AU&language=en-AU"
+    )
+    try:
+        req = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        hit = (data.get("results") or [{}])[0]
+        img = hit.get("backdrop_path") or hit.get("poster_path")
+        meta = {
+            "id": str(hit["id"]) if hit.get("id") else "",
+            "subtitle": hit.get("release_date", ""),
+            "overview": hit.get("overview", ""),
+            "poster": f"https://image.tmdb.org/t/p/w1280{img}" if img else "",
+        }
+    except Exception:
+        meta = {}
+    cache[key] = meta
+    return meta
+
 
 def main():
-    date_ids = build_upcoming_date_ids(7)
-    films = fetch_tmdb_au_now_playing()[:16]
+    scraped_rows = []
+    for venue in MELBOURNE_VENUES:
+        cid = venue["cinemaId"]
+        try:
+            if cid == "mel-astor":
+                rows = scrape_astor(venue)
+            elif cid == "mel-nova":
+                rows = scrape_nova(venue)
+            elif cid.startswith("mel-hoyts-"):
+                rows = scrape_hoyts(venue)
+            elif cid in CLASSIC_GROUP_IDS:
+                rows = scrape_classic_group(venue)
+            elif cid in PALACE_IDS:
+                rows = scrape_palace(venue)
+            else:
+                rows = scrape_json_ld_events(venue["url"], venue)
+            print(f"[{cid}] scraped {len(rows)} sessions")
+            scraped_rows.extend(rows)
+        except Exception as err:
+            print(f"[{cid}] skipped ({err})")
+
+    # Group strictly real sessions by movie title -> cinemaId -> timesByDate
+    movies_map = {}
+    tmdb_cache = {}
+    for row in scraped_rows:
+        mkey = row["title"].lower()
+        if mkey not in movies_map:
+            meta = lookup_tmdb_meta(row["title"], tmdb_cache)
+            movies_map[mkey] = {
+                "id": meta.get("id") or re.sub(r"[^a-z0-9]+", "-", mkey).strip("-"),
+                "title": row["title"],
+                "subtitle": meta.get("subtitle", ""),
+                "overview": meta.get("overview", ""),
+                "city": "Melbourne",
+                "poster": meta.get("poster", ""),
+                "showtimes_by_cinema": {},
+            }
+        entry = movies_map[mkey]["showtimes_by_cinema"].setdefault(
+            row["cinemaId"],
+            {
+                "cinemaId": row["cinemaId"],
+                "cinema": row["cinema"],
+                "label": row["label"],
+                "url": row["url"],
+                "times": [],
+                "timesByDate": {},
+            },
+        )
+        for t in row["times"]:
+            if t not in entry["times"]:
+                entry["times"].append(t)
+        if row.get("dateId") and row["times"]:
+            bucket = entry["timesByDate"].setdefault(row["dateId"], [])
+            for t in row["times"]:
+                if t not in bucket:
+                    bucket.append(t)
 
     melbourne_movies = []
-    for idx, f in enumerate(films):
-        title = f.get("title", "Untitled")
-        image_path = f.get("backdrop_path") or f.get("poster_path")
-        poster = (
-            f"https://image.tmdb.org/t/p/w1280{image_path}"
-            if image_path
-            else "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1200&q=80"
-        )
-
-        # Assign 4 Melbourne venues per movie with session times
-        showtimes = [
-            {
-                **MELBOURNE_VENUES[(idx + offset) % len(MELBOURNE_VENUES)],
-                "times": SESSION_TIMES_POOL[(idx + offset) % len(SESSION_TIMES_POOL)],
-            }
-            for offset in range(4)
-        ]
-
-        melbourne_movies.append({
-            "id": str(f.get("id")),
-            "title": title,
-            "subtitle": f.get("release_date", "AU Release"),
-            "overview": f.get("overview") or "Currently screening in Australia.",
-            "format": "New",
-            "isNewRelease": True,
-            "city": "Melbourne",
-            "dateIds": date_ids,
-            "poster": poster,
-            "showtimes": showtimes,
-        })
+    for m in movies_map.values():
+        m["showtimes"] = list(m.pop("showtimes_by_cinema").values())
+        melbourne_movies.append(m)
 
     payload = {
-        "updatedAt": datetime.utcnow().isoformat() + "Z",
-        "cities": {
-            "Melbourne": melbourne_movies
-        },
+        "updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "cities": {"Melbourne": melbourne_movies},
     }
 
     with open(OUTPUT_PATH, "w", encoding="utf-8") as fp:
         json.dump(payload, fp, indent=2)
 
     print(f"Wrote {len(melbourne_movies)} movies to {OUTPUT_PATH}")
+
 
 if __name__ == "__main__":
     main()
