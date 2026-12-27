@@ -217,27 +217,6 @@ export function getTimesForDate(st, dateId, movieId = '', dates = []) {
   return base.map((_, i) => base[(i + shift) % base.length]);
 }
 
-const SEAT_SIGNAL_META = {
-  seats_open: { label: 'Seats open', bg: '#E4DDD0', color: '#171512' },
-  filling_fast: { label: 'Filling fast', bg: '#F6E2DC', color: '#8B3420' },
-  nearly_full: { label: 'Nearly full', bg: '#F2D2C9', color: '#8B3420' },
-  sold_out: { label: 'Sold out', bg: '#171512', color: '#F4F0E8' },
-};
-
-function SeatSignalBadge({ signal }) {
-  const normalized = typeof signal === 'string' ? signal.trim().toLowerCase() : '';
-  const meta = SEAT_SIGNAL_META[normalized];
-  if (!meta) return null; // Safely hides 'unknown', null, undefined, or unexpected strings
-
-  return (
-    <View style={styles.seatSignalBadge}>
-      <Text style={[styles.seatSignalText, { color: meta.color }]}>
-        {meta.label}
-      </Text>
-    </View>
-  );
-}
-
 export function openBookingUrl(stOrUrl) {
   const normalized = resolveBookingUrl(stOrUrl);
   if (!normalized) return;
@@ -365,7 +344,7 @@ export default function App() {
   const DATES = useMemo(() => buildUpcomingDates(7), []);
   const initialDate = DATES[0]?.id || '';
 
-  const [activeTab, setActiveTab] = useState('films'); // 'films' | 'cinemas' | 'events' | 'profile'
+  const [activeTab, setActiveTab] = useState('films');
   const [selectedCity, setSelectedCity] = useState('Melbourne');
   const [cityModalOpen, setCityModalOpen] = useState(false);
 
@@ -385,7 +364,6 @@ export default function App() {
   const [selectedCinema, setSelectedCinema] = useState(null);
   const [cinemaModalDate, setCinemaModalDate] = useState(initialDate);
 
-  // Favourite cinemas (pinned first on homepage cards & inside modals)
   const [favouriteCinemaIds, setFavouriteCinemaIds] = useState({
     'mel-astor': true,
     'mel-acmi': true,
@@ -393,7 +371,6 @@ export default function App() {
     'mel-hoyts-mc': true,
   });
 
-  // Profile tracking: tickets bought & want-to-see watchlist
   const [upcomingTickets, setUpcomingTickets] = useState({});
   const [wantToSee, setWantToSee] = useState({});
 
@@ -548,7 +525,6 @@ export default function App() {
     loadShowtimes(false);
   }, [loadShowtimes]);
 
-  // All 23 Greater Melbourne cinemas, favourites pinned to the top
   const allCinemas = useMemo(() => {
     const map = new Map();
     Object.keys(VENUE_URLS).forEach((id) => {
@@ -590,7 +566,6 @@ export default function App() {
     [allCinemas, favouriteCinemaIds]
   );
 
-  // Filtered movies for homepage
   const filteredMovies = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return movies.filter((m) => {
@@ -611,7 +586,6 @@ export default function App() {
     });
   }, [movies, searchQuery, selectedFormat]);
 
-  // All 23 cinemas inside Movie Detail Modal, sorted with favourites FIRST
   const modalShowtimes = useMemo(() => {
     if (!selectedMovie) return [];
     const byCinema = new Map();
@@ -652,7 +626,6 @@ export default function App() {
     });
   }, [selectedMovie, favouriteCinemaIds]);
 
-  // Films playing at the selected cinema inside the Cinema Schedule Modal
   const cinemaMovies = useMemo(() => {
     if (!selectedCinema) return [];
     const results = [];
@@ -685,9 +658,6 @@ export default function App() {
     [selectedCity]
   );
 
-  // -------------------------------------------------------------------------
-  // Render Movie Card (Homepage)
-  // -------------------------------------------------------------------------
   const renderMovieCard = ({ item }) => {
     const sortedCardShowtimes = [...(item.showtimes || [])].sort((a, b) => {
       const aFav = !!favouriteCinemaIds[a.cinemaId];
@@ -769,9 +739,6 @@ export default function App() {
     );
   };
 
-  // -------------------------------------------------------------------------
-  // Render Cinema Row (Cinemas tab — opens in-app Cinema Schedule Modal)
-  // -------------------------------------------------------------------------
   const renderCinemaRow = ({ item }) => {
     const isFav = !!favouriteCinemaIds[item.cinemaId];
     return (
@@ -815,7 +782,6 @@ export default function App() {
     <SafeAreaView style={styles.safeArea}>
       <StatusBar barStyle="dark-content" backgroundColor="#F4F0E8" />
 
-      {/* Header — All-caps AMITY + Changeable City Pill */}
       <View style={styles.header}>
         <Text style={styles.brand}>AMITY</Text>
         <TouchableOpacity
@@ -828,7 +794,6 @@ export default function App() {
         </TouchableOpacity>
       </View>
 
-      {/* FILMS TAB */}
       {activeTab === 'films' && (
         <View style={{ flex: 1 }}>
           <View style={styles.dateStripWrap}>
@@ -937,7 +902,6 @@ export default function App() {
         </View>
       )}
 
-      {/* CINEMAS TAB */}
       {activeTab === 'cinemas' && (
         <FlatList
           data={allCinemas}
@@ -953,7 +917,6 @@ export default function App() {
         />
       )}
 
-      {/* EVENTS TAB */}
       {activeTab === 'events' && (
         <ScrollView contentContainerStyle={styles.listContent}>
           {cityEvents.length === 0 ? (
@@ -992,7 +955,6 @@ export default function App() {
         </ScrollView>
       )}
 
-      {/* PROFILE TAB */}
       {activeTab === 'profile' && (
         <ScrollView contentContainerStyle={styles.listContent}>
           <View style={styles.profileHeaderCard}>
@@ -1080,7 +1042,6 @@ export default function App() {
         </ScrollView>
       )}
 
-      {/* Floating Rounded Pill Bottom Navigation */}
       <View style={styles.navOuter}>
         <View style={styles.navPill}>
           {[
@@ -1134,7 +1095,6 @@ export default function App() {
         </View>
       </View>
 
-      {/* Movie Detail Modal (Swipe down handle/header to close) */}
       <Modal
         visible={!!selectedMovie}
         animationType="slide"
@@ -1355,7 +1315,6 @@ export default function App() {
         </View>
       </Modal>
 
-      {/* Individual Cinema Schedule Modal (Swipe down handle/header to close) */}
       <Modal
         visible={!!selectedCinema}
         animationType="slide"
@@ -1517,7 +1476,6 @@ export default function App() {
         </View>
       </Modal>
 
-      {/* City Picker Modal */}
       <Modal
         visible={cityModalOpen}
         animationType="fade"
@@ -1572,9 +1530,6 @@ export default function App() {
   );
 }
 
-// ---------------------------------------------------------------------------
-// Styles
-// ---------------------------------------------------------------------------
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
