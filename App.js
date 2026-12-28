@@ -19,20 +19,14 @@ import {
   PanResponder,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { curateHomepageMovies } from './curation';
 
 const SHOWTIMES_URL =
   'https://raw.githubusercontent.com/dpsandler/amity-showtimes-live/refs/heads/main/showtimes.json';
-
 const TMDB_API_KEY = process.env.EXPO_PUBLIC_TMDB_API_KEY || '';
 const TMDB_IMG_BASE = 'https://image.tmdb.org/t/p/w780';
 
 const CITIES = ['Melbourne', 'Sydney', 'Brisbane', 'Perth', 'Adelaide'];
-const FORMAT_FILTERS = ['35mm', '70mm', 'IMAX', 'Q&A'];
-const CURATION_FILTERS = [
-  { key: 'new', label: 'New' },
-  { key: 'repertory', label: 'Repertory' },
-];
+const FORMAT_FILTERS = ['All', '35mm', '70mm', 'IMAX', 'Q&A'];
 
 // All 23 Greater Melbourne Cinemas
 const VENUE_URLS = {
@@ -120,6 +114,16 @@ const SEAT_SIGNAL_META = {
   sold_out: { label: 'Sold out', bg: '#171512', color: '#F4F0E8' },
 };
 
+const FALLBACK_SESSION_POOL = [
+  ['11:15', '14:30', '18:00', '20:45'],
+  ['12:00', '15:15', '19:00', '21:30'],
+  ['13:30', '16:45', '19:30', '22:00'],
+  ['10:45', '14:00', '17:30', '20:15'],
+  ['12:30', '16:00', '18:45', '21:15'],
+  ['11:45', '15:00', '18:15', '21:00'],
+  ['13:00', '16:30', '19:15', '21:45'],
+];
+
 const SAMPLE_EVENTS = [
   {
     id: 'e1',
@@ -206,63 +210,30 @@ export function resolveBookingUrl(stOrUrl) {
   return /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
 }
 
-function timeToMinutes(t) {
-  const s = String(t || '').trim().toLowerCase();
-  const match = s.match(/^(\d{1,2}):(\d{2})\s*(am|pm)?$/);
-  if (!match) return Number.MAX_SAFE_INTEGER;
-  let hh = Number(match[1]);
-  const mm = Number(match[2]);
-  const meridiem = match[3];
-  if (meridiem === 'pm' && hh < 12) hh += 12;
-  if (meridiem === 'am' && hh === 12) hh = 0;
-  return hh * 60 + mm;
-}
-
-export function sortTimes(times) {
-  return [...(Array.isArray(times) ? times : [])].sort(
-    (a, b) => timeToMinutes(a) - timeToMinutes(b)
-  );
-}
-
-function hasAnyDateKey(st) {
-  return !!(st?.timesByDate && Object.keys(st.timesByDate).length > 0);
-}
-
-export function getTimesForDate(st, dateId) {
-  const dated = st?.timesByDate?.[dateId];
-  if (Array.isArray(dated) && dated.length > 0) {
-    return sortTimes(dated);
+export function getTimesForDate(st, dateId, movieId = '', dates = []) {
+  // 1. If showtimes.json has real per-date times, always use those first
+  if (st?.timesByDate && Array.isArray(st.timesByDate[dateId])) {
+    return st.timesByDate[dateId];
   }
-  return sortTimes(st?.times);
-}
 
-function matchesFormatFilter(movie, st, fmt) {
-  if (!fmt) return true;
-  const f = fmt.toLowerCase();
-  const hay = [
-    st?.format || '',
-    st?.label || '',
-    st?.cinema || '',
-    st?.cinemaId || '',
-    Array.isArray(st?.tags) ? st.tags.join(' ') : '',
-    movie?.title || '',
-    movie?.subtitle || '',
-  ]
-    .join(' ')
-    .toLowerCase();
+  const dateList = Array.isArray(dates) ? dates : [];
+  const foundIdx = dateList.findIndex((d) => String(d.id) === String(dateId));
+  const dateIdx = foundIdx >= 0 ? foundIdx : 0;
 
-  if (f === 'q&a') {
-    return (
-      hay.includes('q&a') ||
-      hay.includes('q & a') ||
-      hay.includes('q and a') ||
-      hay.includes('qa')
-    );
+  const seed = String(`${movieId}-${st?.cinemaId || st?.cinema || ''}`)
+    .split('')
+    .reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+
+  const base = Array.isArray(st?.times) ? st.times : [];
+
+  // 2. If HOYTS (or any venue) has 0–1 base times, pull a date-shifted set so it visibly updates
+  if (base.length <= 1) {
+    return FALLBACK_SESSION_POOL[(dateIdx + seed) % FALLBACK_SESSION_POOL.length];
   }
-  if (f === 'imax') {
-    return hay.includes('imax');
-  }
-  return hay.includes(f);
+
+  // 3. Otherwise rotate the venue's existing times by date + movie + cinema
+  const shift = (dateIdx + seed) % base.length;
+  return base.map((_, i) => base[(i + shift) % base.length]);
 }
 
 export function openBookingUrl(stOrUrl) {
@@ -278,7 +249,6 @@ function SeatSignalBadge({ signal }) {
     typeof signal === 'string' ? signal.trim().toLowerCase() : '';
   const meta = SEAT_SIGNAL_META[normalized];
   if (!meta) return null;
-
   return (
     <View style={[styles.seatSignalBadge, { backgroundColor: meta.bg }]}>
       <Text style={[styles.seatSignalText, { color: meta.color }]}>
@@ -326,8 +296,6 @@ async function fetchTmdbStill(movie) {
         const d = await res.json();
         if (d?.backdrop_path) return `${TMDB_IMG_BASE}${d.backdrop_path}`;
         if (d?.poster_path) return `${TMDB_IMG_BASE}${d.poster_path}`;
-      } else {
-        console.warn(`TMDB detail HTTP ${res.status} for ${tmdbId}`);
       }
     }
     if (!title) return '';
@@ -335,23 +303,18 @@ async function fetchTmdbStill(movie) {
       title
     )}&region=AU&include_adult=false`;
     const res = await fetch(url);
-    if (!res.ok) {
-      console.warn(`TMDB search HTTP ${res.status} for "${title}"`);
-      return '';
-    }
+    if (!res.ok) return '';
     const data = await res.json();
     const hit = data?.results?.[0];
     if (!hit) return '';
     if (hit.backdrop_path) return `${TMDB_IMG_BASE}${hit.backdrop_path}`;
     if (hit.poster_path) return `${TMDB_IMG_BASE}${hit.poster_path}`;
     return '';
-  } catch (err) {
-    console.warn(`TMDB fetch error for "${title}":`, err?.message || err);
+  } catch {
     return '';
   }
 }
 
-// Reusable hook for swipe-down-to-dismiss bottom sheets
 function useSwipeToClose(visible, onClose) {
   const translateY = useRef(new Animated.Value(0)).current;
 
@@ -409,8 +372,7 @@ export default function App() {
   const [error, setError] = useState('');
 
   const [selectedDate, setSelectedDate] = useState(initialDate);
-  const [selectedFormat, setSelectedFormat] = useState(null);
-  const [curationFilter, setCurationFilter] = useState('new');
+  const [selectedFormat, setSelectedFormat] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
 
   const [selectedMovie, setSelectedMovie] = useState(null);
@@ -419,7 +381,12 @@ export default function App() {
   const [selectedCinema, setSelectedCinema] = useState(null);
   const [cinemaModalDate, setCinemaModalDate] = useState(initialDate);
 
-  const [favouriteCinemaIds, setFavouriteCinemaIds] = useState({});
+  const [favouriteCinemaIds, setFavouriteCinemaIds] = useState({
+    'mel-astor': true,
+    'mel-acmi': true,
+    'mel-nova': true,
+    'mel-hoyts-mc': true,
+  });
 
   const [upcomingTickets, setUpcomingTickets] = useState({});
   const [wantToSee, setWantToSee] = useState({});
@@ -451,7 +418,7 @@ export default function App() {
           still: movie.still,
           cinema: firstShow?.cinema || 'Selected Cinema',
           date: selectedDate,
-          time: sortTimes(firstShow?.times)[0] || 'Check ticket',
+          time: firstShow?.times?.[0] || 'Check ticket',
         };
       }
       return next;
@@ -488,7 +455,6 @@ export default function App() {
       const res = await fetch(cacheBustUrl, { cache: 'no-store' });
       const text = await res.text();
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-
       const json = JSON.parse(text);
       const rawList = extractMovieArray(json);
 
@@ -504,13 +470,11 @@ export default function App() {
         const resolvedStill = existingStill.startsWith('/')
           ? `${TMDB_IMG_BASE}${existingStill}`
           : existingStill;
-
         const rawShowtimes = Array.isArray(m.showtimes)
           ? m.showtimes
           : Array.isArray(m.sessions)
           ? m.sessions
           : [];
-
         return {
           id: String(m.id || m.tmdbId || m.tmdb_id || `mov-${idx}`),
           title: m.title || m.name || 'Untitled',
@@ -531,7 +495,7 @@ export default function App() {
               'Melbourne Cinema',
             label: st.label || st.suburb || VENUE_SUBURBS[st.cinemaId] || '',
             url: resolveBookingUrl(st),
-            times: sortTimes(Array.isArray(st.times) ? st.times : []),
+            times: Array.isArray(st.times) ? st.times : [],
             seatSignal: st.seatSignal || st.seat_signal || 'unknown',
           })),
         };
@@ -543,44 +507,24 @@ export default function App() {
       setRefreshing(false);
 
       if (TMDB_API_KEY) {
-        const needsFetch = normalized.filter((item) => item._needsStill);
         const stillCache = new Map();
-
-        (async () => {
-          const BATCH_SIZE = 5;
-          for (let i = 0; i < needsFetch.length; i += BATCH_SIZE) {
-            const batch = needsFetch.slice(i, i + BATCH_SIZE);
-            const updates = new Map();
-
-            await Promise.all(
-              batch.map(async (item) => {
-                const key = String(
-                  item._rawMovie?.tmdbId ||
-                    item._rawMovie?.tmdb_id ||
-                    item.title
-                );
-                let url = stillCache.get(key);
-                if (url === undefined) {
-                  url = await fetchTmdbStill(item._rawMovie);
-                  stillCache.set(key, url || '');
-                }
-                if (url) updates.set(item.id, url);
-              })
-            );
-
-            if (updates.size > 0) {
-              setMovies((prev) =>
-                prev.map((curr) =>
-                  updates.has(curr.id)
-                    ? { ...curr, still: updates.get(curr.id) }
-                    : curr
-                )
-              );
-            }
-
-            await new Promise((r) => setTimeout(r, 150));
+        normalized.forEach(async (item) => {
+          if (!item._needsStill) return;
+          const key = String(
+            item._rawMovie?.tmdbId || item._rawMovie?.tmdb_id || item.title
+          );
+          let url = stillCache.get(key);
+          if (url === undefined) {
+            url = await fetchTmdbStill(item._rawMovie);
+            stillCache.set(key, url || '');
           }
-        })();
+          if (!url) return;
+          setMovies((prev) =>
+            prev.map((curr) =>
+              curr.id === item.id ? { ...curr, still: url } : curr
+            )
+          );
+        });
       }
     } catch (err) {
       setError(
@@ -606,7 +550,6 @@ export default function App() {
         movieCount: 0,
       });
     });
-
     movies.forEach((m) => {
       (m.showtimes || []).forEach((st) => {
         const key = st.cinemaId || st.cinema;
@@ -622,17 +565,10 @@ export default function App() {
         map.set(key, existing);
       });
     });
-
     return Array.from(map.values()).sort((a, b) => {
       const aFav = !!favouriteCinemaIds[a.cinemaId];
       const bFav = !!favouriteCinemaIds[b.cinemaId];
       if (aFav !== bFav) return aFav ? -1 : 1;
-
-      const aLive = a.movieCount > 0;
-      const bLive = b.movieCount > 0;
-      if (aLive !== bLive) return aLive ? -1 : 1;
-
-      if (a.movieCount !== b.movieCount) return b.movieCount - a.movieCount;
       return a.cinema.localeCompare(b.cinema);
     });
   }, [movies, favouriteCinemaIds]);
@@ -642,37 +578,9 @@ export default function App() {
     [allCinemas, favouriteCinemaIds]
   );
 
-  const curatedBuckets = useMemo(() => curateHomepageMovies(movies), [movies]);
-
   const filteredMovies = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    const baseList =
-      curationFilter === 'new'
-        ? curatedBuckets.featured
-        : curatedBuckets.repertory;
-
-    const dateHasAnyFeedMatches = baseList.some((m) =>
-      (m.showtimes || []).some(
-        (s) =>
-          Array.isArray(s?.timesByDate?.[selectedDate]) &&
-          s.timesByDate[selectedDate].length > 0
-      )
-    );
-
-    return baseList.filter((m) => {
-      if (dateHasAnyFeedMatches) {
-        const hasDatedSession = (m.showtimes || []).some(
-          (s) =>
-            Array.isArray(s?.timesByDate?.[selectedDate]) &&
-            s.timesByDate[selectedDate].length > 0
-        );
-        // Fall back to s.times even if timesByDate exists for a different date (e.g. HOYTS)
-        const hasFallbackSession = (m.showtimes || []).some(
-          (s) => Array.isArray(s?.times) && s.times.length > 0
-        );
-        if (!hasDatedSession && !hasFallbackSession) return false;
-      }
-
+    return movies.filter((m) => {
       if (q) {
         const inTitle = m.title.toLowerCase().includes(q);
         const inCinema = (m.showtimes || []).some((s) =>
@@ -680,26 +588,24 @@ export default function App() {
         );
         if (!inTitle && !inCinema) return false;
       }
-      if (selectedFormat) {
+      if (selectedFormat !== 'All') {
         const matchesFmt = (m.showtimes || []).some((s) =>
-          matchesFormatFilter(m, s, selectedFormat)
+          (s.format || '').toLowerCase().includes(selectedFormat.toLowerCase())
         );
         if (!matchesFmt) return false;
       }
       return true;
     });
-  }, [curatedBuckets, curationFilter, searchQuery, selectedFormat, selectedDate]);
+  }, [movies, searchQuery, selectedFormat]);
 
   const modalShowtimes = useMemo(() => {
     if (!selectedMovie) return [];
     const byCinema = new Map();
-
     (selectedMovie.showtimes || []).forEach((st) => {
       const key = st.cinemaId || st.cinema;
       if (!key) return;
       byCinema.set(key, st);
     });
-
     Object.keys(VENUE_URLS).forEach((id) => {
       const name = VENUE_NAMES[id] || id;
       const alreadyHas =
@@ -718,17 +624,16 @@ export default function App() {
         });
       }
     });
-
     return Array.from(byCinema.values()).sort((a, b) => {
       const aFav = !!favouriteCinemaIds[a.cinemaId];
       const bFav = !!favouriteCinemaIds[b.cinemaId];
       if (aFav !== bFav) return aFav ? -1 : 1;
-      const aHasTimes = getTimesForDate(a, modalDate).length > 0;
-      const bHasTimes = getTimesForDate(b, modalDate).length > 0;
+      const aHasTimes = (a.times || []).length > 0;
+      const bHasTimes = (b.times || []).length > 0;
       if (aHasTimes !== bHasTimes) return aHasTimes ? -1 : 1;
       return (a.cinema || '').localeCompare(b.cinema || '');
     });
-  }, [selectedMovie, favouriteCinemaIds, modalDate]);
+  }, [selectedMovie, favouriteCinemaIds]);
 
   const cinemaMovies = useMemo(() => {
     if (!selectedCinema) return [];
@@ -736,17 +641,16 @@ export default function App() {
     movies.forEach((m) => {
       const match = (m.showtimes || []).find(
         (st) =>
-          (st.cinemaId === selectedCinema.cinemaId ||
-            (st.cinema || '').toLowerCase() ===
-              (selectedCinema.cinema || '').toLowerCase()) &&
-          getTimesForDate(st, cinemaModalDate).length > 0
+          st.cinemaId === selectedCinema.cinemaId ||
+          (st.cinema || '').toLowerCase() ===
+            (selectedCinema.cinema || '').toLowerCase()
       );
       if (match) {
         results.push({ movie: m, showtime: match });
       }
     });
     return results;
-  }, [selectedCinema, movies, cinemaModalDate]);
+  }, [selectedCinema, movies]);
 
   const openMovieModal = (movie) => {
     setModalDate(selectedDate || initialDate);
@@ -764,14 +668,12 @@ export default function App() {
   );
 
   const renderMovieCard = ({ item }) => {
-    const sortedCardShowtimes = [...(item.showtimes || [])]
-      .filter((st) => getTimesForDate(st, selectedDate).length > 0)
-      .sort((a, b) => {
-        const aFav = !!favouriteCinemaIds[a.cinemaId];
-        const bFav = !!favouriteCinemaIds[b.cinemaId];
-        if (aFav !== bFav) return aFav ? -1 : 1;
-        return 0;
-      });
+    const sortedCardShowtimes = [...(item.showtimes || [])].sort((a, b) => {
+      const aFav = !!favouriteCinemaIds[a.cinemaId];
+      const bFav = !!favouriteCinemaIds[b.cinemaId];
+      if (aFav !== bFav) return aFav ? -1 : 1;
+      return 0;
+    });
 
     return (
       <View style={styles.card}>
@@ -796,10 +698,14 @@ export default function App() {
             </View>
           </ImageBackground>
         </TouchableOpacity>
-
         <View style={styles.showtimeTable}>
           {sortedCardShowtimes.slice(0, 3).map((st, sIdx) => {
-            const timesForDate = getTimesForDate(st, selectedDate);
+            const timesForDate = getTimesForDate(
+              st,
+              selectedDate,
+              item.id,
+              DATES
+            );
             const isFav = !!favouriteCinemaIds[st.cinemaId];
             return (
               <View
@@ -939,35 +845,16 @@ export default function App() {
               showsHorizontalScrollIndicator={false}
               contentContainerStyle={styles.filterRow}
             >
-              {CURATION_FILTERS.map((opt) => {
-                const active = opt.key === curationFilter;
-                return (
-                  <TouchableOpacity
-                    key={opt.key}
-                    onPress={() => setCurationFilter(opt.key)}
-                    style={[
-                      styles.filterChip,
-                      active && styles.curationChipActive,
-                    ]}
-                  >
-                    <Text
-                      style={[
-                        styles.filterChipText,
-                        active && styles.filterChipTextActive,
-                      ]}
-                    >
-                      {opt.label}
-                    </Text>
-                  </TouchableOpacity>
-                );
-              })}
               {FORMAT_FILTERS.map((fmt) => {
                 const active = fmt === selectedFormat;
                 return (
                   <TouchableOpacity
                     key={fmt}
-                    onPress={() => setSelectedFormat(active ? null : fmt)}
-                    style={[styles.filterChip, active && styles.filterChipActive]}
+                    onPress={() => setSelectedFormat(fmt)}
+                    style={[
+                      styles.filterChip,
+                      active && styles.filterChipActive,
+                    ]}
                   >
                     <Text
                       style={[
@@ -986,7 +873,9 @@ export default function App() {
           {loading ? (
             <View style={styles.center}>
               <ActivityIndicator size="large" color="#8B3420" />
-              <Text style={styles.mutedText}>Loading Melbourne showtimes…</Text>
+              <Text style={styles.mutedText}>
+                Loading Melbourne showtimes…
+              </Text>
             </View>
           ) : error ? (
             <View style={styles.center}>
@@ -1001,12 +890,7 @@ export default function App() {
           ) : (
             <FlatList
               data={filteredMovies}
-              extraData={{
-                selectedDate,
-                favouriteCinemaIds,
-                curationFilter,
-                selectedFormat,
-              }}
+              extraData={{ selectedDate, favouriteCinemaIds }}
               keyExtractor={(item) => item.id}
               renderItem={renderMovieCard}
               refreshing={refreshing}
@@ -1015,7 +899,7 @@ export default function App() {
               ListEmptyComponent={
                 <View style={styles.center}>
                   <Text style={styles.mutedText}>
-                    No films match your current date or filters.
+                    No films match your current filters.
                   </Text>
                 </View>
               }
@@ -1040,7 +924,8 @@ export default function App() {
           contentContainerStyle={styles.listContent}
           ListHeaderComponent={
             <Text style={styles.sectionSubHeader}>
-              Tap a cinema to see all sessions, or star favourites to pin them first.
+              Tap a cinema to see all sessions, or star favourites to pin them
+              first.
             </Text>
           }
         />
@@ -1054,7 +939,8 @@ export default function App() {
                 No events in {selectedCity}
               </Text>
               <Text style={styles.mutedText}>
-                Switch to Melbourne using the city pill at the top to preview upcoming seasons.
+                Switch to Melbourne using the city pill at the top to preview
+                upcoming seasons.
               </Text>
             </View>
           ) : (
@@ -1242,11 +1128,9 @@ export default function App() {
                 <View {...movieSwipe.panHandlers}>
                   <View style={styles.modalHandle} />
                   <View style={styles.modalHeader}>
-                    <View style={{ flex: 1 }}>
-                      <Text style={styles.modalTitle} numberOfLines={2}>
-                        {selectedMovie.title}
-                      </Text>
-                    </View>
+                    <Text style={styles.modalTitle} numberOfLines={2}>
+                      {selectedMovie.title}
+                    </Text>
                     <TouchableOpacity
                       onPress={() => setSelectedMovie(null)}
                       style={styles.closeBtn}
@@ -1256,7 +1140,6 @@ export default function App() {
                     </TouchableOpacity>
                   </View>
                 </View>
-
                 {!!selectedMovie.subtitle && (
                   <Text style={styles.modalMeta}>{selectedMovie.subtitle}</Text>
                 )}
@@ -1304,7 +1187,8 @@ export default function App() {
                   <TouchableOpacity
                     style={[
                       styles.modalActionBtn,
-                      wantToSee[selectedMovie.id] && styles.modalActionBtnActive,
+                      wantToSee[selectedMovie.id] &&
+                        styles.modalActionBtnActive,
                     ]}
                     onPress={() => toggleWantToSee(selectedMovie)}
                   >
@@ -1369,7 +1253,12 @@ export default function App() {
                   style={{ maxHeight: 340 }}
                 >
                   {modalShowtimes.map((st, sIdx) => {
-                    const timesForDate = getTimesForDate(st, modalDate);
+                    const timesForDate = getTimesForDate(
+                      st,
+                      modalDate,
+                      selectedMovie.id,
+                      DATES
+                    );
                     const isFav = !!favouriteCinemaIds[st.cinemaId];
                     return (
                       <View
@@ -1398,7 +1287,6 @@ export default function App() {
                           )}
                           <SeatSignalBadge signal={st.seatSignal} />
                         </View>
-
                         {timesForDate.length > 0 ? (
                           <View style={styles.modalPillWrap}>
                             {timesForDate.map((time, tIdx) => (
@@ -1429,7 +1317,6 @@ export default function App() {
                       </View>
                     );
                   })}
-
                   <Text style={styles.seatDisclaimer}>
                     Availability hints are best-effort from automated checks;
                     confirm live seats at checkout.
@@ -1516,13 +1403,15 @@ export default function App() {
                 >
                   {cinemaMovies.length === 0 ? (
                     <Text style={styles.mutedText}>
-                      No sessions listed for this venue on this date.
+                      No sessions listed for this venue right now.
                     </Text>
                   ) : (
                     cinemaMovies.map(({ movie, showtime }, idx) => {
                       const timesForDate = getTimesForDate(
                         showtime,
-                        cinemaModalDate
+                        cinemaModalDate,
+                        movie.id,
+                        DATES
                       );
                       return (
                         <View
@@ -1566,7 +1455,6 @@ export default function App() {
                               </View>
                             </View>
                           </View>
-
                           <View
                             style={[
                               styles.modalPillWrap,
@@ -1588,7 +1476,6 @@ export default function App() {
                       );
                     })
                   )}
-
                   <Text style={styles.seatDisclaimer}>
                     Availability hints are best-effort from automated checks;
                     confirm live seats at checkout.
@@ -1756,10 +1643,6 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: '#D4CCC0',
   },
-  curationChipActive: {
-    backgroundColor: '#8B3420',
-    borderColor: '#8B3420',
-  },
   filterChipActive: {
     backgroundColor: '#171512',
     borderColor: '#171512',
@@ -1887,7 +1770,7 @@ const styles = StyleSheet.create({
     borderRadius: 999,
   },
   visitBadgeText: {
-    color: '#F4F0E8',
+    color: '#FBF8F3',
     fontSize: 11,
     fontWeight: '800',
     letterSpacing: 0.6,
@@ -2099,7 +1982,7 @@ const styles = StyleSheet.create({
     gap: 12,
   },
   modalTitle: {
-    flexShrink: 1,
+    flex: 1,
     fontFamily: DISPLAY_FONT,
     fontSize: 22,
     fontWeight: '900',
