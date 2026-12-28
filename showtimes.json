@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:19:32.534094Z",
+  "updatedAt": "2026-12-28T00:05:07.388569Z",
   "cities": {
     "Melbourne": [
       {
@@ -904,9 +904,6 @@
             "label": "CBD",
             "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
             "times": [
-              "09:30",
-              "09:45",
-              "10:00",
               "10:45",
               "11:30",
               "12:15",
@@ -929,9 +926,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "09:30",
-                "09:45",
-                "10:00",
                 "10:45",
                 "11:30",
                 "12:15",
@@ -960,15 +954,14 @@
             "label": "CBD",
             "url": "https://www.palacecinemas.com.au/cinemas/the-kino-melbourne",
             "times": [
-              "10:00",
               "12:45",
               "16:00",
               "19:15",
+              "10:00",
               "20:30"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "12:45",
                 "16:00",
                 "19:15"
@@ -1000,7 +993,6 @@
             "label": "Elsternwick",
             "url": "https://www.classiccinemas.com.au/",
             "times": [
-              "10:10",
               "12:50",
               "16:00",
               "17:40",
@@ -1008,8 +1000,7 @@
               "21:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:10",
+              "2026-12-28": [
                 "12:50",
                 "16:00",
                 "17:40",
@@ -1074,15 +1065,13 @@
             "label": "Hawthorn",
             "url": "https://www.lidocinemas.com.au/",
             "times": [
-              "10:10",
               "13:00",
               "16:10",
               "19:20",
               "21:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:10",
+              "2026-12-28": [
                 "13:00",
                 "16:10",
                 "19:20",
@@ -1096,13 +1085,13 @@
             "label": "Balwyn",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
             "times": [
-              "10:15",
               "12:40",
               "14:50",
               "16:10",
               "19:30",
               "10:30",
               "20:30",
+              "10:15",
               "13:10",
               "19:20",
               "20:20",
@@ -1110,12 +1099,10 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:15",
                 "12:40",
                 "14:50",
                 "16:10",
                 "19:30",
-                "10:30",
                 "20:20"
               ],
               "2026-12-29": [
@@ -1151,15 +1138,13 @@
             "label": "Belgrave",
             "url": "https://www.cameocinemas.com.au/",
             "times": [
-              "10:00",
               "13:10",
               "16:20",
               "19:30",
               "20:50"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:00",
+              "2026-12-28": [
                 "13:10",
                 "16:20",
                 "19:30",
@@ -1173,11 +1158,11 @@
             "label": "Northcote",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
             "times": [
-              "10:30",
               "13:30",
               "16:30",
               "19:30",
               "20:30",
+              "10:30",
               "20:45",
               "12:00",
               "15:00",
@@ -1185,7 +1170,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:30",
                 "13:30",
                 "16:30",
                 "19:30",
@@ -1217,9 +1201,6 @@
             "label": "Maribyrnong",
             "url": "https://www.hoyts.com.au/cinemas/highpoint",
             "times": [
-              "08:30",
-              "09:15",
-              "10:00",
               "10:45",
               "11:45",
               "12:00",
@@ -1242,9 +1223,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "08:30",
-                "09:15",
-                "10:00",
                 "10:45",
                 "11:45",
                 "12:00",
@@ -1273,9 +1251,6 @@
             "label": "Chadstone",
             "url": "https://www.hoyts.com.au/cinemas/chadstone",
             "times": [
-              "08:10",
-              "09:45",
-              "10:20",
               "10:50",
               "11:20",
               "11:30",
@@ -1299,9 +1274,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "08:10",
-                "09:45",
-                "10:20",
                 "10:50",
                 "11:20",
                 "11:30",
@@ -1331,9 +1303,6 @@
             "label": "Ringwood",
             "url": "https://www.hoyts.com.au/cinemas/eastland",
             "times": [
-              "08:45",
-              "09:15",
-              "10:00",
               "11:30",
               "12:00",
               "13:00",
@@ -1354,9 +1323,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "08:45",
-                "09:15",
-                "10:00",
                 "11:30",
                 "12:00",
                 "13:00",
@@ -1393,8 +1359,6 @@
             "label": "CBD",
             "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
             "times": [
-              "09:40",
-              "10:30",
               "12:45",
               "15:00",
               "15:40",
@@ -1410,8 +1374,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "09:40",
-                "10:30",
                 "12:45",
                 "15:00",
                 "15:40",
@@ -1433,15 +1395,13 @@
             "label": "Elsternwick",
             "url": "https://www.classiccinemas.com.au/",
             "times": [
-              "10:15",
               "12:45",
               "15:30",
               "18:10",
               "20:50"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:15",
+              "2026-12-28": [
                 "12:45",
                 "15:30",
                 "18:10",
@@ -1455,11 +1415,11 @@
             "label": "South Yarra",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
             "times": [
-              "10:00",
               "13:30",
               "15:45",
               "18:20",
               "21:00",
+              "10:00",
               "13:15",
               "15:10",
               "17:50",
@@ -1467,7 +1427,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "13:30",
                 "15:45",
                 "18:20",
@@ -1501,15 +1460,13 @@
             "label": "Hawthorn",
             "url": "https://www.lidocinemas.com.au/",
             "times": [
-              "10:20",
               "12:50",
               "15:30",
               "18:10",
               "20:50"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:20",
+              "2026-12-28": [
                 "12:50",
                 "15:30",
                 "18:10",
@@ -1523,11 +1480,11 @@
             "label": "Balwyn",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
             "times": [
-              "10:30",
               "13:10",
               "15:30",
               "18:10",
               "20:45",
+              "10:30",
               "13:00",
               "15:45",
               "18:00",
@@ -1535,7 +1492,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:30",
                 "13:10",
                 "15:30",
                 "18:10",
@@ -1570,15 +1526,13 @@
             "label": "Belgrave",
             "url": "https://www.cameocinemas.com.au/",
             "times": [
-              "10:10",
               "12:50",
               "15:30",
               "18:10",
               "21:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:10",
+              "2026-12-28": [
                 "12:50",
                 "15:30",
                 "18:10",
@@ -1592,15 +1546,14 @@
             "label": "Northcote",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
             "times": [
-              "10:00",
               "15:20",
               "17:45",
+              "10:00",
               "20:45",
               "12:40"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "15:20",
                 "17:45"
               ],
@@ -1628,9 +1581,6 @@
             "label": "Maribyrnong",
             "url": "https://www.hoyts.com.au/cinemas/highpoint",
             "times": [
-              "09:30",
-              "09:50",
-              "10:20",
               "11:30",
               "12:15",
               "12:30",
@@ -1644,9 +1594,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "09:30",
-                "09:50",
-                "10:20",
                 "11:30",
                 "12:15",
                 "12:30",
@@ -1666,9 +1613,6 @@
             "label": "Chadstone",
             "url": "https://www.hoyts.com.au/cinemas/chadstone",
             "times": [
-              "08:45",
-              "09:15",
-              "10:00",
               "11:15",
               "11:50",
               "12:15",
@@ -1690,9 +1634,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "08:45",
-                "09:15",
-                "10:00",
                 "11:15",
                 "11:50",
                 "12:15",
@@ -1720,9 +1661,6 @@
             "label": "Ringwood",
             "url": "https://www.hoyts.com.au/cinemas/eastland",
             "times": [
-              "08:30",
-              "09:45",
-              "10:15",
               "11:15",
               "12:30",
               "13:15",
@@ -1737,9 +1675,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "08:30",
-                "09:45",
-                "10:15",
                 "11:15",
                 "12:30",
                 "13:15",
@@ -1770,7 +1705,6 @@
             "label": "CBD",
             "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
             "times": [
-              "08:30",
               "11:45",
               "12:15",
               "12:30",
@@ -1782,7 +1716,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "08:30",
                 "11:45",
                 "12:15",
                 "12:30",
@@ -1800,18 +1733,17 @@
             "label": "CBD",
             "url": "https://www.palacecinemas.com.au/cinemas/the-kino-melbourne",
             "times": [
-              "10:00",
               "12:50",
               "15:50",
               "19:00",
               "20:30",
+              "10:00",
               "12:40",
               "16:00",
               "19:10"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "12:50",
                 "15:50",
                 "19:00",
@@ -1855,7 +1787,7 @@
               "21:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "11:40",
                 "13:15",
                 "14:50",
@@ -1872,13 +1804,13 @@
             "label": "South Yarra",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
             "times": [
-              "10:10",
               "12:10",
               "14:30",
               "16:15",
               "17:50",
               "20:00",
               "20:45",
+              "10:10",
               "09:50",
               "12:20",
               "16:00",
@@ -1887,7 +1819,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:10",
                 "12:10",
                 "14:30",
                 "16:15",
@@ -1936,7 +1867,7 @@
               "21:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "11:40",
                 "13:15",
                 "16:20",
@@ -2035,14 +1966,12 @@
             "label": "Belgrave",
             "url": "https://www.cameocinemas.com.au/",
             "times": [
-              "10:10",
               "13:20",
               "16:30",
               "19:40"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:10",
+              "2026-12-28": [
                 "13:20",
                 "16:30",
                 "19:40"
@@ -2100,8 +2029,6 @@
             "label": "Maribyrnong",
             "url": "https://www.hoyts.com.au/cinemas/highpoint",
             "times": [
-              "08:45",
-              "10:00",
               "11:15",
               "12:00",
               "13:15",
@@ -2113,8 +2040,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "08:45",
-                "10:00",
                 "11:15",
                 "12:00",
                 "13:15",
@@ -2132,7 +2057,6 @@
             "label": "Chadstone",
             "url": "https://www.hoyts.com.au/cinemas/chadstone",
             "times": [
-              "08:45",
               "12:00",
               "13:00",
               "15:15",
@@ -2145,7 +2069,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "08:45",
                 "12:00",
                 "13:00",
                 "15:15",
@@ -2164,8 +2087,6 @@
             "label": "Ringwood",
             "url": "https://www.hoyts.com.au/cinemas/eastland",
             "times": [
-              "08:45",
-              "10:30",
               "12:00",
               "14:45",
               "15:15",
@@ -2175,8 +2096,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "08:45",
-                "10:30",
                 "12:00",
                 "14:45",
                 "15:15",
@@ -2202,13 +2121,11 @@
             "label": "CBD",
             "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
             "times": [
-              "10:00",
               "13:30",
               "15:30"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "13:30",
                 "15:30"
               ]
@@ -2220,13 +2137,11 @@
             "label": "Elsternwick",
             "url": "https://www.classiccinemas.com.au/",
             "times": [
-              "10:10",
               "12:20",
               "14:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:10",
+              "2026-12-28": [
                 "12:20",
                 "14:30"
               ]
@@ -2238,13 +2153,11 @@
             "label": "Hawthorn",
             "url": "https://www.lidocinemas.com.au/",
             "times": [
-              "10:00",
               "12:10",
               "14:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:00",
+              "2026-12-28": [
                 "12:10",
                 "14:20"
               ]
@@ -2256,17 +2169,16 @@
             "label": "Balwyn",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
             "times": [
-              "10:30",
               "12:40",
               "15:50",
               "18:00",
+              "10:30",
               "11:00",
               "12:15",
               "13:30"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:30",
                 "12:40",
                 "15:50",
                 "18:00"
@@ -2297,14 +2209,12 @@
             "label": "Belgrave",
             "url": "https://www.cameocinemas.com.au/",
             "times": [
-              "10:20",
               "12:40",
               "14:20",
               "21:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:20",
+              "2026-12-28": [
                 "12:40",
                 "14:20",
                 "21:00"
@@ -2317,13 +2227,12 @@
             "label": "Northcote",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
             "times": [
-              "10:00",
               "12:50",
+              "10:00",
               "13:00"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "12:50"
               ],
               "2026-12-29": [
@@ -2346,14 +2255,12 @@
             "label": "Maribyrnong",
             "url": "https://www.hoyts.com.au/cinemas/highpoint",
             "times": [
-              "09:00",
               "11:30",
               "13:15",
               "15:30"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "09:00",
                 "11:30",
                 "13:15",
                 "15:30"
@@ -2366,16 +2273,12 @@
             "label": "Chadstone",
             "url": "https://www.hoyts.com.au/cinemas/chadstone",
             "times": [
-              "09:00",
-              "09:30",
               "11:30",
               "13:50",
               "16:00"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "09:00",
-                "09:30",
                 "11:30",
                 "13:50",
                 "16:00"
@@ -2388,109 +2291,15 @@
             "label": "Ringwood",
             "url": "https://www.hoyts.com.au/cinemas/eastland",
             "times": [
-              "09:15",
               "11:45",
               "13:00",
               "15:30"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "09:15",
                 "11:45",
                 "13:00",
                 "15:30"
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "id": "disney-s-hexed",
-        "title": "Disney's Hexed",
-        "subtitle": "",
-        "overview": "",
-        "city": "Melbourne",
-        "poster": "",
-        "showtimes": [
-          {
-            "cinemaId": "mel-hoyts-mc",
-            "cinema": "HOYTS Melbourne Central",
-            "label": "CBD",
-            "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
-            "times": [
-              "09:00"
-            ],
-            "timesByDate": {
-              "2026-12-28": [
-                "09:00"
-              ]
-            }
-          },
-          {
-            "cinemaId": "mel-balwyn",
-            "cinema": "Palace Balwyn",
-            "label": "Balwyn",
-            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
-            "times": [
-              "10:15"
-            ],
-            "timesByDate": {
-              "2026-12-28": [
-                "10:15"
-              ],
-              "2026-12-29": [
-                "10:15"
-              ],
-              "2026-12-30": [
-                "10:15"
-              ]
-            }
-          },
-          {
-            "cinemaId": "mel-hoyts-highpoint",
-            "cinema": "HOYTS Highpoint",
-            "label": "Maribyrnong",
-            "url": "https://www.hoyts.com.au/cinemas/highpoint",
-            "times": [
-              "09:30",
-              "15:20",
-              "18:00"
-            ],
-            "timesByDate": {
-              "2026-12-28": [
-                "09:30",
-                "15:20",
-                "18:00"
-              ]
-            }
-          },
-          {
-            "cinemaId": "mel-hoyts-chadstone",
-            "cinema": "HOYTS Chadstone",
-            "label": "Chadstone",
-            "url": "https://www.hoyts.com.au/cinemas/chadstone",
-            "times": [
-              "09:00"
-            ],
-            "timesByDate": {
-              "2026-12-28": [
-                "09:00"
-              ]
-            }
-          },
-          {
-            "cinemaId": "mel-hoyts-ringwood",
-            "cinema": "HOYTS Eastland",
-            "label": "Ringwood",
-            "url": "https://www.hoyts.com.au/cinemas/eastland",
-            "times": [
-              "10:30",
-              "12:40"
-            ],
-            "timesByDate": {
-              "2026-12-28": [
-                "10:30",
-                "12:40"
               ]
             }
           }
@@ -2549,18 +2358,42 @@
             }
           },
           {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/you-can-see-everything",
+            "times": [
+              "12:30",
+              "14:00",
+              "15:45",
+              "17:15",
+              "19:00",
+              "20:30",
+              "10:45"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "12:30",
+                "14:00",
+                "15:45",
+                "17:15",
+                "19:00",
+                "20:30",
+                "10:45"
+              ]
+            }
+          },
+          {
             "cinemaId": "mel-classic",
             "cinema": "Classic Cinemas",
             "label": "Elsternwick",
             "url": "https://www.classiccinemas.com.au/",
             "times": [
-              "10:40",
               "14:50",
               "18:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:40",
+              "2026-12-28": [
                 "14:50",
                 "18:00"
               ]
@@ -2605,7 +2438,7 @@
               "17:50"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "14:50",
                 "17:50"
               ]
@@ -2649,7 +2482,7 @@
               "17:45"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "17:45"
               ]
             }
@@ -2711,18 +2544,17 @@
             "label": "CBD",
             "url": "https://www.palacecinemas.com.au/cinemas/the-kino-melbourne",
             "times": [
-              "10:00",
               "13:00",
               "15:20",
               "18:10",
               "20:20",
+              "10:00",
               "09:50",
               "15:00",
               "18:00"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "13:00",
                 "15:20",
                 "18:10",
@@ -2751,16 +2583,38 @@
             }
           },
           {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/minotaur",
+            "times": [
+              "12:50",
+              "15:35",
+              "18:20",
+              "21:05",
+              "10:20"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "12:50",
+                "15:35",
+                "18:20",
+                "21:05",
+                "10:20"
+              ]
+            }
+          },
+          {
             "cinemaId": "mel-como",
             "cinema": "Palace Cinema Como",
             "label": "South Yarra",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
             "times": [
-              "10:30",
               "12:40",
               "15:00",
               "18:00",
               "21:00",
+              "10:30",
               "10:15",
               "13:00",
               "14:45",
@@ -2769,7 +2623,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:30",
                 "12:40",
                 "15:00",
                 "18:00",
@@ -2890,14 +2743,12 @@
             "label": "Belgrave",
             "url": "https://www.cameocinemas.com.au/",
             "times": [
-              "10:00",
               "12:50",
               "18:00",
               "21:15"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:00",
+              "2026-12-28": [
                 "12:50",
                 "18:00",
                 "21:15"
@@ -2910,15 +2761,14 @@
             "label": "Northcote",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
             "times": [
-              "10:00",
               "15:00",
               "18:00",
+              "10:00",
               "10:10",
               "17:50"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "15:00",
                 "18:00"
               ],
@@ -2955,11 +2805,11 @@
             "label": "CBD",
             "url": "https://www.palacecinemas.com.au/cinemas/the-kino-melbourne",
             "times": [
-              "10:15",
               "13:00",
               "15:50",
               "18:15",
               "20:30",
+              "10:15",
               "21:00",
               "12:40",
               "15:40",
@@ -2967,7 +2817,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:15",
                 "13:00",
                 "15:50",
                 "18:15",
@@ -3002,15 +2851,13 @@
             "label": "Elsternwick",
             "url": "https://www.classiccinemas.com.au/",
             "times": [
-              "10:40",
               "13:00",
               "16:40",
               "19:00",
               "21:10"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:40",
+              "2026-12-28": [
                 "13:00",
                 "16:40",
                 "19:00",
@@ -3024,13 +2871,13 @@
             "label": "South Yarra",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
             "times": [
-              "10:00",
               "12:30",
               "14:20",
               "15:20",
               "17:30",
               "18:30",
               "21:00",
+              "10:00",
               "12:15",
               "15:30",
               "18:00",
@@ -3038,7 +2885,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "12:30",
                 "14:20",
                 "15:20",
@@ -3078,15 +2924,13 @@
             "label": "Hawthorn",
             "url": "https://www.lidocinemas.com.au/",
             "times": [
-              "10:30",
               "13:00",
               "16:30",
               "18:50",
               "21:15"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:30",
+              "2026-12-28": [
                 "13:00",
                 "16:30",
                 "18:50",
@@ -3100,11 +2944,11 @@
             "label": "Balwyn",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
             "times": [
-              "10:45",
               "13:40",
               "16:00",
               "18:20",
               "20:30",
+              "10:45",
               "19:30",
               "10:50",
               "13:20",
@@ -3112,7 +2956,6 @@
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:45",
                 "13:40",
                 "16:00",
                 "18:20",
@@ -3195,15 +3038,13 @@
             "label": "Belgrave",
             "url": "https://www.cameocinemas.com.au/",
             "times": [
-              "10:30",
               "12:50",
               "16:40",
               "19:00",
               "21:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
-                "10:30",
+              "2026-12-28": [
                 "12:50",
                 "16:40",
                 "19:00",
@@ -3217,16 +3058,15 @@
             "label": "Northcote",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
             "times": [
-              "10:00",
               "16:00",
               "18:15",
               "20:45",
+              "10:00",
               "10:30",
               "16:30"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "16:00",
                 "18:15",
                 "20:45"
@@ -3283,6 +3123,22 @@
               "2026-12-31": [
                 "13:45",
                 "18:15"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/look-back",
+            "times": [
+              "16:35",
+              "10:15"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "16:35",
+                "10:15"
               ]
             }
           },
@@ -3462,12 +3318,11 @@
             "label": "CBD",
             "url": "https://www.palacecinemas.com.au/cinemas/the-kino-melbourne",
             "times": [
-              "10:10",
-              "16:10"
+              "16:10",
+              "10:10"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:10",
                 "16:10"
               ],
               "2026-12-29": [
@@ -3491,7 +3346,7 @@
               "21:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "21:30"
               ]
             }
@@ -3505,7 +3360,7 @@
               "21:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "21:30"
               ]
             }
@@ -3570,13 +3425,12 @@
             "label": "CBD",
             "url": "https://www.palacecinemas.com.au/cinemas/the-kino-melbourne",
             "times": [
-              "10:30",
               "15:00",
-              "18:15"
+              "18:15",
+              "10:30"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:30",
                 "15:00",
                 "18:15"
               ],
@@ -3608,7 +3462,7 @@
               "21:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "11:00",
                 "14:20",
                 "18:10",
@@ -3657,7 +3511,7 @@
               "18:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:10",
                 "14:45",
                 "18:00"
@@ -3700,7 +3554,7 @@
               "18:10"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "11:00",
                 "14:50",
                 "18:10"
@@ -3740,20 +3594,6 @@
               "2026-12-28": [
                 "16:35",
                 "20:00"
-              ]
-            }
-          },
-          {
-            "cinemaId": "mel-hoyts-chadstone",
-            "cinema": "HOYTS Chadstone",
-            "label": "Chadstone",
-            "url": "https://www.hoyts.com.au/cinemas/chadstone",
-            "times": [
-              "08:50"
-            ],
-            "timesByDate": {
-              "2026-12-28": [
-                "08:50"
               ]
             }
           }
@@ -3806,7 +3646,7 @@
               "14:10"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "14:10"
               ]
             }
@@ -3817,13 +3657,12 @@
             "label": "South Yarra",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
             "times": [
-              "10:00",
               "17:50",
+              "10:00",
               "10:10"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:00",
                 "17:50"
               ],
               "2026-12-29": [
@@ -3837,20 +3676,6 @@
               "2026-12-31": [
                 "10:10",
                 "17:50"
-              ]
-            }
-          },
-          {
-            "cinemaId": "mel-lido",
-            "cinema": "Lido Cinemas",
-            "label": "Hawthorn",
-            "url": "https://www.lidocinemas.com.au/",
-            "times": [
-              "10:10"
-            ],
-            "timesByDate": {
-              "2026-12-27": [
-                "10:10"
               ]
             }
           },
@@ -3949,6 +3774,28 @@
             }
           },
           {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/wild-horse-nine",
+            "times": [
+              "12:15",
+              "14:30",
+              "16:45",
+              "19:05",
+              "21:20"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "12:15",
+                "14:30",
+                "16:45",
+                "19:05",
+                "21:20"
+              ]
+            }
+          },
+          {
             "cinemaId": "mel-classic",
             "cinema": "Classic Cinemas",
             "label": "Elsternwick",
@@ -3960,7 +3807,7 @@
               "21:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:20",
                 "15:25",
                 "18:40",
@@ -4006,7 +3853,7 @@
               "21:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:20",
                 "21:20"
               ]
@@ -4075,7 +3922,7 @@
               "21:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "15:10",
                 "21:30"
               ]
@@ -4100,9 +3947,6 @@
               "10:20"
             ],
             "timesByDate": {
-              "2026-12-28": [
-                "10:20"
-              ],
               "2026-12-29": [
                 "10:20"
               ],
@@ -4111,6 +3955,24 @@
               ],
               "2026-12-31": [
                 "10:20"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/wicker",
+            "times": [
+              "15:00",
+              "18:55",
+              "10:30"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "15:00",
+                "18:55",
+                "10:30"
               ]
             }
           },
@@ -4167,7 +4029,7 @@
               "15:40"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "15:40"
               ]
             }
@@ -4192,6 +4054,20 @@
             ],
             "timesByDate": {
               "2027-02-07": [
+                "14:00"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/all-of-a-sudden",
+            "times": [
+              "14:00"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
                 "14:00"
               ]
             }
@@ -4277,6 +4153,22 @@
             }
           },
           {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/artificial",
+            "times": [
+              "18:30",
+              "18:45"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "18:30",
+                "18:45"
+              ]
+            }
+          },
+          {
             "cinemaId": "mel-como",
             "cinema": "Palace Cinema Como",
             "label": "South Yarra",
@@ -4353,6 +4245,20 @@
             }
           },
           {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/club-kid",
+            "times": [
+              "19:00"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "19:00"
+              ]
+            }
+          },
+          {
             "cinemaId": "mel-como",
             "cinema": "Palace Cinema Como",
             "label": "South Yarra",
@@ -4422,6 +4328,20 @@
             "timesByDate": {
               "2026-12-31": [
                 "16:00"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/elsinore",
+            "times": [
+              "19:00"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "19:00"
               ]
             }
           },
@@ -4509,6 +4429,20 @@
             "timesByDate": {
               "2027-01-24": [
                 "14:00"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/fjord",
+            "times": [
+              "18:40"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "18:40"
               ]
             }
           },
@@ -4681,6 +4615,20 @@
             }
           },
           {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/paper-tiger",
+            "times": [
+              "13:45"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "13:45"
+              ]
+            }
+          },
+          {
             "cinemaId": "mel-como",
             "cinema": "Palace Cinema Como",
             "label": "South Yarra",
@@ -4795,23 +4743,735 @@
         ]
       },
       {
-        "id": "phantom-thread-4k-digital-buy-tickets-session-info",
-        "title": "Phantom Thread 4K Digital BUY TICKETS SESSION INFO",
+        "id": "akira",
+        "title": "Akira",
         "subtitle": "",
         "overview": "",
         "city": "Melbourne",
         "poster": "",
         "showtimes": [
           {
-            "cinemaId": "mel-astor",
-            "cinema": "The Astor Theatre",
-            "label": "St Kilda",
-            "url": "https://www.astortheatre.net.au/",
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/akira",
             "times": [
+              "15:40"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "15:40"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "amelie",
+        "title": "Amelie",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/amelie",
+            "times": [
+              "19:00"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "19:00"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "angels-egg",
+        "title": "Angels Egg",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/angels-egg",
+            "times": [
+              "10:15"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "10:15"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "bad-apples",
+        "title": "Bad Apples",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/bad-apples",
+            "times": [
+              "16:45",
+              "20:45"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "16:45",
+                "20:45"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-balwyn",
+            "cinema": "Palace Balwyn",
+            "label": "Balwyn",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+            "times": [
+              "11:00"
+            ],
+            "timesByDate": {
+              "2026-12-28": [
+                "11:00"
+              ],
+              "2026-12-29": [
+                "11:00"
+              ],
+              "2026-12-30": [
+                "11:00"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "behemoth",
+        "title": "Behemoth",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/behemoth",
+            "times": [
+              "11:45",
+              "16:00",
+              "20:20"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "11:45",
+                "16:00",
+                "20:20"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "big-girls-dont-cry",
+        "title": "Big Girls Dont Cry",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/big-girls-dont-cry",
+            "times": [
+              "14:40",
+              "18:45"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "14:40",
+                "18:45"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "blue-heron",
+        "title": "Blue Heron",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/blue-heron",
+            "times": [
+              "10:20"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "10:20"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "chungking-express",
+        "title": "Chungking Express",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/chungking-express",
+            "times": [
+              "20:30",
+              "14:15"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "20:30",
+                "14:15"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "coward",
+        "title": "Coward",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/coward",
+            "times": [
+              "18:50"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "18:50"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "coyote-vs-acme",
+        "title": "Coyote Vs Acme",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/coyote-vs-acme",
+            "times": [
+              "10:25"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "10:25"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "debut-the",
+        "title": "Debut The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/debut-the",
+            "times": [
+              "12:45",
+              "14:50",
+              "16:55",
+              "18:10",
+              "19:10",
+              "20:15",
+              "21:15",
+              "10:35"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "12:45",
+                "14:50",
+                "16:55",
+                "18:10",
+                "19:10",
+                "20:15",
+                "21:15",
+                "10:35"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "devils-the",
+        "title": "Devils The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/devils-the",
+            "times": [
+              "15:40",
+              "20:25"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "15:40",
+                "20:25"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "digger",
+        "title": "Digger",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/digger",
+            "times": [
+              "13:10"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "13:10"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "dune-part-three",
+        "title": "Dune Part Three",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/dune-part-three",
+            "times": [
+              "12:10",
+              "13:35",
+              "15:05",
+              "16:30",
+              "18:00",
+              "19:25",
+              "20:55",
+              "10:40"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "12:10",
+                "13:35",
+                "15:05",
+                "16:30",
+                "18:00",
+                "19:25",
+                "20:55",
+                "10:40"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "fanny-and-alexander-theatrical-cut",
+        "title": "Fanny And Alexander Theatrical Cut",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/fanny-and-alexander-theatrical-cut",
+            "times": [
+              "19:00"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "19:00"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatherland",
+        "title": "Fatherland",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/fatherland",
+            "times": [
+              "14:15",
+              "18:30",
+              "10:25"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "14:15",
+                "18:30",
+                "10:25"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-classic",
+            "cinema": "Classic Cinemas",
+            "label": "Elsternwick",
+            "url": "https://www.classiccinemas.com.au/",
+            "times": [
+              "13:00"
+            ],
+            "timesByDate": {
+              "2026-12-28": [
+                "13:00"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "fifth-element-the",
+        "title": "Fifth Element The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/fifth-element-the",
+            "times": [
+              "17:55"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "17:55"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "fox-the",
+        "title": "Fox The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/fox-the",
+            "times": [
+              "13:15",
+              "15:10",
+              "17:00",
+              "18:50",
+              "20:50"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "13:15",
+                "15:10",
+                "17:00",
+                "18:50",
+                "20:50"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "further-mis-adventures-of-cliff-booth-the",
+        "title": "Further Mis Adventures Of Cliff Booth The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/further-mis-adventures-of-cliff-booth-the",
+            "times": [
+              "21:00"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "21:00"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "ha-chan-shake-your-booty",
+        "title": "Ha Chan Shake Your Booty",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/ha-chan-shake-your-booty",
+            "times": [
+              "13:25",
+              "15:50",
+              "18:15",
+              "20:40",
+              "11:00"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "13:25",
+                "15:50",
+                "18:15",
+                "20:40",
+                "11:00"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "history-of-concrete-the",
+        "title": "History Of Concrete The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/history-of-concrete-the",
+            "times": [
+              "12:35",
+              "20:25"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "12:35",
+                "20:25"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "hope",
+        "title": "Hope",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/hope",
+            "times": [
+              "20:25"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "20:25"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "i-love-boosters",
+        "title": "I Love Boosters",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/i-love-boosters",
+            "times": [
+              "12:40"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "12:40"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "i-play-rocky",
+        "title": "I Play Rocky",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/i-play-rocky",
+            "times": [
+              "15:40"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "15:40"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "20:45"
+            ],
+            "timesByDate": {
+              "2027-01-02": [
+                "20:45"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "incomer-the",
+        "title": "Incomer The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/incomer-the",
+            "times": [
+              "11:10"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "11:10"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "invasion-of-the-body-snatchers",
+        "title": "Invasion Of The Body Snatchers",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/invasion-of-the-body-snatchers",
+            "times": [
+              "21:00",
               "18:30"
             ],
             "timesByDate": {
-              "2026-12-31": [
+              "2026-12-27": [
+                "21:00",
                 "18:30"
               ]
             }
@@ -4819,24 +5479,24 @@
         ]
       },
       {
-        "id": "werwulf-buy-tickets-session-info",
-        "title": "Werwulf BUY TICKETS SESSION INFO",
+        "id": "invite-the",
+        "title": "Invite The",
         "subtitle": "",
         "overview": "",
         "city": "Melbourne",
         "poster": "",
         "showtimes": [
           {
-            "cinemaId": "mel-astor",
-            "cinema": "The Astor Theatre",
-            "label": "St Kilda",
-            "url": "https://www.astortheatre.net.au/",
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/invite-the",
             "times": [
-              "15:30"
+              "11:30"
             ],
             "timesByDate": {
-              "2027-01-01": [
-                "15:30"
+              "2026-12-27": [
+                "11:30"
               ]
             }
           }
@@ -4851,6 +5511,24 @@
         "poster": "",
         "showtimes": [
           {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/la-bola-negra",
+            "times": [
+              "13:40",
+              "16:40",
+              "19:40"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "13:40",
+                "16:40",
+                "19:40"
+              ]
+            }
+          },
+          {
             "cinemaId": "mel-classic",
             "cinema": "Classic Cinemas",
             "label": "Elsternwick",
@@ -4860,7 +5538,7 @@
               "18:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "15:00",
                 "18:20"
               ]
@@ -4876,7 +5554,7 @@
               "18:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "15:20",
                 "18:20"
               ]
@@ -4899,6 +5577,220 @@
         ]
       },
       {
+        "id": "mean-girls",
+        "title": "Mean Girls",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/mean-girls",
+            "times": [
+              "16:30"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "16:30"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "midsommar-directors-cut",
+        "title": "Midsommar Directors Cut",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/midsommar-directors-cut",
+            "times": [
+              "20:30"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "20:30"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "obsession",
+        "title": "Obsession",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/obsession",
+            "times": [
+              "21:10"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "21:10"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "20:45"
+            ],
+            "timesByDate": {
+              "2027-01-04": [
+                "20:45"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "odyssey-the",
+        "title": "Odyssey The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/odyssey-the",
+            "times": [
+              "11:25"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "11:25"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "only-living-pickpocket-in-new-york-the",
+        "title": "Only Living Pickpocket In New York The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/only-living-pickpocket-in-new-york-the",
+            "times": [
+              "14:45",
+              "18:35",
+              "10:45"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "14:45",
+                "18:35",
+                "10:45"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "perfect-days",
+        "title": "Perfect Days",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/perfect-days",
+            "times": [
+              "15:40"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "15:40"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "piano-the",
+        "title": "Piano The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/piano-the",
+            "times": [
+              "19:00",
+              "20:30"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "19:00",
+                "20:30"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "possible-love",
+        "title": "Possible Love",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/possible-love",
+            "times": [
+              "10:30",
+              "11:30"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "10:30",
+                "11:30"
+              ]
+            }
+          }
+        ]
+      },
+      {
         "id": "primetime",
         "title": "Primetime",
         "subtitle": "",
@@ -4906,6 +5798,24 @@
         "city": "Melbourne",
         "poster": "",
         "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/primetime",
+            "times": [
+              "11:40",
+              "16:25",
+              "21:10"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "11:40",
+                "16:25",
+                "21:10"
+              ]
+            }
+          },
           {
             "cinemaId": "mel-classic",
             "cinema": "Classic Cinemas",
@@ -4915,7 +5825,7 @@
               "21:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "21:20"
               ]
             }
@@ -4930,9 +5840,253 @@
               "21:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "15:20",
                 "21:20"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pure-genius-the-geoffrey-tozer-story",
+        "title": "Pure Genius The Geoffrey Tozer Story",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/pure-genius-the-geoffrey-tozer-story",
+            "times": [
+              "14:50",
+              "14:10",
+              "12:25"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "14:50",
+                "14:10",
+                "12:25"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "ray-gunn",
+        "title": "Ray Gunn",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/ray-gunn",
+            "times": [
+              "12:40"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "12:40"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "sense-and-sensibility",
+        "title": "Sense And Sensibility",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/sense-and-sensibility",
+            "times": [
+              "10:30"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "10:30"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "shawshank-redemption-the",
+        "title": "Shawshank Redemption The",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/shawshank-redemption-the",
+            "times": [
+              "14:15",
+              "11:00"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "14:15",
+                "11:00"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "werwulf",
+        "title": "Werwulf",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/werwulf",
+            "times": [
+              "11:00",
+              "13:20",
+              "15:40",
+              "18:00",
+              "20:20"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "11:00",
+                "13:20",
+                "15:40",
+                "18:00",
+                "20:20"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-westgarth",
+            "cinema": "Palace Westgarth",
+            "label": "Northcote",
+            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+            "times": [
+              "20:45"
+            ],
+            "timesByDate": {
+              "2027-01-01": [
+                "20:45"
+              ],
+              "2027-01-03": [
+                "20:45"
+              ],
+              "2027-01-08": [
+                "20:45"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "wildwood",
+        "title": "Wildwood",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/wildwood",
+            "times": [
+              "13:50",
+              "18:40",
+              "10:20"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "13:50",
+                "18:40",
+                "10:20"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-lido",
+            "cinema": "Lido Cinemas",
+            "label": "Hawthorn",
+            "url": "https://www.lidocinemas.com.au/",
+            "times": [
+              "18:30"
+            ],
+            "timesByDate": {
+              "2026-12-28": [
+                "18:30"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "yellow-letters",
+        "title": "Yellow Letters",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/yellow-letters",
+            "times": [
+              "10:45"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "10:45"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "yesterday-island",
+        "title": "Yesterday Island",
+        "subtitle": "",
+        "overview": "",
+        "city": "Melbourne",
+        "poster": "",
+        "showtimes": [
+          {
+            "cinemaId": "mel-nova",
+            "cinema": "Cinema Nova",
+            "label": "Carlton",
+            "url": "https://www.cinemanova.com.au/films/yesterday-island",
+            "times": [
+              "17:05"
+            ],
+            "timesByDate": {
+              "2026-12-27": [
+                "17:05"
               ]
             }
           }
@@ -4956,113 +6110,9 @@
               "20:50"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "16:15",
                 "20:50"
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "id": "fatherland",
-        "title": "Fatherland",
-        "subtitle": "",
-        "overview": "",
-        "city": "Melbourne",
-        "poster": "",
-        "showtimes": [
-          {
-            "cinemaId": "mel-classic",
-            "cinema": "Classic Cinemas",
-            "label": "Elsternwick",
-            "url": "https://www.classiccinemas.com.au/",
-            "times": [
-              "10:20",
-              "13:00"
-            ],
-            "timesByDate": {
-              "2026-12-27": [
-                "10:20",
-                "13:00"
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "id": "wildwood",
-        "title": "Wildwood",
-        "subtitle": "",
-        "overview": "",
-        "city": "Melbourne",
-        "poster": "",
-        "showtimes": [
-          {
-            "cinemaId": "mel-classic",
-            "cinema": "Classic Cinemas",
-            "label": "Elsternwick",
-            "url": "https://www.classiccinemas.com.au/",
-            "times": [
-              "10:00"
-            ],
-            "timesByDate": {
-              "2026-12-27": [
-                "10:00"
-              ]
-            }
-          },
-          {
-            "cinemaId": "mel-lido",
-            "cinema": "Lido Cinemas",
-            "label": "Hawthorn",
-            "url": "https://www.lidocinemas.com.au/",
-            "times": [
-              "10:10",
-              "18:30"
-            ],
-            "timesByDate": {
-              "2026-12-27": [
-                "10:10",
-                "18:30"
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "id": "disney-s-hexed",
-        "title": "Disney\u2019s Hexed",
-        "subtitle": "",
-        "overview": "",
-        "city": "Melbourne",
-        "poster": "",
-        "showtimes": [
-          {
-            "cinemaId": "mel-classic",
-            "cinema": "Classic Cinemas",
-            "label": "Elsternwick",
-            "url": "https://www.classiccinemas.com.au/",
-            "times": [
-              "10:30"
-            ],
-            "timesByDate": {
-              "2026-12-27": [
-                "10:30"
-              ]
-            }
-          },
-          {
-            "cinemaId": "mel-lido",
-            "cinema": "Lido Cinemas",
-            "label": "Hawthorn",
-            "url": "https://www.lidocinemas.com.au/",
-            "times": [
-              "10:00"
-            ],
-            "timesByDate": {
-              "2026-12-27": [
-                "10:00"
               ]
             }
           }
@@ -5082,12 +6132,11 @@
             "label": "South Yarra",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
             "times": [
-              "10:10",
-              "13:15"
+              "13:15",
+              "10:10"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:10",
                 "13:15"
               ],
               "2026-12-29": [
@@ -6728,8 +7777,8 @@
         ]
       },
       {
-        "id": "bad-apples",
-        "title": "Bad Apples",
+        "id": "disney-s-hexed",
+        "title": "Disney's Hexed",
         "subtitle": "",
         "overview": "",
         "city": "Melbourne",
@@ -6741,17 +7790,44 @@
             "label": "Balwyn",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
             "times": [
-              "11:00"
+              "10:15"
+            ],
+            "timesByDate": {
+              "2026-12-29": [
+                "10:15"
+              ],
+              "2026-12-30": [
+                "10:15"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-hoyts-highpoint",
+            "cinema": "HOYTS Highpoint",
+            "label": "Maribyrnong",
+            "url": "https://www.hoyts.com.au/cinemas/highpoint",
+            "times": [
+              "15:20",
+              "18:00"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "11:00"
-              ],
-              "2026-12-29": [
-                "11:00"
-              ],
-              "2026-12-30": [
-                "11:00"
+                "15:20",
+                "18:00"
+              ]
+            }
+          },
+          {
+            "cinemaId": "mel-hoyts-ringwood",
+            "cinema": "HOYTS Eastland",
+            "label": "Ringwood",
+            "url": "https://www.hoyts.com.au/cinemas/eastland",
+            "times": [
+              "12:40"
+            ],
+            "timesByDate": {
+              "2026-12-28": [
+                "12:40"
               ]
             }
           }
@@ -7094,30 +8170,6 @@
         ]
       },
       {
-        "id": "obsession",
-        "title": "Obsession",
-        "subtitle": "",
-        "overview": "",
-        "city": "Melbourne",
-        "poster": "",
-        "showtimes": [
-          {
-            "cinemaId": "mel-westgarth",
-            "cinema": "Palace Westgarth",
-            "label": "Northcote",
-            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
-            "times": [
-              "20:45"
-            ],
-            "timesByDate": {
-              "2027-01-04": [
-                "20:45"
-              ]
-            }
-          }
-        ]
-      },
-      {
         "id": "clueless",
         "title": "Clueless",
         "subtitle": "",
@@ -7135,30 +8187,6 @@
             ],
             "timesByDate": {
               "2027-01-12": [
-                "20:45"
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "id": "i-play-rocky",
-        "title": "I Play Rocky",
-        "subtitle": "",
-        "overview": "",
-        "city": "Melbourne",
-        "poster": "",
-        "showtimes": [
-          {
-            "cinemaId": "mel-westgarth",
-            "cinema": "Palace Westgarth",
-            "label": "Northcote",
-            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
-            "times": [
-              "20:45"
-            ],
-            "timesByDate": {
-              "2027-01-02": [
                 "20:45"
               ]
             }
@@ -7262,36 +8290,6 @@
         ]
       },
       {
-        "id": "werwulf",
-        "title": "Werwulf",
-        "subtitle": "",
-        "overview": "",
-        "city": "Melbourne",
-        "poster": "",
-        "showtimes": [
-          {
-            "cinemaId": "mel-westgarth",
-            "cinema": "Palace Westgarth",
-            "label": "Northcote",
-            "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
-            "times": [
-              "20:45"
-            ],
-            "timesByDate": {
-              "2027-01-01": [
-                "20:45"
-              ],
-              "2027-01-03": [
-                "20:45"
-              ],
-              "2027-01-08": [
-                "20:45"
-              ]
-            }
-          }
-        ]
-      },
-      {
         "id": "king-hindi-eng-sub",
         "title": "King (Hindi, Eng Sub)",
         "subtitle": "",
@@ -7380,20 +8378,6 @@
               "2026-12-28": [
                 "13:40",
                 "23:45"
-              ]
-            }
-          },
-          {
-            "cinemaId": "mel-hoyts-ringwood",
-            "cinema": "HOYTS Eastland",
-            "label": "Ringwood",
-            "url": "https://www.hoyts.com.au/cinemas/eastland",
-            "times": [
-              "10:00"
-            ],
-            "timesByDate": {
-              "2026-12-28": [
-                "10:00"
               ]
             }
           }

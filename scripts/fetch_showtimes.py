@@ -1,7 +1,9 @@
 import json
 import os
+import random
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -16,7 +18,10 @@ HEADERS = {
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
     ),
     "Accept-Language": "en-AU,en;q=0.9",
+    "Referer": "https://www.cinemanova.com.au/films-now-showing",
 }
+
+RETRYABLE_HTTP_CODES = {408, 425, 429, 500, 502, 503, 504}
 
 MELBOURNE_VENUES = [
     {"cinemaId": "mel-acmi", "cinema": "ACMI", "label": "Federation Square", "url": "https://www.acmi.net.au/whats-on/"},
@@ -55,10 +60,32 @@ PALACE_IDS = {
 CLASSIC_GROUP_IDS = {"mel-classic", "mel-lido", "mel-cameo"}
 
 
-def fetch_html(url: str, timeout: int = 20) -> str:
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
+def fetch_html(
+    url: str,
+    timeout: int = 25,
+    retries: int = 3,
+    base_delay: float = 1.5,
+) -> str:
+    """Fetches HTML with retry + exponential backoff on transient errors."""
+    last_err: Exception | None = None
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read().decode("utf-8", errors="ignore")
+        except urllib.error.HTTPError as err:
+            last_err = err
+            if err.code not in RETRYABLE_HTTP_CODES or attempt == retries:
+                raise
+        except (urllib.error.URLError, TimeoutError, OSError) as err:
+            last_err = err
+            if attempt == retries:
+                raise
+
+        delay = base_delay * (2 ** attempt) + random.uniform(0.1, 0.6)
+        time.sleep(delay)
+
+    raise last_err if last_err else RuntimeError(f"Failed to fetch {url}")
 
 
 def normalize_title(title: str) -> str:
@@ -251,13 +278,10 @@ def scrape_palace(venue: dict) -> list[dict]:
             if len(start) < 16 or ":" not in start[11:16]:
                 continue
 
-            date_id = start[:10]
-            time_str = start[11:16]
-
             results.append({
                 "title": title,
-                "dateId": date_id,
-                "times": [time_str],
+                "dateId": start[:10],
+                "times": [start[11:16]],
                 "cinemaId": venue["cinemaId"],
                 "cinema": venue["cinema"],
                 "label": venue["label"],
@@ -299,6 +323,51 @@ def scrape_astor(venue: dict) -> list[dict]:
     return results
 
 
+def _extract_nova_title(soup: BeautifulSoup, url: str) -> str:
+    h1 = soup.find("h1")
+    if h1:
+        t = normalize_title(h1.get_text(" ", strip=True))
+        if t:
+            return t
+
+    og = soup.find("meta", property="og:title") or soup.find("meta", attrs={"name": "og:title"})
+    if og and og.get("content"):
+        raw = re.split(r"\s*[|\-–—]\s*Cinema Nova", og["content"], maxsplit=1, flags=re.I)[0]
+        t = normalize_title(raw)
+        if t:
+            return t
+
+    if soup.title and soup.title.string:
+        raw = re.split(r"\s*[|\-–—]\s*Cinema Nova", soup.title.string, maxsplit=1, flags=re.I)[0]
+        t = normalize_title(raw)
+        if t:
+            return t
+
+    slug = url.rstrip("/").split("/films/")[-1]
+    return normalize_title(slug.replace("-", " ").title())
+
+
+def _extract_nova_times(soup: BeautifulSoup) -> list[str]:
+    scoped_nodes = soup.select(
+        "[class*='session'], [class*='Session'], [class*='times'], [class*='Times'], time, [data-time]"
+    )
+    scoped_text = " ".join(n.get_text(" ", strip=True) for n in scoped_nodes)
+    times = extract_times(scoped_text)
+    if times:
+        return times
+
+    h24 = re.findall(r"\b([01]?\d|2[0-3]):([0-5]\d)\b", scoped_text)
+    out = []
+    for hh, mm in h24:
+        hour = int(hh)
+        if hour < 6:
+            continue
+        val = f"{hour:02d}:{mm}"
+        if val not in out:
+            out.append(val)
+    return out
+
+
 def scrape_nova(venue: dict) -> list[dict]:
     """Scrapes real session times from Cinema Nova's individual film pages."""
     index_html = fetch_html(venue["url"])
@@ -314,13 +383,13 @@ def scrape_nova(venue: dict) -> list[dict]:
 
     for url in film_urls:
         try:
-            html = fetch_html(url, timeout=15)
-        except Exception:
+            html = fetch_html(url, timeout=20, retries=1)
+        except Exception as err:
+            print(f"[mel-nova] skip page {url}: {err}")
             continue
         soup = BeautifulSoup(html, "html.parser")
-        h1 = soup.find("h1")
-        title = normalize_title(h1.get_text(" ", strip=True) if h1 else "")
-        times = extract_times(soup.get_text(" ", strip=True))
+        title = _extract_nova_title(soup, url)
+        times = _extract_nova_times(soup)
         if not title or not times:
             continue
         results.append({
@@ -391,6 +460,8 @@ def main():
     movies_map = {}
     tmdb_cache = {}
     for row in scraped_rows:
+        if not row.get("times"):
+            continue
         mkey = row["title"].lower()
         if mkey not in movies_map:
             meta = lookup_tmdb_meta(row["title"], tmdb_cache)
@@ -417,7 +488,7 @@ def main():
         for t in row["times"]:
             if t not in entry["times"]:
                 entry["times"].append(t)
-        if row.get("dateId") and row["times"]:
+        if row.get("dateId"):
             bucket = entry["timesByDate"].setdefault(row["dateId"], [])
             for t in row["times"]:
                 if t not in bucket:
@@ -425,8 +496,12 @@ def main():
 
     melbourne_movies = []
     for m in movies_map.values():
-        m["showtimes"] = list(m.pop("showtimes_by_cinema").values())
-        melbourne_movies.append(m)
+        showtimes = [
+            s for s in m.pop("showtimes_by_cinema").values() if s.get("times")
+        ]
+        if showtimes:
+            m["showtimes"] = showtimes
+            melbourne_movies.append(m)
 
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
