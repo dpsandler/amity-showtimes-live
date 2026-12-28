@@ -224,10 +224,14 @@ export function sortTimes(times) {
   );
 }
 
+function hasAnyDateKey(st) {
+  return !!(st?.timesByDate && Object.keys(st.timesByDate).length > 0);
+}
+
 export function getTimesForDate(st, dateId) {
-  if (st?.timesByDate && Object.keys(st.timesByDate).length > 0) {
-    const list = st.timesByDate[dateId];
-    return Array.isArray(list) ? sortTimes(list) : [];
+  const dated = st?.timesByDate?.[dateId];
+  if (Array.isArray(dated) && dated.length > 0) {
+    return sortTimes(dated);
   }
   return sortTimes(st?.times);
 }
@@ -647,11 +651,27 @@ export default function App() {
         ? curatedBuckets.featured
         : curatedBuckets.repertory;
 
+    const dateHasAnyFeedMatches = baseList.some((m) =>
+      (m.showtimes || []).some(
+        (s) =>
+          Array.isArray(s?.timesByDate?.[selectedDate]) &&
+          s.timesByDate[selectedDate].length > 0
+      )
+    );
+
     return baseList.filter((m) => {
-      const hasSessionOnDate = (m.showtimes || []).some(
-        (s) => getTimesForDate(s, selectedDate).length > 0
-      );
-      if (!hasSessionOnDate) return false;
+      if (dateHasAnyFeedMatches) {
+        const hasDatedSession = (m.showtimes || []).some(
+          (s) =>
+            Array.isArray(s?.timesByDate?.[selectedDate]) &&
+            s.timesByDate[selectedDate].length > 0
+        );
+        const hasFallbackSession = (m.showtimes || []).some(
+          (s) =>
+            !hasAnyDateKey(s) && Array.isArray(s?.times) && s.times.length > 0
+        );
+        if (!hasDatedSession && !hasFallbackSession) return false;
+      }
 
       if (q) {
         const inTitle = m.title.toLowerCase().includes(q);
