@@ -321,6 +321,8 @@ async function fetchTmdbStill(movie) {
         const d = await res.json();
         if (d?.backdrop_path) return `${TMDB_IMG_BASE}${d.backdrop_path}`;
         if (d?.poster_path) return `${TMDB_IMG_BASE}${d.poster_path}`;
+      } else {
+        console.warn(`TMDB detail HTTP ${res.status} for ${tmdbId}`);
       }
     }
     if (!title) return '';
@@ -328,14 +330,18 @@ async function fetchTmdbStill(movie) {
       title
     )}&region=AU&include_adult=false`;
     const res = await fetch(url);
-    if (!res.ok) return '';
+    if (!res.ok) {
+      console.warn(`TMDB search HTTP ${res.status} for "${title}"`);
+      return '';
+    }
     const data = await res.json();
     const hit = data?.results?.[0];
     if (!hit) return '';
     if (hit.backdrop_path) return `${TMDB_IMG_BASE}${hit.backdrop_path}`;
     if (hit.poster_path) return `${TMDB_IMG_BASE}${hit.poster_path}`;
     return '';
-  } catch {
+  } catch (err) {
+    console.warn(`TMDB fetch error for "${title}":`, err?.message || err);
     return '';
   }
 }
@@ -532,24 +538,44 @@ export default function App() {
       setRefreshing(false);
 
       if (TMDB_API_KEY) {
+        const needsFetch = normalized.filter((item) => item._needsStill);
         const stillCache = new Map();
-        normalized.forEach(async (item) => {
-          if (!item._needsStill) return;
-          const key = String(
-            item._rawMovie?.tmdbId || item._rawMovie?.tmdb_id || item.title
-          );
-          let url = stillCache.get(key);
-          if (url === undefined) {
-            url = await fetchTmdbStill(item._rawMovie);
-            stillCache.set(key, url || '');
+
+        (async () => {
+          const BATCH_SIZE = 5;
+          for (let i = 0; i < needsFetch.length; i += BATCH_SIZE) {
+            const batch = needsFetch.slice(i, i + BATCH_SIZE);
+            const updates = new Map();
+
+            await Promise.all(
+              batch.map(async (item) => {
+                const key = String(
+                  item._rawMovie?.tmdbId ||
+                    item._rawMovie?.tmdb_id ||
+                    item.title
+                );
+                let url = stillCache.get(key);
+                if (url === undefined) {
+                  url = await fetchTmdbStill(item._rawMovie);
+                  stillCache.set(key, url || '');
+                }
+                if (url) updates.set(item.id, url);
+              })
+            );
+
+            if (updates.size > 0) {
+              setMovies((prev) =>
+                prev.map((curr) =>
+                  updates.has(curr.id)
+                    ? { ...curr, still: updates.get(curr.id) }
+                    : curr
+                )
+              );
+            }
+
+            await new Promise((r) => setTimeout(r, 150));
           }
-          if (!url) return;
-          setMovies((prev) =>
-            prev.map((curr) =>
-              curr.id === item.id ? { ...curr, still: url } : curr
-            )
-          );
-        });
+        })();
       }
     } catch (err) {
       setError(
