@@ -240,11 +240,21 @@ def scrape_classic_group(venue: dict) -> list[dict]:
             continue
         m_soup = BeautifulSoup(m_html, "html.parser")
 
-        title_el = m_soup.find(["h1", "h2"])
-        title = normalize_title(title_el.get_text(" ", strip=True) if title_el else "")
+        title = ""
+        for h in m_soup.select("h1"):
+            cand = normalize_title(h.get_text(" ", strip=True))
+            if cand and "today's top films" not in cand.lower():
+                title = cand
+                break
+        if not title:
+            t_tag = m_soup.find("title")
+            if t_tag and t_tag.string:
+                cand = normalize_title(re.split(r"\s*[|\-–]\s*", t_tag.string)[0])
+                if cand and "today's top films" not in cand.lower():
+                    title = cand
         if not title:
             slug = m_url.rstrip("/").split("/")[-1]
-            title = normalize_title(slug.replace("-", " "))
+            title = normalize_title(slug.replace("-", " ").title())
         if not title:
             continue
 
@@ -278,7 +288,7 @@ def scrape_classic_group(venue: dict) -> list[dict]:
                 if el.find_parent("div", class_="Tickets"):
                     continue
                 cand = normalize_title(el.get_text(" ", strip=True))
-                if cand and len(cand) >= 2:
+                if cand and len(cand) >= 2 and "today's top films" not in cand.lower():
                     title = cand
                     break
             if not title:
