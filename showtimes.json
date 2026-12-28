@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29T04:05:11.216735+11:00",
+  "updatedAt": "2026-12-29T04:26:35.281496+11:00",
   "timezone": "Australia/Melbourne",
   "cities": {
     "Melbourne": [
       {
-        "id": "best-of-2026",
+        "id": "1891297",
         "title": "Best of 2026",
         "subtitle": "",
-        "overview": "",
+        "overview": "Counting down the most memorable moments from 2026.",
         "city": "Melbourne",
         "poster": "",
         "showtimes": [
@@ -124,12 +124,12 @@
         ]
       },
       {
-        "id": "picnic-at-hanging-rock",
+        "id": "11020",
         "title": "Picnic at Hanging Rock",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1975-08-08",
+        "overview": "In the early 1900s, Miranda attends a girls boarding school in Australia. One Valentine's Day, the school's typically strict headmistress treats the girls to a picnic field trip to an unusual but scenic volcanic formation called Hanging Rock. Despite rules against it, Miranda and several other girls venture off. It's not until the end of the day that the faculty realizes the girls and one of the teachers have disappeared mysteriously.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/41Mlaj6wfjlF4wQaVH0tjfDXvMi.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-acmi",
@@ -412,12 +412,12 @@
         ]
       },
       {
-        "id": "avengers-doomsday",
+        "id": "1003596",
         "title": "Avengers: Doomsday",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-16",
+        "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-hoyts-mc",
@@ -1144,12 +1144,12 @@
         ]
       },
       {
-        "id": "jumanji-open-world",
+        "id": "1260649",
         "title": "Jumanji: Open World",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-26",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-hoyts-mc",
@@ -1777,12 +1777,12 @@
         ]
       },
       {
-        "id": "dune-part-three",
+        "id": "1170608",
         "title": "Dune: Part Three",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-16",
+        "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-hoyts-mc",
@@ -2462,12 +2462,12 @@
         ]
       },
       {
-        "id": "the-angry-birds-movie-3",
+        "id": "1300926",
         "title": "The Angry Birds Movie 3",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-26",
+        "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-hoyts-mc",
@@ -2819,12 +2819,12 @@
         ]
       },
       {
-        "id": "disney-s-hexed",
+        "id": "1538497",
         "title": "Disney's Hexed",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-26",
+        "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-hoyts-mc",
@@ -2926,12 +2926,12 @@
         ]
       },
       {
-        "id": "you-can-see-everything",
+        "id": "1765072",
         "title": "You Can See Everything",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-12",
+        "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-hoyts-mc",
@@ -3352,12 +3352,12 @@
         ]
       },
       {
-        "id": "minotaur",
+        "id": "848700",
         "title": "Minotaur",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-26",
+        "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -3873,12 +3873,12 @@
         ]
       },
       {
-        "id": "the-debut",
+        "id": "1391239",
         "title": "The Debut",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-26",
+        "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -4535,12 +4535,12 @@
         ]
       },
       {
-        "id": "look-back",
+        "id": "1244492",
         "title": "Look Back",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2024-10-24",
+        "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/1MzBCKjwDyQg2Cu8XJR8Ox59sWY.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -4713,12 +4713,12 @@
         ]
       },
       {
-        "id": "behemoth",
+        "id": "1452168",
         "title": "Behemoth!",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-03",
+        "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -4890,12 +4890,12 @@
         ]
       },
       {
-        "id": "the-fox",
+        "id": "1045968",
         "title": "The Fox",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-26",
+        "overview": "An affable foxhunter encounters a talking Fox who offers him an opportunity to transform his fiancée into the perfect woman.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/24fTCT6aavjyWC2RwzISUNMF2XL.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -5095,12 +5095,12 @@
         ]
       },
       {
-        "id": "the-hunger-games-sunrise-on-the-reaping",
+        "id": "1300968",
         "title": "The Hunger Games: Sunrise on the Reaping",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-19",
+        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -5416,12 +5416,12 @@
         ]
       },
       {
-        "id": "the-only-living-pickpocket-in-new-york",
+        "id": "1458099",
         "title": "The Only Living Pickpocket in New York",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-26",
+        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -5686,12 +5686,12 @@
         ]
       },
       {
-        "id": "wild-horse-nine",
+        "id": "891621",
         "title": "Wild Horse Nine",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-10-30",
+        "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -6102,12 +6102,12 @@
         ]
       },
       {
-        "id": "wicker",
+        "id": "1195803",
         "title": "Wicker",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-05",
+        "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -6332,12 +6332,12 @@
         ]
       },
       {
-        "id": "all-of-a-sudden",
+        "id": "1476614",
         "title": "All of a Sudden",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-02-04",
+        "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -6460,12 +6460,12 @@
         ]
       },
       {
-        "id": "artificial",
+        "id": "1492198",
         "title": "Artificial",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-01-21",
+        "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -6590,12 +6590,12 @@
         ]
       },
       {
-        "id": "club-kid",
+        "id": "1585239",
         "title": "Club Kid",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-01-14",
+        "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -6711,12 +6711,12 @@
         ]
       },
       {
-        "id": "elsinore",
+        "id": "1599230",
         "title": "Elsinore",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-01-28",
+        "overview": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -6846,12 +6846,12 @@
         ]
       },
       {
-        "id": "fjord",
+        "id": "1401459",
         "title": "Fjord",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-01-28",
+        "overview": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -6976,12 +6976,12 @@
         ]
       },
       {
-        "id": "ink",
+        "id": "1532610",
         "title": "Ink",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-01-07",
+        "overview": "In 1969, after buying a struggling British tabloid, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -7064,12 +7064,12 @@
         ]
       },
       {
-        "id": "i-play-rocky",
+        "id": "1286656",
         "title": "I Play Rocky",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-11",
+        "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -7345,12 +7345,12 @@
         ]
       },
       {
-        "id": "paper-tiger",
+        "id": "1381273",
         "title": "Paper Tiger",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-01-21",
+        "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -7465,12 +7465,12 @@
         ]
       },
       {
-        "id": "unforgiven",
+        "id": "33",
         "title": "Unforgiven",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1993-02-11",
+        "overview": "William Munny is a retired, once-ruthless killer turned gentle widower and hog farmer. To help support his two motherless children, he accepts one last bounty-hunter mission to find the men who brutalized a prostitute. Joined by his former partner and a cocky greenhorn, he takes on a corrupt sheriff.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -7531,12 +7531,12 @@
         ]
       },
       {
-        "id": "werwulf",
+        "id": "1421903",
         "title": "Werwulf",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-01-01",
+        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-kino",
@@ -7913,12 +7913,12 @@
         ]
       },
       {
-        "id": "akira",
+        "id": "149",
         "title": "Akira",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1988-07-16",
+        "overview": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/fK40VGYIm7hmKrLJ26fgPQU0qRG.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -7973,12 +7973,12 @@
         ]
       },
       {
-        "id": "angels-egg",
+        "id": "15916",
         "title": "Angels Egg",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2025-06-09",
+        "overview": "In the ruins of a strange city, a young girl takes care of a large egg she holds carefully in her arms. She bonds with a boy who is searching for a bird he saw in a dream.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/2SLCv08lTj0T0f2mMXVmaajhfcL.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8039,12 +8039,12 @@
         ]
       },
       {
-        "id": "bad-apples",
+        "id": "1198654",
         "title": "Bad Apples",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-19",
+        "overview": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/ybw7n7aXtAX7EELvo8McJDyOiFF.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8143,12 +8143,12 @@
         ]
       },
       {
-        "id": "behemoth",
+        "id": "1452168",
         "title": "Behemoth",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-03",
+        "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8215,12 +8215,12 @@
         ]
       },
       {
-        "id": "big-girls-dont-cry",
+        "id": "1477963",
         "title": "Big Girls Dont Cry",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-10",
+        "overview": "Over one transformative summer in rural New Zealand in 2006, 14-year-old Sid discovers desire, identity, and the internet as she imitates the people she longs to be loved by.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8283,12 +8283,12 @@
         ]
       },
       {
-        "id": "blue-heron",
+        "id": "1184941",
         "title": "Blue Heron",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-08-15",
+        "overview": "In the late 1990s, eight-year-old Sasha and her Hungarian immigrant family relocate to a new home on Vancouver Island. Their fresh start is interrupted by increasingly dangerous behaviour from Jeremy, the family’s oldest child…",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/tHsys2z7hn1UexGwEiQ3UbF3y4n.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8343,12 +8343,12 @@
         ]
       },
       {
-        "id": "chungking-express",
+        "id": "11104",
         "title": "Chungking Express",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1995-12-26",
+        "overview": "Two melancholic Hong Kong policemen fall in love: one with a mysterious underworld figure, the other with a beautiful and ethereal server at a late-night restaurant.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/8e6avmXiqurj5LHkmdHBq6rc5jm.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8410,12 +8410,12 @@
         ]
       },
       {
-        "id": "coward",
+        "id": "1437981",
         "title": "Coward",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-01-07",
+        "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8470,12 +8470,12 @@
         ]
       },
       {
-        "id": "coyote-vs-acme",
+        "id": "1204680",
         "title": "Coyote Vs Acme",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-09-17",
+        "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8536,12 +8536,12 @@
         ]
       },
       {
-        "id": "debut-the",
+        "id": "1391239",
         "title": "Debut The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-26",
+        "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8630,12 +8630,12 @@
         ]
       },
       {
-        "id": "devils-the",
+        "id": "31767",
         "title": "Devils The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1972-03-01",
+        "overview": "In 17th-century Loudun, charismatic priest Father Grandier becomes the target of a political and religious conspiracy when Sister Jeanne’s obsession sparks accusations of possession and witchcraft, unleashing mass hysteria and a shocking struggle for power.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8694,12 +8694,12 @@
         ]
       },
       {
-        "id": "digger",
+        "id": "1248832",
         "title": "Digger",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-10-01",
+        "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8760,12 +8760,12 @@
         ]
       },
       {
-        "id": "dune-part-three",
+        "id": "1170608",
         "title": "Dune Part Three",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-16",
+        "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -8910,12 +8910,12 @@
         ]
       },
       {
-        "id": "fatherland",
+        "id": "1437696",
         "title": "Fatherland",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-12",
+        "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9008,12 +9008,12 @@
         ]
       },
       {
-        "id": "fox-the",
+        "id": "1045968",
         "title": "Fox The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-26",
+        "overview": "An affable foxhunter encounters a talking Fox who offers him an opportunity to transform his fiancée into the perfect woman.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/24fTCT6aavjyWC2RwzISUNMF2XL.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9088,12 +9088,12 @@
         ]
       },
       {
-        "id": "further-mis-adventures-of-cliff-booth-the",
+        "id": "1457866",
         "title": "Further Mis Adventures Of Cliff Booth The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-26",
+        "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9152,12 +9152,12 @@
         ]
       },
       {
-        "id": "ha-chan-shake-your-booty",
+        "id": "1596249",
         "title": "Ha Chan Shake Your Booty",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-08-21",
+        "overview": "After a tragedy drives a competitive ballroom dancer into isolation, she is coaxed back to the studio, where an infatuation with a new instructor forces her to confront unexpected feelings and new possibilities.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/dEu8lwu4q6k3m8xOLxGJzYoxjix.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9232,12 +9232,12 @@
         ]
       },
       {
-        "id": "history-of-concrete-the",
+        "id": "1596296",
         "title": "History Of Concrete The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-10-09",
+        "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/8UN41ApS1BxhGLdU36IVfpQ6a4l.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9301,12 +9301,12 @@
         ]
       },
       {
-        "id": "i-love-boosters",
+        "id": "1227877",
         "title": "I Love Boosters",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-12",
+        "overview": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/q0wzVuKx0ohMbnW41ugnhCKVv5P.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9364,12 +9364,12 @@
         ]
       },
       {
-        "id": "incomer-the",
+        "id": "1554956",
         "title": "Incomer The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-26",
+        "overview": "On an Orkney isle, siblings Isla and Sandy survive by hunting seabirds, retelling the stories of their ancestors, and defending the isle from dreaded \"Incomers\". Their world is upended with the arrival of an awkward council worker who has come to uproot them from their homeland.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9424,12 +9424,12 @@
         ]
       },
       {
-        "id": "invasion-of-the-body-snatchers",
+        "id": "11850",
         "title": "Invasion Of The Body Snatchers",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1978-12-20",
+        "overview": "The residents of San Francisco are becoming drone-like shadows of their former selves, and as the phenomenon spreads, two Department of Health workers uncover the horrifying truth.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/lyHnFsWafILUlizalpCSikJT7Ui.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9487,12 +9487,12 @@
         ]
       },
       {
-        "id": "invite-the",
+        "id": "950028",
         "title": "Invite The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-07-09",
+        "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9550,12 +9550,12 @@
         ]
       },
       {
-        "id": "la-bola-negra",
+        "id": "1422041",
         "title": "La Bola Negra",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-10-15",
+        "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9726,12 +9726,12 @@
         ]
       },
       {
-        "id": "obsession",
+        "id": "1339713",
         "title": "Obsession",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-05-14",
+        "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9800,12 +9800,12 @@
         ]
       },
       {
-        "id": "odyssey-the",
+        "id": "1368337",
         "title": "Odyssey The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-07-16",
+        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9863,12 +9863,12 @@
         ]
       },
       {
-        "id": "only-living-pickpocket-in-new-york-the",
+        "id": "1458099",
         "title": "Only Living Pickpocket In New York The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-26",
+        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -9937,12 +9937,12 @@
         ]
       },
       {
-        "id": "piano-the",
+        "id": "713",
         "title": "Piano The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1993-06-15",
+        "overview": "When an arranged marriage brings Ada and her spirited pre-teen daughter Flora to the wilderness of 19th-century New Zealand, she finds herself locked in a battle of wills with both her controlling husband and a rugged frontiersman to whom she develops a forbidden attraction.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/c2O99arhWcuLexMHiuRfSuDMpYm.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -10003,12 +10003,12 @@
         ]
       },
       {
-        "id": "possible-love",
+        "id": "1483525",
         "title": "Possible Love",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-10-22",
+        "overview": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances and unspoken tensions put both marriages to the test.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -10067,12 +10067,12 @@
         ]
       },
       {
-        "id": "primetime",
+        "id": "1375441",
         "title": "Primetime",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-10-29",
+        "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -10192,12 +10192,12 @@
         ]
       },
       {
-        "id": "ray-gunn",
+        "id": "940009",
         "title": "Ray Gunn",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-03",
+        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -10252,12 +10252,12 @@
         ]
       },
       {
-        "id": "sense-and-sensibility",
+        "id": "1503762",
         "title": "Sense And Sensibility",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-10-15",
+        "overview": "A charming, witty, and deeply relatable story of love and sisterhood.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -10312,12 +10312,12 @@
         ]
       },
       {
-        "id": "shawshank-redemption-the",
+        "id": "278",
         "title": "Shawshank Redemption The",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1995-02-16",
+        "overview": "Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -10377,12 +10377,12 @@
         ]
       },
       {
-        "id": "wildwood",
+        "id": "791523",
         "title": "Wildwood",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-10-22",
+        "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -10523,12 +10523,12 @@
         ]
       },
       {
-        "id": "yellow-letters",
+        "id": "1315657",
         "title": "Yellow Letters",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-06-04",
+        "overview": "The marriage of Derya and Aziz is under pressure after losing their jobs because of state arbitrariness and moving to Istanbul to live with Aziz's parents. They and their 13-year-old daughter Ezgi have to redefine their way of life.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -10583,12 +10583,12 @@
         ]
       },
       {
-        "id": "yesterday-island",
+        "id": "1551904",
         "title": "Yesterday Island",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-10",
+        "overview": "When failed novelist Amos agrees to mind his friend's research station on a remote island for just one day, he expects solitude and a chance to break his writer's block. But when his friend fails to return, Amos discovers he has been deliberately trapped in a bizarre time loop. In a desperate attempt to escape \"yesterday\", Amos coaxes his ex-wife onto the island, but instead strands them both there. To ensure their own freedom, the two must scheme to invite their most dislikeable friends to the island, with unforeseen and messy consequences. A quirky dark comedy about second chances, petty revenge, and the ultimate importance of forgiveness.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/x8uMYJvLoTi3AepmcYhr6on6EbW.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-nova",
@@ -10700,12 +10700,12 @@
         ]
       },
       {
-        "id": "disney-s-hexed",
+        "id": "1538497",
         "title": "Disney’s Hexed",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-26",
+        "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-classic",
@@ -10776,12 +10776,12 @@
         ]
       },
       {
-        "id": "the-invite",
+        "id": "950028",
         "title": "The Invite",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-07-09",
+        "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-classic",
@@ -10880,12 +10880,12 @@
         ]
       },
       {
-        "id": "focker-in-law",
+        "id": "1400336",
         "title": "Focker-in-Law",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-26",
+        "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -10993,12 +10993,12 @@
         ]
       },
       {
-        "id": "exhibition-on-screen-monet",
+        "id": "1778086",
         "title": "EXHIBITION ON SCREEN: Monet",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-05-12",
+        "overview": "To coincide with a major exhibition at Tate Britain, Exhibition on Screen brings a brand-new film dedicated to the father of Impressionism, Claude Monet. The documentary explores his passion, rebellion, and his revolutionary mastery of light and color.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/3JqxnIoA5tL2iPMGohP14utpYZq.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -11115,12 +11115,12 @@
         ]
       },
       {
-        "id": "la-scala-ballet-giselle",
+        "id": "309374",
         "title": "La Scala Ballet: Giselle",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2005-04-01",
+        "overview": "Acclaimed Ukranian dancer Svetlana Zakharova, who later became one of the youngest ballerinas in Moscow's Bolshoi Ballet, stars in the title role of the famed Romantic ballet \"Giselle,\" recorded at the Teatro alla Scalla in Milan in April 2005. The production, with a libretto by Jules-Henri Vernoy de Saint-Georges and Théophile Gautier, and music by Adolphe Adam, also features La Scala star Roberto Bolle as Albrecht.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/6FeWSIBX8DZ3ltuHtmXUFKxWxQw.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -11334,12 +11334,12 @@
         ]
       },
       {
-        "id": "la-scala-the-force-of-destiny",
+        "id": "1563190",
         "title": "La Scala: The Force of Destiny",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2025-11-02",
+        "overview": "Legendary opera house, La Scala is more than just a stage— it’s a dream factory. And this year, over the course of four intensive months, 900 people will work relentlessly to incarnate Verdi’s opera masterpiece, ‘‘The Force of Destiny”.  Under the masterful eyes of director Léo Muscato, we will follow set designer Federica Parolini, as her sketches evolve into towering architectural marvels crafted by dedicated artisans. In the costume workshop, Silvia Peroni and her team weave magic with fabric and thread through their expert hands. Then, a stellar international cast of virtuosos arrives in Milan, ready to fill La Scala’s hallowed halls with their soaring voices. But with the clock ticking, and expectations going through the roof, tensions unfold like an opera of its own. As Milan holds its breath for the legendary Prima on the 7th of December, the stakes couldn’t be higher. Will they be ready in time for curtain rise?",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/4TxaOuOU7II8j49obiAeWVGHIBG.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -11845,12 +11845,12 @@
         ]
       },
       {
-        "id": "paris-opera-ballet-swan-lake",
+        "id": "1156192",
         "title": "Paris Opera Ballet: Swan Lake",
-        "subtitle": "",
+        "subtitle": "2007-01-10",
         "overview": "",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/bijfDtI8emzKFSS7cuyU4DvdZe5.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -11918,12 +11918,12 @@
         ]
       },
       {
-        "id": "prima-facie",
+        "id": "1127282",
         "title": "Prima Facie",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-01-14",
+        "overview": "Tessa is a brilliant British defence barrister dominating London’s ruthless courtrooms. Fierce, witty, and self-made, she defends men accused of sexual assault — until she is assaulted herself by a colleague from a powerful legal dynasty.  Suddenly, the system she trusted turns against her. As she faces the same tactics she once used in court, Tessa’s faith in justice unravels. Once in control, now exposed and disbelieved, she must fight to reclaim her voice and sense of self.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/6sVeW01ISakmuIFVCSZyVmLiVjH.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -11956,12 +11956,12 @@
         ]
       },
       {
-        "id": "royal-ballet-alice-s-adventures-in-wonderland",
+        "id": "83053",
         "title": "Royal Ballet: Alice's Adventures In Wonderland",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2011-04-23",
+        "overview": "A full-length ballet created by choreographer Christopher Wheeldon for the Royal Ballet at the Royal Opera House, Covent Garden. The ballet is based on Lewis Carroll's famous story of Alice, an ordinary girl who one summer afternoon falls down a rabbit hole and finds herself on an extraordinary adventure.  The music is by Joby Talbot, with designs by the internationally acclaimed Bob Crowley. Alice is danced by the Royal Ballet's Lauren Cuthbertson, and actor Simon Russell-Beale plays the cameo role of the Duchess.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/lOaKJI3OGQV0IVSlnBmviPMqswt.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -12029,12 +12029,12 @@
         ]
       },
       {
-        "id": "royal-ballet-romeo-and-juliet",
+        "id": "578824",
         "title": "Royal Ballet: Romeo and Juliet",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2019-06-11",
+        "overview": "Kenneth MacMillan's passionate choreography for Romeo and Juliet shows The Royal Ballet at its dramatic finest. Sergey Prokofiev's iconic score provides the basis for the ballet's romantic pas de deux and vibrant crowd scenes, while 16th-century Verona is created by Nicholas Georgiadis's magnificent designs.  In 1965, MacMillan's Romeo and Juliet was given its premiere at Covent Garden by The Royal Ballet and was an immediate success: the first night was met with rapturous applause, which lasted for 40 minutes, and an incredible 43 curtain calls. The title roles were danced by Rudolf Nureyev and Margot Fonteyn, although the ballet had been created on Christopher Gable and Lynn Seymour. It has been performed by The Royal Ballet more than four hundred times since, as well as touring the world, and has become a true classic of the 20th-century ballet repertory.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/9nNkkN4PhmkGYYOXdPZyO4UqU89.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -12102,12 +12102,12 @@
         ]
       },
       {
-        "id": "royal-ballet-swan-lake",
+        "id": "484829",
         "title": "Royal Ballet: Swan Lake",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2018-06-12",
+        "overview": "Recorded performance of the Royal Ballet in Swan Lake live at the Royal Opera House, Covent Garden, on Tuesday, 12th June 2018.  Prince Siegfried chances upon a flock of swans while out hunting. When one of the swans turns into a beautiful woman, Odette, he is enraptured. But she is under a spell that holds her captive, allowing her to regain her human form only at night. Von Rothbart, arbiter of Odette's curse, tricks the Prince into declaring his love for the identical Odile and thus breaking his vow to Odette. Doomed to remain a swan forever, Odette has but one way to break the sorcerer's spell.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/grB1xGfUa0ghBSKw8C4vA7lK6jM.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -12175,12 +12175,12 @@
         ]
       },
       {
-        "id": "royal-opera-cos-fan-tutte",
+        "id": "693102",
         "title": "Royal Opera: Così Fan Tutte",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2010-09-10",
+        "overview": "Containing some of the most beautiful arias and attractive ensembles in all opera, Così fan tutte is packed with both pathos and humour. Mozart and Da Ponte's witty, compassionate examination of young love has ensured its lasting popularity.  Jonathan Miller’s original 1995 production for Covent Garden is dear to the hearts of London audiences and has been revived numerous times. Necessity, they say, is the mother of all invention. With no money left for costumes, Miller has the genius idea of asking Giorgio Armani to lend a hand...  This production is from Sept 2010.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/yY62rHPEMxebKOwsCWdyfxowTOl.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -12248,12 +12248,12 @@
         ]
       },
       {
-        "id": "royal-opera-g-tterd-mmerung",
+        "id": "1702769",
         "title": "Royal Opera: Götterdämmerung",
-        "subtitle": "",
+        "subtitle": "2027-02-03",
         "overview": "",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/afsCb69k3k66W3jt4tZc3gSYPJQ.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -12321,12 +12321,12 @@
         ]
       },
       {
-        "id": "royal-opera-tosca",
+        "id": "507231",
         "title": "Royal Opera: Tosca",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2018-02-07",
+        "overview": "The painter Mario Cavaradossi helps a fugitive escape – and so attracts the attention of Scarpia, the sadistic Chief of Police. Scarpia captures Cavaradossi and has him tortured within earshot of his lover, the singer Tosca.  Scarpia sentences Cavaradossi to death – but promises Tosca that her lover can be saved if she gives herself to Scarpia. Tosca consents but as soon as the order has been given kills Scarpia. Scarpia’s menace continues even in death: betrayed by a double-cross, Cavaradossi dies and Tosca leaps to her death.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/gP9dlWvVN55klRJ9AyFSlHw152k.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -12467,12 +12467,12 @@
         ]
       },
       {
-        "id": "tender-loving-care",
+        "id": "1370191",
         "title": "Tender Loving Care",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2027-02-11",
+        "overview": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -12519,12 +12519,12 @@
         ]
       },
       {
-        "id": "the-cat-in-the-hat",
+        "id": "1117898",
         "title": "The Cat in the Hat",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-12-31",
+        "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-como",
@@ -12693,12 +12693,12 @@
         ]
       },
       {
-        "id": "pressure",
+        "id": "1318413",
         "title": "Pressure",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-10-29",
+        "overview": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-balwyn",
@@ -12739,12 +12739,12 @@
         ]
       },
       {
-        "id": "the-odyssey",
+        "id": "1368337",
         "title": "The Odyssey",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-07-16",
+        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-balwyn",
@@ -12988,12 +12988,12 @@
         ]
       },
       {
-        "id": "jurassic-park",
+        "id": "329",
         "title": "Jurassic Park",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1993-09-02",
+        "overview": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/yDouuYvRwt1Z8oAyi2ZplngPDrZ.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-westgarth",
@@ -13012,12 +13012,12 @@
         ]
       },
       {
-        "id": "the-devils",
+        "id": "31767",
         "title": "The Devils",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1972-03-01",
+        "overview": "In 17th-century Loudun, charismatic priest Father Grandier becomes the target of a political and religious conspiracy when Sister Jeanne’s obsession sparks accusations of possession and witchcraft, unleashing mass hysteria and a shocking struggle for power.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-westgarth",
@@ -13036,12 +13036,12 @@
         ]
       },
       {
-        "id": "pans-labyrinth-20th-anniversary",
+        "id": "1417",
         "title": "Pans Labyrinth - 20th Anniversary",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2007-01-18",
+        "overview": "In post–civil war Spain, 10-year-old Ofelia moves with her pregnant mother to live under the control of her cruel stepfather. Drawn into a mysterious labyrinth, she meets a faun who reveals that she may be a lost princess from an underground kingdom. To return to her true father, she must complete a series of surreal and perilous tasks that blur the line between reality and fantasy.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/6G6nqSW9S7EHA9HrYl0Z8uo2H7f.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-westgarth",
@@ -13060,12 +13060,12 @@
         ]
       },
       {
-        "id": "clueless",
+        "id": "9603",
         "title": "Clueless",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1995-09-21",
+        "overview": "Shallow, rich and socially successful Cher is at the top of her Beverly Hills high school's pecking scale. Seeing herself as a matchmaker, Cher first coaxes two teachers into dating each other. Emboldened by her success, she decides to give hopelessly klutzy new student Tai a makeover. When Tai becomes more popular than she is, Cher realizes that her disapproving ex-stepbrother was right about how misguided she was -- and falls for him.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/65d0MccsiRSPTVicregKQL8owoo.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-westgarth",
@@ -13084,12 +13084,12 @@
         ]
       },
       {
-        "id": "little-shop-of-horrors",
+        "id": "10776",
         "title": "Little Shop of Horrors",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1987-03-19",
+        "overview": "Seymour Krelborn is a nerdy orphan working at Mushnik's, a flower shop in urban Skid Row. He harbors a crush on fellow co-worker, Audrey Fulquard, and is berated by Mr. Mushnik daily. One day, Seymour finds a very mysterious unidentified plant which he calls Audrey II. The plant seems to have a craving for blood and soon begins to sing for its supper.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/fsXEz8TgthCawuOe7JMZSGMjaSZ.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-westgarth",
@@ -13108,12 +13108,12 @@
         ]
       },
       {
-        "id": "scott-pilgrim-vs-the-world",
+        "id": "22538",
         "title": "Scott Pilgrim VS. The World",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2010-08-12",
+        "overview": "As bass guitarist for a garage-rock band, Scott Pilgrim has never had trouble getting a girlfriend; usually, the problem is getting rid of them. But when Ramona Flowers skates into his heart, he finds she has the most troublesome baggage of all: an army of ex-boyfriends who will stop at nothing to eliminate him from her list of suitors.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/4jSTo5o597cURiEROqi9pVCCSbg.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-westgarth",
@@ -13132,12 +13132,12 @@
         ]
       },
       {
-        "id": "stand-by-me",
+        "id": "235",
         "title": "Stand by Me",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "1987-03-19",
+        "overview": "After learning that a boy their age has been accidentally killed near their rural homes, four boys decide to go see the body. Gordie, Vern, Chris, and Teddy encounter a mean junk man and a marsh full of leeches, but they also learn more about one another and their very different home lives. Just a lark at first, the boys' adventure evolves into a defining event in their lives.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/yjGllQUm28R4X9xD9T5xMszirgw.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-westgarth",
@@ -13156,12 +13156,12 @@
         ]
       },
       {
-        "id": "stop-making-sense",
+        "id": "24128",
         "title": "Stop Making Sense",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2023-09-17",
+        "overview": "A concert film documenting Talking Heads at the height of their popularity, on tour for their 1983 album \"Speaking in Tongues.\" The band takes the stage one by one and is joined by a cadre of guest musicians for a career-spanning and cinematic performance that features creative choreography and visuals.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/kPDmoP4BCFaELJVBog4nIV4CPge.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-westgarth",
@@ -13236,12 +13236,12 @@
         ]
       },
       {
-        "id": "focker-in-law",
+        "id": "1400336",
         "title": "Focker In-Law",
-        "subtitle": "",
-        "overview": "",
+        "subtitle": "2026-11-26",
+        "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
         "city": "Melbourne",
-        "poster": "",
+        "poster": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
         "showtimes": [
           {
             "cinemaId": "mel-hoyts-highpoint",
