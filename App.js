@@ -666,9 +666,9 @@ export default function App() {
             Array.isArray(s?.timesByDate?.[selectedDate]) &&
             s.timesByDate[selectedDate].length > 0
         );
+        // Fall back to s.times even if timesByDate exists for a different date (e.g. HOYTS)
         const hasFallbackSession = (m.showtimes || []).some(
-          (s) =>
-            !hasAnyDateKey(s) && Array.isArray(s?.times) && s.times.length > 0
+          (s) => Array.isArray(s?.times) && s.times.length > 0
         );
         if (!hasDatedSession && !hasFallbackSession) return false;
       }
