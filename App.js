@@ -19,6 +19,7 @@ import {
   PanResponder,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import { curateHomepageMovies } from './curation';
 
 const SHOWTIMES_URL =
   'https://raw.githubusercontent.com/dpsandler/amity-showtimes-live/refs/heads/main/showtimes.json';
@@ -28,6 +29,11 @@ const TMDB_IMG_BASE = 'https://image.tmdb.org/t/p/w780';
 
 const CITIES = ['Melbourne', 'Sydney', 'Brisbane', 'Perth', 'Adelaide'];
 const FORMAT_FILTERS = ['All', '35mm', '70mm', 'IMAX', 'Q&A'];
+const CURATION_FILTERS = [
+  { key: 'new', label: 'New & Popular' },
+  { key: 'repertory', label: 'Repertory' },
+  { key: 'all', label: 'All' },
+];
 
 // All 23 Greater Melbourne Cinemas
 const VENUE_URLS = {
@@ -356,6 +362,7 @@ export default function App() {
 
   const [selectedDate, setSelectedDate] = useState(initialDate);
   const [selectedFormat, setSelectedFormat] = useState('All');
+  const [curationFilter, setCurationFilter] = useState('new');
   const [searchQuery, setSearchQuery] = useState('');
 
   const [selectedMovie, setSelectedMovie] = useState(null);
@@ -566,9 +573,18 @@ export default function App() {
     [allCinemas, favouriteCinemaIds]
   );
 
+  const curatedBuckets = useMemo(() => curateHomepageMovies(movies), [movies]);
+
   const filteredMovies = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    return movies.filter((m) => {
+    const baseList =
+      curationFilter === 'new'
+        ? curatedBuckets.featured
+        : curationFilter === 'repertory'
+        ? curatedBuckets.repertory
+        : [...curatedBuckets.featured, ...curatedBuckets.repertory];
+
+    return baseList.filter((m) => {
       if (q) {
         const inTitle = m.title.toLowerCase().includes(q);
         const inCinema = (m.showtimes || []).some((s) =>
@@ -584,7 +600,7 @@ export default function App() {
       }
       return true;
     });
-  }, [movies, searchQuery, selectedFormat]);
+  }, [curatedBuckets, curationFilter, searchQuery, selectedFormat]);
 
   const modalShowtimes = useMemo(() => {
     if (!selectedMovie) return [];
@@ -837,6 +853,28 @@ export default function App() {
               showsHorizontalScrollIndicator={false}
               contentContainerStyle={styles.filterRow}
             >
+              {CURATION_FILTERS.map((opt) => {
+                const active = opt.key === curationFilter;
+                return (
+                  <TouchableOpacity
+                    key={opt.key}
+                    onPress={() => setCurationFilter(opt.key)}
+                    style={[
+                      styles.filterChip,
+                      active && styles.curationChipActive,
+                    ]}
+                  >
+                    <Text
+                      style={[
+                        styles.filterChipText,
+                        active && styles.filterChipTextActive,
+                      ]}
+                    >
+                      {opt.label}
+                    </Text>
+                  </TouchableOpacity>
+                );
+              })}
               {FORMAT_FILTERS.map((fmt) => {
                 const active = fmt === selectedFormat;
                 return (
@@ -877,7 +915,11 @@ export default function App() {
           ) : (
             <FlatList
               data={filteredMovies}
-              extraData={{ selectedDate, favouriteCinemaIds }}
+              extraData={{
+                selectedDate,
+                favouriteCinemaIds,
+                curationFilter,
+              }}
               keyExtractor={(item) => item.id}
               renderItem={renderMovieCard}
               refreshing={refreshing}
@@ -1632,6 +1674,10 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: '#D4CCC0',
   },
+  curationChipActive: {
+    backgroundColor: '#8B3420',
+    borderColor: '#8B3420',
+  },
   filterChipActive: {
     backgroundColor: '#171512',
     borderColor: '#171512',
@@ -1759,7 +1805,7 @@ const styles = StyleSheet.create({
     borderRadius: 999,
   },
   visitBadgeText: {
-    color: '#FBF8F3',
+    color: '#F4F0E8',
     fontSize: 11,
     fontWeight: '800',
     letterSpacing: 0.6,
