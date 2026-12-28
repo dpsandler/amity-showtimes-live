@@ -6,11 +6,13 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 
 TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 OUTPUT_PATH = "showtimes.json"
+MELB_TZ = ZoneInfo("Australia/Melbourne")
 
 HEADERS = {
     "User-Agent": (
@@ -58,6 +60,11 @@ PALACE_IDS = {
     "mel-pentridge",
 }
 CLASSIC_GROUP_IDS = {"mel-classic", "mel-lido", "mel-cameo"}
+
+
+def melb_today() -> datetime:
+    """Current datetime in Australia/Melbourne timezone."""
+    return datetime.now(MELB_TZ)
 
 
 def fetch_html(
@@ -119,8 +126,8 @@ def extract_times(text: str) -> list[str]:
 
 
 def parse_human_date(heading_text: str) -> str:
-    """Turns 'Today · Monday 28 December' or 'Thursday 31st December' into 'YYYY-MM-DD'."""
-    today = datetime.now(timezone.utc)
+    """Turns 'Today · Monday 28 December' or 'Wednesday, 30th December' into 'YYYY-MM-DD'."""
+    today = melb_today()
     match = re.search(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)", heading_text or "")
     if match:
         day_str, month_str = match.group(1), match.group(2)
@@ -213,40 +220,84 @@ def scrape_hoyts(venue: dict) -> list[dict]:
 
 
 def scrape_classic_group(venue: dict) -> list[dict]:
-    """Scrapes Classic, Lido, and Cameo (div.Markup.Movie -> div.Tickets -> span.Time)."""
+    """Scrapes multi-day sessions for Classic, Lido, and Cameo from /movies/<slug> pages."""
     html = fetch_html(venue["url"])
     soup = BeautifulSoup(html, "html.parser")
     results = []
-    today_id = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today = melb_today()
 
-    for card in soup.select("div.Markup.Movie"):
-        title = ""
-        for el in card.find_all(["h1", "h2", "h3", "h4", "a"]):
-            if el.find_parent("div", class_="Tickets"):
-                continue
-            cand = normalize_title(el.get_text(" ", strip=True))
-            if cand and len(cand) >= 2:
-                title = cand
-                break
+    movie_urls = sorted({
+        urllib.parse.urljoin(venue["url"], a["href"])
+        for a in soup.find_all("a", href=True)
+        if "/movies/" in a["href"] and not a["href"].rstrip("/").endswith("/movies")
+    })
+
+    for m_url in movie_urls:
+        try:
+            m_html = fetch_html(m_url, timeout=20, retries=1)
+        except Exception as err:
+            print(f"[{venue['cinemaId']}] skip {m_url}: {err}")
+            continue
+        m_soup = BeautifulSoup(m_html, "html.parser")
+
+        title_el = m_soup.find(["h1", "h2"])
+        title = normalize_title(title_el.get_text(" ", strip=True) if title_el else "")
+        if not title:
+            slug = m_url.rstrip("/").split("/")[-1]
+            title = normalize_title(slug.replace("-", " "))
         if not title:
             continue
 
-        times = []
-        for el in card.select("div.Tickets ul.Sessions li a.sessions-link span.Time"):
-            for t in extract_times(el.get_text(" ", strip=True)):
+        session_lists = m_soup.select("ul.Sessions")
+        if not session_lists:
+            continue
+
+        for day_offset, ul in enumerate(session_lists[:8]):
+            date_id = (today + timedelta(days=day_offset)).strftime("%Y-%m-%d")
+            times = []
+            for t in extract_times(ul.get_text(" ", strip=True)):
                 if t not in times:
                     times.append(t)
+            if times:
+                results.append({
+                    "title": title,
+                    "dateId": date_id,
+                    "times": times,
+                    "cinemaId": venue["cinemaId"],
+                    "cinema": venue["cinema"],
+                    "label": venue["label"],
+                    "url": m_url,
+                })
+        time.sleep(0.08)
 
-        if times:
-            results.append({
-                "title": title,
-                "dateId": today_id,
-                "times": times,
-                "cinemaId": venue["cinemaId"],
-                "cinema": venue["cinema"],
-                "label": venue["label"],
-                "url": venue["url"],
-            })
+    if not results:
+        today_id = today.strftime("%Y-%m-%d")
+        for card in soup.select("div.Markup.Movie"):
+            title = ""
+            for el in card.find_all(["h1", "h2", "h3", "h4", "a"]):
+                if el.find_parent("div", class_="Tickets"):
+                    continue
+                cand = normalize_title(el.get_text(" ", strip=True))
+                if cand and len(cand) >= 2:
+                    title = cand
+                    break
+            if not title:
+                continue
+            times = []
+            for el in card.select("div.Tickets ul.Sessions li a.sessions-link span.Time"):
+                for t in extract_times(el.get_text(" ", strip=True)):
+                    if t not in times:
+                        times.append(t)
+            if times:
+                results.append({
+                    "title": title,
+                    "dateId": today_id,
+                    "times": times,
+                    "cinemaId": venue["cinemaId"],
+                    "cinema": venue["cinema"],
+                    "label": venue["label"],
+                    "url": venue["url"],
+                })
     return results
 
 
@@ -324,26 +375,12 @@ def scrape_astor(venue: dict) -> list[dict]:
 
 
 def _extract_nova_title(soup: BeautifulSoup, url: str) -> str:
-    h1 = soup.find("h1")
-    if h1:
-        t = normalize_title(h1.get_text(" ", strip=True))
-        if t:
-            return t
-
-    og = soup.find("meta", property="og:title") or soup.find("meta", attrs={"name": "og:title"})
-    if og and og.get("content"):
-        raw = re.split(r"\s*[|\-–—]\s*Cinema Nova", og["content"], maxsplit=1, flags=re.I)[0]
-        t = normalize_title(raw)
-        if t:
-            return t
-
-    if soup.title and soup.title.string:
-        raw = re.split(r"\s*[|\-–—]\s*Cinema Nova", soup.title.string, maxsplit=1, flags=re.I)[0]
-        t = normalize_title(raw)
-        if t:
-            return t
-
-    slug = url.rstrip("/").split("/films/")[-1]
+    h = soup.find("h1")
+    if h:
+        cand = normalize_title(h.get_text(" ", strip=True))
+        if cand:
+            return cand
+    slug = url.rstrip("/").split("/")[-1]
     return normalize_title(slug.replace("-", " ").title())
 
 
@@ -369,7 +406,7 @@ def _extract_nova_times(soup: BeautifulSoup) -> list[str]:
 
 
 def scrape_nova(venue: dict) -> list[dict]:
-    """Scrapes real session times from Cinema Nova's individual film pages."""
+    """Scrapes real multi-day session times from Cinema Nova's individual film pages."""
     index_html = fetch_html(venue["url"])
     index_soup = BeautifulSoup(index_html, "html.parser")
     film_urls = sorted({
@@ -379,7 +416,7 @@ def scrape_nova(venue: dict) -> list[dict]:
     })
 
     results = []
-    today_id = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today_id = melb_today().strftime("%Y-%m-%d")
 
     for url in film_urls:
         try:
@@ -389,18 +426,64 @@ def scrape_nova(venue: dict) -> list[dict]:
             continue
         soup = BeautifulSoup(html, "html.parser")
         title = _extract_nova_title(soup, url)
-        times = _extract_nova_times(soup)
-        if not title or not times:
+        if not title:
             continue
-        results.append({
-            "title": title,
-            "dateId": today_id,
-            "times": times,
-            "cinemaId": venue["cinemaId"],
-            "cinema": venue["cinema"],
-            "label": venue["label"],
-            "url": url,
-        })
+
+        blocks = soup.select("div.col-xs-12")
+        current_date_id = None
+        per_date_times = {}
+
+        for blk in blocks:
+            date_el = blk.select_one("div.start-times-date")
+            if date_el:
+                current_date_id = parse_human_date(date_el.get_text(" ", strip=True))
+                per_date_times.setdefault(current_date_id, [])
+                continue
+
+            if current_date_id:
+                text = blk.get_text(" ", strip=True)
+                found = extract_times(text)
+                if not found:
+                    for hh, mm in re.findall(r"\b([01]?\d|2[0-3]):([0-5]\d)\b", text):
+                        if int(hh) >= 6:
+                            val = f"{int(hh):02d}:{mm}"
+                            if val not in found:
+                                found.append(val)
+                if found:
+                    bucket = per_date_times.setdefault(current_date_id, [])
+                    for t in found:
+                        if t not in bucket:
+                            bucket.append(t)
+
+        dated_rows = [
+            (d_id, t_list)
+            for d_id, t_list in per_date_times.items()
+            if d_id and t_list
+        ]
+
+        if dated_rows:
+            for date_id, times in dated_rows:
+                results.append({
+                    "title": title,
+                    "dateId": date_id,
+                    "times": times,
+                    "cinemaId": venue["cinemaId"],
+                    "cinema": venue["cinema"],
+                    "label": venue["label"],
+                    "url": url,
+                })
+        else:
+            times = _extract_nova_times(soup)
+            if times:
+                results.append({
+                    "title": title,
+                    "dateId": today_id,
+                    "times": times,
+                    "cinemaId": venue["cinemaId"],
+                    "cinema": venue["cinema"],
+                    "label": venue["label"],
+                    "url": url,
+                })
         time.sleep(0.1)
     return results
 
@@ -457,11 +540,16 @@ def main():
             print(f"[{cid}] skipped ({err})")
 
     # Group strictly real sessions by movie title -> cinemaId -> timesByDate
+    today_str = melb_today().strftime("%Y-%m-%d")
     movies_map = {}
     tmdb_cache = {}
     for row in scraped_rows:
         if not row.get("times"):
             continue
+        date_id = row.get("dateId", "")
+        if date_id and date_id < today_str:
+            continue  # Prune stale/historical dates (e.g. ACMI 2026-11-20)
+
         mkey = row["title"].lower()
         if mkey not in movies_map:
             meta = lookup_tmdb_meta(row["title"], tmdb_cache)
@@ -488,8 +576,8 @@ def main():
         for t in row["times"]:
             if t not in entry["times"]:
                 entry["times"].append(t)
-        if row.get("dateId"):
-            bucket = entry["timesByDate"].setdefault(row["dateId"], [])
+        if date_id:
+            bucket = entry["timesByDate"].setdefault(date_id, [])
             for t in row["times"]:
                 if t not in bucket:
                     bucket.append(t)
@@ -507,31 +595,37 @@ def main():
     venue_statuses = []
     for venue in MELBOURNE_VENUES:
         cid = venue["cinemaId"]
-        session_count = sum(
-            len(s["times"])
+        live_movies = sum(
+            1
             for m in melbourne_movies
-            for s in m["showtimes"]
-            if s["cinemaId"] == cid
+            for s in m.get("showtimes", [])
+            if s.get("cinemaId") == cid and s.get("times")
         )
         venue_statuses.append({
             "cinemaId": cid,
             "cinema": venue["cinema"],
             "label": venue["label"],
             "url": venue["url"],
-            "status": "live" if session_count > 0 else "unavailable",
-            "sessionCount": session_count,
+            "liveMovies": live_movies,
+            "status": "live" if live_movies > 0 else "unavailable",
         })
 
-    payload = {
-        "updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
-        "venues": venue_statuses,
-        "cities": {"Melbourne": melbourne_movies},
+    output = {
+        "updatedAt": melb_today().isoformat(),
+        "timezone": "Australia/Melbourne",
+        "cities": {
+            "Melbourne": melbourne_movies,
+        },
+        "venueStatuses": venue_statuses,
     }
 
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as fp:
-        json.dump(payload, fp, indent=2)
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(output, f, indent=2, ensure_ascii=False)
 
-    print(f"Wrote {len(melbourne_movies)} movies and {len(venue_statuses)} venue statuses to {OUTPUT_PATH}")
+    print(
+        f"Saved {OUTPUT_PATH}: {len(melbourne_movies)} movies across "
+        f"{sum(1 for v in venue_statuses if v['liveMovies'] > 0)}/{len(venue_statuses)} live cinemas"
+    )
 
 
 if __name__ == "__main__":
