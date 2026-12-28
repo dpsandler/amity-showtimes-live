@@ -225,8 +225,9 @@ export function sortTimes(times) {
 }
 
 export function getTimesForDate(st, dateId) {
-  if (st?.timesByDate && Array.isArray(st.timesByDate[dateId])) {
-    return sortTimes(st.timesByDate[dateId]);
+  if (st?.timesByDate && Object.keys(st.timesByDate).length > 0) {
+    const list = st.timesByDate[dateId];
+    return Array.isArray(list) ? sortTimes(list) : [];
   }
   return sortTimes(st?.times);
 }
@@ -647,6 +648,11 @@ export default function App() {
         : curatedBuckets.repertory;
 
     return baseList.filter((m) => {
+      const hasSessionOnDate = (m.showtimes || []).some(
+        (s) => getTimesForDate(s, selectedDate).length > 0
+      );
+      if (!hasSessionOnDate) return false;
+
       if (q) {
         const inTitle = m.title.toLowerCase().includes(q);
         const inCinema = (m.showtimes || []).some((s) =>
@@ -662,7 +668,7 @@ export default function App() {
       }
       return true;
     });
-  }, [curatedBuckets, curationFilter, searchQuery, selectedFormat]);
+  }, [curatedBuckets, curationFilter, searchQuery, selectedFormat, selectedDate]);
 
   const modalShowtimes = useMemo(() => {
     if (!selectedMovie) return [];
@@ -697,12 +703,12 @@ export default function App() {
       const aFav = !!favouriteCinemaIds[a.cinemaId];
       const bFav = !!favouriteCinemaIds[b.cinemaId];
       if (aFav !== bFav) return aFav ? -1 : 1;
-      const aHasTimes = (a.times || []).length > 0;
-      const bHasTimes = (b.times || []).length > 0;
+      const aHasTimes = getTimesForDate(a, modalDate).length > 0;
+      const bHasTimes = getTimesForDate(b, modalDate).length > 0;
       if (aHasTimes !== bHasTimes) return aHasTimes ? -1 : 1;
       return (a.cinema || '').localeCompare(b.cinema || '');
     });
-  }, [selectedMovie, favouriteCinemaIds]);
+  }, [selectedMovie, favouriteCinemaIds, modalDate]);
 
   const cinemaMovies = useMemo(() => {
     if (!selectedCinema) return [];
@@ -710,16 +716,17 @@ export default function App() {
     movies.forEach((m) => {
       const match = (m.showtimes || []).find(
         (st) =>
-          st.cinemaId === selectedCinema.cinemaId ||
-          (st.cinema || '').toLowerCase() ===
-            (selectedCinema.cinema || '').toLowerCase()
+          (st.cinemaId === selectedCinema.cinemaId ||
+            (st.cinema || '').toLowerCase() ===
+              (selectedCinema.cinema || '').toLowerCase()) &&
+          getTimesForDate(st, cinemaModalDate).length > 0
       );
       if (match) {
         results.push({ movie: m, showtime: match });
       }
     });
     return results;
-  }, [selectedCinema, movies]);
+  }, [selectedCinema, movies, cinemaModalDate]);
 
   const openMovieModal = (movie) => {
     setModalDate(selectedDate || initialDate);
@@ -737,12 +744,14 @@ export default function App() {
   );
 
   const renderMovieCard = ({ item }) => {
-    const sortedCardShowtimes = [...(item.showtimes || [])].sort((a, b) => {
-      const aFav = !!favouriteCinemaIds[a.cinemaId];
-      const bFav = !!favouriteCinemaIds[b.cinemaId];
-      if (aFav !== bFav) return aFav ? -1 : 1;
-      return 0;
-    });
+    const sortedCardShowtimes = [...(item.showtimes || [])]
+      .filter((st) => getTimesForDate(st, selectedDate).length > 0)
+      .sort((a, b) => {
+        const aFav = !!favouriteCinemaIds[a.cinemaId];
+        const bFav = !!favouriteCinemaIds[b.cinemaId];
+        if (aFav !== bFav) return aFav ? -1 : 1;
+        return 0;
+      });
 
     return (
       <View style={styles.card}>
@@ -986,7 +995,7 @@ export default function App() {
               ListEmptyComponent={
                 <View style={styles.center}>
                   <Text style={styles.mutedText}>
-                    No films match your current filters.
+                    No films match your current date or filters.
                   </Text>
                 </View>
               }
@@ -1487,7 +1496,7 @@ export default function App() {
                 >
                   {cinemaMovies.length === 0 ? (
                     <Text style={styles.mutedText}>
-                      No sessions listed for this venue right now.
+                      No sessions listed for this venue on this date.
                     </Text>
                   ) : (
                     cinemaMovies.map(({ movie, showtime }, idx) => {
