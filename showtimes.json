@@ -1,5 +1,191 @@
 {
-  "updatedAt": "2026-12-28T00:05:07.388569Z",
+  "updatedAt": "2026-12-28T00:12:32.983716Z",
+  "venues": [
+    {
+      "cinemaId": "mel-acmi",
+      "cinema": "ACMI",
+      "label": "Federation Square",
+      "url": "https://www.acmi.net.au/whats-on/",
+      "status": "live",
+      "sessionCount": 37
+    },
+    {
+      "cinemaId": "mel-hoyts-mc",
+      "cinema": "HOYTS Melbourne Central",
+      "label": "CBD",
+      "url": "https://www.hoyts.com.au/cinemas/melbourne-central",
+      "status": "live",
+      "sessionCount": 42
+    },
+    {
+      "cinemaId": "mel-kino",
+      "cinema": "Kino Cinema",
+      "label": "CBD",
+      "url": "https://www.palacecinemas.com.au/cinemas/the-kino-melbourne",
+      "status": "live",
+      "sessionCount": 57
+    },
+    {
+      "cinemaId": "mel-nova",
+      "cinema": "Cinema Nova",
+      "label": "Carlton",
+      "url": "https://www.cinemanova.com.au/films-now-showing",
+      "status": "live",
+      "sessionCount": 123
+    },
+    {
+      "cinemaId": "mel-astor",
+      "cinema": "The Astor Theatre",
+      "label": "St Kilda",
+      "url": "https://www.astortheatre.net.au/",
+      "status": "unavailable",
+      "sessionCount": 0
+    },
+    {
+      "cinemaId": "mel-imax",
+      "cinema": "IMAX Melbourne",
+      "label": "Carlton",
+      "url": "https://imaxmelbourne.com.au/",
+      "status": "unavailable",
+      "sessionCount": 0
+    },
+    {
+      "cinemaId": "mel-classic",
+      "cinema": "Classic Cinemas",
+      "label": "Elsternwick",
+      "url": "https://www.classiccinemas.com.au/",
+      "status": "live",
+      "sessionCount": 40
+    },
+    {
+      "cinemaId": "mel-como",
+      "cinema": "Palace Cinema Como",
+      "label": "South Yarra",
+      "url": "https://www.palacecinemas.com.au/cinemas/palace-cinema-como",
+      "status": "live",
+      "sessionCount": 119
+    },
+    {
+      "cinemaId": "mel-village-jam",
+      "cinema": "Village Jam Factory",
+      "label": "South Yarra",
+      "url": "https://villagecinemas.com.au/cinemas/jam-factory",
+      "status": "unavailable",
+      "sessionCount": 0
+    },
+    {
+      "cinemaId": "mel-lido",
+      "cinema": "Lido Cinemas",
+      "label": "Hawthorn",
+      "url": "https://www.lidocinemas.com.au/",
+      "status": "live",
+      "sessionCount": 32
+    },
+    {
+      "cinemaId": "mel-rivoli",
+      "cinema": "Village Rivoli",
+      "label": "Camberwell",
+      "url": "https://villagecinemas.com.au/cinemas/rivoli",
+      "status": "unavailable",
+      "sessionCount": 0
+    },
+    {
+      "cinemaId": "mel-balwyn",
+      "cinema": "Palace Balwyn",
+      "label": "Balwyn",
+      "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
+      "status": "live",
+      "sessionCount": 139
+    },
+    {
+      "cinemaId": "mel-brighton",
+      "cinema": "Palace Brighton Bay",
+      "label": "Brighton",
+      "url": "https://www.palacecinemas.com.au/cinemas/palace-brighton-bay",
+      "status": "live",
+      "sessionCount": 83
+    },
+    {
+      "cinemaId": "mel-dendy-brighton",
+      "cinema": "Dendy Brighton",
+      "label": "Brighton",
+      "url": "https://www.dendy.com.au/cinemas/brighton",
+      "status": "unavailable",
+      "sessionCount": 0
+    },
+    {
+      "cinemaId": "mel-cameo",
+      "cinema": "Cameo Cinemas",
+      "label": "Belgrave",
+      "url": "https://www.cameocinemas.com.au/",
+      "status": "live",
+      "sessionCount": 28
+    },
+    {
+      "cinemaId": "mel-sun",
+      "cinema": "Sun Theatre",
+      "label": "Yarraville",
+      "url": "https://www.suntheatre.com.au/",
+      "status": "unavailable",
+      "sessionCount": 0
+    },
+    {
+      "cinemaId": "mel-westgarth",
+      "cinema": "Palace Westgarth",
+      "label": "Northcote",
+      "url": "https://www.palacecinemas.com.au/cinemas/palace-westgarth",
+      "status": "live",
+      "sessionCount": 69
+    },
+    {
+      "cinemaId": "mel-pentridge",
+      "cinema": "Palace Pentridge",
+      "label": "Coburg",
+      "url": "https://www.palacecinemas.com.au/cinemas/palace-pentridge",
+      "status": "unavailable",
+      "sessionCount": 0
+    },
+    {
+      "cinemaId": "mel-hoyts-highpoint",
+      "cinema": "HOYTS Highpoint",
+      "label": "Maribyrnong",
+      "url": "https://www.hoyts.com.au/cinemas/highpoint",
+      "status": "live",
+      "sessionCount": 46
+    },
+    {
+      "cinemaId": "mel-hoyts-chadstone",
+      "cinema": "HOYTS Chadstone",
+      "label": "Chadstone",
+      "url": "https://www.hoyts.com.au/cinemas/chadstone",
+      "status": "live",
+      "sessionCount": 54
+    },
+    {
+      "cinemaId": "mel-village-southland",
+      "cinema": "Village Southland",
+      "label": "Cheltenham",
+      "url": "https://villagecinemas.com.au/cinemas/southland",
+      "status": "unavailable",
+      "sessionCount": 0
+    },
+    {
+      "cinemaId": "mel-village-doncaster",
+      "cinema": "Village Doncaster",
+      "label": "Doncaster",
+      "url": "https://villagecinemas.com.au/cinemas/doncaster",
+      "status": "unavailable",
+      "sessionCount": 0
+    },
+    {
+      "cinemaId": "mel-hoyts-ringwood",
+      "cinema": "HOYTS Eastland",
+      "label": "Ringwood",
+      "url": "https://www.hoyts.com.au/cinemas/eastland",
+      "status": "live",
+      "sessionCount": 40
+    }
+  ],
   "cities": {
     "Melbourne": [
       {
@@ -2372,7 +2558,7 @@
               "10:45"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:30",
                 "14:00",
                 "15:45",
@@ -2595,7 +2781,7 @@
               "10:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:50",
                 "15:35",
                 "18:20",
@@ -3136,7 +3322,7 @@
               "10:15"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "16:35",
                 "10:15"
               ]
@@ -3148,14 +3334,13 @@
             "label": "Balwyn",
             "url": "https://www.palacecinemas.com.au/cinemas/palace-balwyn",
             "times": [
-              "10:50",
               "18:10",
+              "10:50",
               "10:30",
               "18:00"
             ],
             "timesByDate": {
               "2026-12-28": [
-                "10:50",
                 "18:10"
               ],
               "2026-12-29": [
@@ -3786,7 +3971,7 @@
               "21:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:15",
                 "14:30",
                 "16:45",
@@ -3969,7 +4154,7 @@
               "10:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "15:00",
                 "18:55",
                 "10:30"
@@ -4067,7 +4252,7 @@
               "14:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "14:00"
               ]
             }
@@ -4162,7 +4347,7 @@
               "18:45"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "18:30",
                 "18:45"
               ]
@@ -4253,7 +4438,7 @@
               "19:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "19:00"
               ]
             }
@@ -4340,7 +4525,7 @@
               "19:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "19:00"
               ]
             }
@@ -4441,7 +4626,7 @@
               "18:40"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "18:40"
               ]
             }
@@ -4623,7 +4808,7 @@
               "13:45"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "13:45"
               ]
             }
@@ -4759,7 +4944,7 @@
               "15:40"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "15:40"
               ]
             }
@@ -4783,7 +4968,7 @@
               "19:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "19:00"
               ]
             }
@@ -4807,7 +4992,7 @@
               "10:15"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "10:15"
               ]
             }
@@ -4832,7 +5017,7 @@
               "20:45"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "16:45",
                 "20:45"
               ]
@@ -4879,7 +5064,7 @@
               "20:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "11:45",
                 "16:00",
                 "20:20"
@@ -4906,7 +5091,7 @@
               "18:45"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "14:40",
                 "18:45"
               ]
@@ -4931,7 +5116,7 @@
               "10:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "10:20"
               ]
             }
@@ -4956,7 +5141,7 @@
               "14:15"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "20:30",
                 "14:15"
               ]
@@ -4981,7 +5166,7 @@
               "18:50"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "18:50"
               ]
             }
@@ -5005,7 +5190,7 @@
               "10:25"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "10:25"
               ]
             }
@@ -5036,7 +5221,7 @@
               "10:35"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:45",
                 "14:50",
                 "16:55",
@@ -5068,7 +5253,7 @@
               "20:25"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "15:40",
                 "20:25"
               ]
@@ -5093,7 +5278,7 @@
               "13:10"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "13:10"
               ]
             }
@@ -5124,7 +5309,7 @@
               "10:40"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:10",
                 "13:35",
                 "15:05",
@@ -5155,7 +5340,7 @@
               "19:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "19:00"
               ]
             }
@@ -5181,7 +5366,7 @@
               "10:25"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "14:15",
                 "18:30",
                 "10:25"
@@ -5221,7 +5406,7 @@
               "17:55"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "17:55"
               ]
             }
@@ -5249,7 +5434,7 @@
               "20:50"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "13:15",
                 "15:10",
                 "17:00",
@@ -5277,7 +5462,7 @@
               "21:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "21:00"
               ]
             }
@@ -5305,7 +5490,7 @@
               "11:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "13:25",
                 "15:50",
                 "18:15",
@@ -5334,7 +5519,7 @@
               "20:25"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:35",
                 "20:25"
               ]
@@ -5359,7 +5544,7 @@
               "20:25"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "20:25"
               ]
             }
@@ -5383,7 +5568,7 @@
               "12:40"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:40"
               ]
             }
@@ -5407,7 +5592,7 @@
               "15:40"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "15:40"
               ]
             }
@@ -5445,7 +5630,7 @@
               "11:10"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "11:10"
               ]
             }
@@ -5470,7 +5655,7 @@
               "18:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "21:00",
                 "18:30"
               ]
@@ -5495,7 +5680,7 @@
               "11:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "11:30"
               ]
             }
@@ -5521,7 +5706,7 @@
               "19:40"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "13:40",
                 "16:40",
                 "19:40"
@@ -5593,7 +5778,7 @@
               "16:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "16:30"
               ]
             }
@@ -5617,7 +5802,7 @@
               "20:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "20:30"
               ]
             }
@@ -5641,7 +5826,7 @@
               "21:10"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "21:10"
               ]
             }
@@ -5679,7 +5864,7 @@
               "11:25"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "11:25"
               ]
             }
@@ -5705,7 +5890,7 @@
               "10:45"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "14:45",
                 "18:35",
                 "10:45"
@@ -5731,7 +5916,7 @@
               "15:40"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "15:40"
               ]
             }
@@ -5756,7 +5941,7 @@
               "20:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "19:00",
                 "20:30"
               ]
@@ -5782,7 +5967,7 @@
               "11:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "10:30",
                 "11:30"
               ]
@@ -5809,7 +5994,7 @@
               "21:10"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "11:40",
                 "16:25",
                 "21:10"
@@ -5867,7 +6052,7 @@
               "12:25"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "14:50",
                 "14:10",
                 "12:25"
@@ -5893,7 +6078,7 @@
               "12:40"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "12:40"
               ]
             }
@@ -5917,7 +6102,7 @@
               "10:30"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "10:30"
               ]
             }
@@ -5942,7 +6127,7 @@
               "11:00"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "14:15",
                 "11:00"
               ]
@@ -5971,7 +6156,7 @@
               "20:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "11:00",
                 "13:20",
                 "15:40",
@@ -6021,7 +6206,7 @@
               "10:20"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "13:50",
                 "18:40",
                 "10:20"
@@ -6061,7 +6246,7 @@
               "10:45"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "10:45"
               ]
             }
@@ -6085,7 +6270,7 @@
               "17:05"
             ],
             "timesByDate": {
-              "2026-12-27": [
+              "2026-12-28": [
                 "17:05"
               ]
             }

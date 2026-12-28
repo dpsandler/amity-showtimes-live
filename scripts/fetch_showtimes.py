@@ -503,15 +503,35 @@ def main():
             m["showtimes"] = showtimes
             melbourne_movies.append(m)
 
+    # Top-level venue status summary for Amity Option D badges
+    venue_statuses = []
+    for venue in MELBOURNE_VENUES:
+        cid = venue["cinemaId"]
+        session_count = sum(
+            len(s["times"])
+            for m in melbourne_movies
+            for s in m["showtimes"]
+            if s["cinemaId"] == cid
+        )
+        venue_statuses.append({
+            "cinemaId": cid,
+            "cinema": venue["cinema"],
+            "label": venue["label"],
+            "url": venue["url"],
+            "status": "live" if session_count > 0 else "unavailable",
+            "sessionCount": session_count,
+        })
+
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "venues": venue_statuses,
         "cities": {"Melbourne": melbourne_movies},
     }
 
     with open(OUTPUT_PATH, "w", encoding="utf-8") as fp:
         json.dump(payload, fp, indent=2)
 
-    print(f"Wrote {len(melbourne_movies)} movies to {OUTPUT_PATH}")
+    print(f"Wrote {len(melbourne_movies)} movies and {len(venue_statuses)} venue statuses to {OUTPUT_PATH}")
 
 
 if __name__ == "__main__":
