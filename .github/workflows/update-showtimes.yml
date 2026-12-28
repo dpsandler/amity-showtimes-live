@@ -1,43 +1,77 @@
-name: Update Amity Showtimes
+name: Update Melbourne Showtimes
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: "0 18 * * *" # Daily 18:00 UTC (~4-5am Melbourne)
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update-showtimes:
+  scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Check out repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
+          cache: "pip"
 
-      - name: Fetch showtimes
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run live scraper
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-        run: python scripts/fetch_showtimes.py
+        run: python3 scripts/fetch_showtimes.py
 
-      - name: Probe best-effort seat signals
-        continue-on-error: true
-        run: python scripts/fetch_seat_signals.py
+      - name: Validate showtimes.json (abort if degraded)
+        run: |
+          python3 - <<'EOF'
+          import json, os, sys
+          from collections import Counter
 
-      - name: Commit and push updated showtimes
+          with open("showtimes.json", encoding="utf-8") as f:
+              data = json.load(f)
+
+          movies = data.get("cities", {}).get("Melbourne", [])
+          cinema_counts = Counter(
+              s["cinemaId"]
+              for m in movies
+              for s in m.get("showtimes", [])
+              if s.get("times")
+          )
+          print(f"Movies: {len(movies)} | Live cinemas: {len(cinema_counts)}")
+
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_path:
+              with open(summary_path, "a", encoding="utf-8") as sf:
+                  sf.write("### Melbourne Showtimes Snapshot\n")
+                  sf.write(f"- **Movies:** {len(movies)}\n")
+                  sf.write(f"- **Live cinemas:** {len(cinema_counts)}\n\n")
+                  sf.write("| Cinema ID | Movie Entries |\n|---|---|\n")
+                  for cid, n in cinema_counts.most_common():
+                      sf.write(f"| `{cid}` | {n} |\n")
+
+          if len(movies) < 50 or len(cinema_counts) < 8:
+              print("ERROR: Below minimum threshold (50 movies / 8 cinemas). Aborting commit.")
+              sys.exit(1)
+          EOF
+
+      - name: Commit and push updated showtimes.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add showtimes.json
-          if git diff --staged --quiet; then
-            echo "No showtimes changes to commit."
-          else
-            git commit -m "chore: update showtimes and seat signals"
-            git pull --rebase origin main
-            git push origin main
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
           fi
+          git commit -m "Update live Melbourne showtimes [skip ci]"
+          git pull --rebase origin main
+          git push origin main
